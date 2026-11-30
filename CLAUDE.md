@@ -124,17 +124,22 @@ seconds on a phone, and finished even when a story has no photo.
 
 ### Style preview (temporary, remove before launch)
 
-The owner is still comparing seven looks on the live site. A dark bar at the top
+The owner is still comparing nine looks on the live site. A dark bar at the top
 of every public page (`StyleSwitcher.tsx`, driven by `STYLE_OPTIONS` in
 `constants.ts`) switches between them. Style 6 ("Signal") is the real site.
-Styles 1 to 5 and 7 are homepage previews at `/style/<n>`: static sample
-markup in `src/app/style/` (`mocks.ts`, `mock7.ts`, `mocks.css`), `noindex`,
+Every style except 6 is a homepage preview at `/style/<n>`: static sample
+markup in `src/app/style/` (`mocks.ts`, `mock7.ts`, `mock8-9.ts`, `mocks.css`), `noindex`,
 not connected to the database, and their links do nothing. Style 7
 ("Festival") reuses the owner's own TCM Media Festival 2026 identity, with
 the TCM name replaced by Pakistan Creator Economy: sunburst of 36 tapered
 rays, Festival Red `#B00F1B`, Ink `#141212`, Marigold `#F09A10`, Paper
 `#F4ECDC`, Anton for display, Barlow Condensed Bold (tracked 8%) for labels,
-Barlow for body, square icon tiles with a 45 degree hairline texture. Once the owner picks:
+Barlow for body, square icon tiles with a 45 degree hairline texture. Styles 8 and
+9 are toned-down versions of 7 made at the owner's request (30 November
+2026): they liked the red and the paper, and did not like the rays around
+"PCE", the textures and see-through shapes, or the strong marigold. 8 uses
+no yellow (warm sand `#E5D9C1`); 9 uses a soft butter yellow `#F6D878`. Both
+use a plain red disc as the logo and clearer pictogram icons. Once the owner picks:
 build the chosen look properly if it is not 6, then delete `src/app/style`,
 `StyleSwitcher.tsx`, `STYLE_OPTIONS`, the switcher in `(site)/layout.tsx` and
 the two `/style` redirects in `next.config.ts`.

@@ -317,3 +317,93 @@
   .a7-tile b{font-size:26px}
   .a7-brief>svg{width:84px;height:84px}
 }
+
+/* ============ 8 and 9. Festival, toned down ============ */
+.fc{background:var(--p);color:var(--k);font-family:var(--f-barlow-body),var(--font-inter),sans-serif;--r:#B00F1B;--k:#141212;--p:#F4ECDC;--card:#FCF7EC}
+.fc-8{--a:#E5D9C1}  /* 8: no yellow, a warm sand instead */
+.fc-9{--a:#F6D878}  /* 9: a soft butter yellow, used sparingly */
+.fc-lab{font:700 13px/1.25 var(--f-barlow),sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.fc-nav{display:flex;align-items:center;gap:28px;padding:18px clamp(16px,4vw,56px);border-bottom:2px solid var(--k)}
+.fc-logo{display:flex;align-items:center;gap:12px;margin-right:auto}
+.fc-logo i,.fc-brief>i{border-radius:50%;display:grid;place-items:center;font-family:var(--f-anton),Impact,sans-serif;font-style:normal;font-weight:400;letter-spacing:.03em;flex:none}
+.fc-logo i{width:48px;height:48px;background:var(--r);color:var(--p);font-size:18px}
+.fc-logo b{font:400 21px/.98 var(--f-anton),Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.fc-logo b span{color:var(--r)}
+.fc-links{display:flex;gap:26px}
+.fc-links a:hover{color:var(--r)}
+.fc-btn{background:var(--r);color:var(--p);padding:12px 18px;white-space:nowrap}
+.fc-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);padding:48px clamp(16px,4vw,56px) 54px}
+.fc-claim{align-self:center}
+.fc-claim>.fc-lab{color:var(--r)}
+.fc h1{font:400 clamp(46px,6.6vw,96px)/.95 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:12px}
+.fc h1 span{color:var(--r)}
+.fc-claim>p:not(.fc-lab){font-size:19px;line-height:1.55;max-width:29em;margin-top:20px;color:#3b3632}
+.fc-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.fc-cta a{padding:14px 20px;border:2px solid var(--k)}
+.fc-cta a:first-child{background:var(--k);color:var(--p)}
+.fc-cta a:last-child:hover{background:var(--card)}
+.fc-lead{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:30px 32px 32px;min-height:400px}
+.fc-lead .disc{position:absolute;right:-64px;top:-64px;width:220px;height:220px;border-radius:50%}
+.fc-lead>.fc-lab{position:relative}
+.fc-lead h2{font:400 clamp(32px,3.9vw,54px)/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:auto;padding-top:120px;max-width:11em;position:relative}
+.fc-lead small{display:block;margin-top:16px}
+.fc-8 .fc-lead{background:var(--card);border:2px solid var(--k)}
+.fc-8 .fc-lead .disc{background:var(--r)}
+.fc-8 .fc-lead .fc-lab{color:var(--r)}
+.fc-9 .fc-lead{background:var(--r);color:var(--p)}
+.fc-9 .fc-lead .disc{background:var(--a)}
+.fc-9 .fc-lead .fc-lab{color:var(--a)}
+.fc-tiles{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--k);border-bottom:2px solid var(--k)}
+.fc-tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:28px clamp(16px,2.4vw,32px) 30px;border-right:2px solid var(--k);--i1:var(--k);--i2:var(--r);--i3:var(--p)}
+.fc-tile:last-child{border-right:0}
+.fc-tile svg{width:64px;height:64px;margin-bottom:12px}
+.fc-tile b{font:400 30px/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase}
+.fc-tile .fc-lab{color:var(--r)}
+.fc-8 .fc-tile:hover{background:var(--card);--i3:var(--card)}
+.fc-9 .fc-tile:nth-child(1){background:var(--r);color:var(--p);--i1:var(--p);--i2:var(--a);--i3:var(--r)}
+.fc-9 .fc-tile:nth-child(1) .fc-lab{color:var(--a)}
+.fc-9 .fc-tile:nth-child(3){background:var(--a);--i3:var(--a)}
+.fc-9 .fc-tile:nth-child(3) .fc-lab{color:var(--k)}
+.fc-sec{padding:46px clamp(16px,4vw,56px) 56px}
+.fc-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:2px solid var(--k);padding-bottom:10px}
+.fc-h h2{font:400 clamp(30px,3.6vw,42px)/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase}
+.fc-h a{color:var(--r);white-space:nowrap}
+.fc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:28px}
+.fc-card .cv{aspect-ratio:16/10;display:grid;place-items:center;background:var(--a);--i1:var(--k);--i2:var(--r);--i3:var(--a)}
+.fc-card .cv svg{width:24%}
+.fc-card:nth-child(2) .cv{background:var(--r);--i1:var(--p);--i2:var(--a);--i3:var(--r)}
+.fc-8 .fc-card:nth-child(3) .cv,.fc-9 .fc-card:nth-child(3) .cv{background:var(--card);box-shadow:inset 0 0 0 2px var(--k);--i3:var(--card)}
+.fc-card>.fc-lab{display:block;color:var(--r);margin-top:14px}
+.fc-card>b{display:block;font:400 27px/1.05 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:6px}
+.fc-card:hover>b{color:var(--r)}
+.fc-card>p{font-size:17px;line-height:1.45;margin-top:8px;color:#3b3632}
+.fc-brief{display:flex;align-items:center;gap:22px 28px;flex-wrap:wrap;padding:34px clamp(16px,4vw,56px)}
+.fc-brief>i{width:84px;height:84px;font-size:30px}
+.fc-brief h2{font:400 clamp(34px,4.4vw,58px)/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase}
+.fc-brief div .fc-lab{display:block;margin-top:8px}
+.fc-brief form{display:flex;margin-left:auto;flex:1 1 320px;max-width:440px}
+.fc-brief input{flex:1;min-width:0;border:0;background:var(--p);color:var(--k);padding:16px;font-size:17px}
+.fc-brief button{border:0;padding:0 22px;cursor:pointer}
+.fc-8 .fc-brief{background:var(--r);color:var(--p)}
+.fc-8 .fc-brief>i{background:var(--p);color:var(--r)}
+.fc-8 .fc-brief button{background:var(--k);color:var(--p)}
+.fc-9 .fc-brief{background:var(--k);color:var(--p)}
+.fc-9 .fc-brief>i{background:var(--r);color:var(--p)}
+.fc-9 .fc-brief h2 span{color:var(--a)}
+.fc-9 .fc-brief button{background:var(--a);color:var(--k)}
+.fc-foot{padding:20px clamp(16px,4vw,56px) 26px}
+@media (max-width:860px){
+  .fc-links{display:none}
+  .fc-hero{grid-template-columns:1fr;padding-top:36px}
+  .fc-lead{min-height:340px}
+  .fc-tiles{grid-template-columns:1fr 1fr}
+  .fc-tile:nth-child(2n){border-right:0}
+  .fc-tile:nth-child(-n+2){border-bottom:2px solid var(--k)}
+  .fc-cards{grid-template-columns:1fr}
+  .fc-brief form{margin-left:0;max-width:none}
+}
+@media (max-width:520px){
+  .fc-logo b{font-size:18px}
+  .fc-tile b{font-size:25px}
+  .fc-brief>i{width:64px;height:64px;font-size:23px}
+}

@@ -30,8 +30,11 @@ function Bar({ pathname }: { pathname: string | null }) {
   return (
     <nav aria-label="Design styles" className="sticky top-0 z-50 bg-[#111] font-sans text-white">
       <div className="mx-auto flex max-w-[78rem] items-center gap-3 px-4 py-2 sm:px-8">
-        <span className="shrink-0 text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-white/60">Style</span>
-        <ul className="flex flex-1 gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {/* Nine buttons need the full width of a phone, so the label waits for wider screens. */}
+        <span className="hidden shrink-0 text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-white/60 sm:inline">
+          Style
+        </span>
+        <ul className="flex flex-1 justify-between gap-1 overflow-x-auto sm:justify-start sm:gap-1.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {STYLE_OPTIONS.map((style) => (
             <li key={style.n}>
               <Link
@@ -39,12 +42,11 @@ function Bar({ pathname }: { pathname: string | null }) {
                 aria-current={style.n === active ? "page" : undefined}
                 aria-label={`Style ${style.n}: ${style.name}`}
                 className={cn(
-                  "flex h-8 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-[0.8125rem] font-bold transition-colors",
+                  "grid h-8 w-8 place-items-center rounded-full text-[0.8125rem] font-bold transition-colors",
                   style.n === active ? "bg-lime text-ink" : "bg-white/10 text-white hover:bg-white/20",
                 )}
               >
                 {style.n}
-                <span className="hidden font-semibold xl:inline">{style.name}</span>
               </Link>
             </li>
           ))}

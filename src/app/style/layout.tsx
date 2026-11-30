@@ -15,7 +15,7 @@ import {
 import { StyleSwitcher } from "@/components/site/StyleSwitcher";
 import "./mocks.css";
 
-// PREVIEW ONLY. Fonts used by styles 1 to 5 and 7. They load on /style pages only.
+// PREVIEW ONLY. Fonts used by the preview styles (everything except 6). They load on /style pages only.
 const anton = Anton({ variable: "--f-anton", weight: "400", subsets: ["latin"], display: "swap" });
 const archivo = Archivo({ variable: "--f-archivo", subsets: ["latin"], display: "swap" });
 const archivoBlack = Archivo_Black({ variable: "--f-archivo-black", weight: "400", subsets: ["latin"], display: "swap" });
