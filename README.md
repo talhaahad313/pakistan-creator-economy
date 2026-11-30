@@ -107,15 +107,12 @@ send buttons explain that sending is unavailable.
 Until this is done the AI buttons are disabled and everything else works.
 Carousels can still be built from an article's own text without AI.
 
-## 3. Put it on GitHub
+## 3. GitHub
 
-The project is already a local git repository with an initial commit.
+The code lives in a private repository:
+https://github.com/talhaahad313/pakistan-creator-economy
 
-```bash
-gh repo create pakistan-creator-economy --private --source=. --remote=origin --push
-```
-
-After that, publish changes with:
+Publish changes with:
 
 ```bash
 git add -A
@@ -132,14 +129,19 @@ git push
 Never commit `.env.local`. It is already git-ignored, along with
 `.local-supabase/`.
 
-## 4. Deploy on Vercel
+## 4. Vercel
 
-1. Go to https://vercel.com/new and **import** the GitHub repository.
-   Vercel detects Next.js; keep the default settings.
-2. Before the first deploy, open **Environment Variables** and add the values
-   from section 2.2 (at least the two Supabase variables and
-   `NEXT_PUBLIC_SITE_URL`).
-3. Press **Deploy**.
+The site is deployed at https://pakistan-creator-economy.vercel.app from the
+Vercel project `pakistan-creator-economy`, which is connected to the GitHub
+repository.
+
+1. To connect the database, open the project in Vercel → **Settings →
+   Environment Variables** and add the values from section 2.2 (at least the
+   two Supabase variables), for the Production environment.
+2. Redeploy (Deployments → ⋯ → Redeploy). Until then the live site runs in
+   preview mode with demonstration content and the dashboard is unavailable.
+3. To get a dated HTML copy of the homepage for sharing, run
+   `npm run snapshot`.
 4. **Domain:** Project → **Settings → Domains → Add**, enter your domain and
    add the DNS records Vercel shows. Then set `NEXT_PUBLIC_SITE_URL` to
    `https://your-domain` and redeploy (Deployments → ⋯ → Redeploy).

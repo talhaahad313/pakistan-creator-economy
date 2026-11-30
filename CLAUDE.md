@@ -80,6 +80,7 @@ npm run lint         ESLint
 npm run typecheck    Generate route types and run tsc
 npm run db:check     Apply migrations to embedded Postgres and run 86 security/workflow checks
 npm run db:bundle    Regenerate supabase/setup.sql from the migrations
+npm run snapshot     Save the live homepage as one dated, self-contained HTML file in the project root
 ```
 
 Before finishing any change: `npm run lint`, `npm run typecheck`, `npm run build`.
@@ -154,8 +155,26 @@ GitHub → Vercel. Set the environment variables from `.env.example` in Vercel.
 Run `supabase/setup.sql` once in a new Supabase project. Full steps are in
 `README.md`. Do not claim a deployment succeeded without checking the live URL.
 
+- Repository: https://github.com/talhaahad313/pakistan-creator-economy (private, branch `main`)
+- Vercel project: `talha-ahad/pakistan-creator-economy`, connected to the
+  repository, so every push to `main` deploys to production.
+- Production: https://pakistan-creator-economy.vercel.app (first deployed
+  30 November 2026).
+
+### Portal HTML file for the owner
+
+The owner wants a shareable HTML file named **Pakistan Creator Economy Portal**
+with the date in the name, saved in the project root, each time an updated
+version is sent. After deploying a change, run `npm run snapshot`: it writes
+`Pakistan Creator Economy Portal - <D Mon YYYY>.html` (homepage, styles and
+fonts embedded, links pointing to the live site). These files are git-ignored.
+Keep older dated files; do not overwrite them with a different date.
+
 ## Important limitations (current state)
 
+- **Production has no database yet.** No Supabase variables are set in Vercel,
+  so the live site shows demonstration content with a "Preview mode" banner
+  and `/admin` shows the "Connect the database" screen.
 - Verified locally against a stand-in for Supabase (real Postgres engine, real
   migrations and RLS, but a simplified API/auth layer). A first run against a
   real Supabase project is still required.
