@@ -82,7 +82,7 @@ async function UserPanel() {
 function SetupRequired() {
   return (
     <div className="max-w-2xl">
-      <h1 className="font-serif text-[1.75rem] font-semibold tracking-[-0.015em]">Connect the database</h1>
+      <h1 className="font-display text-[1.75rem] font-semibold tracking-[-0.015em]">Connect the database</h1>
       <p className="mt-2 text-sm text-slate">
         The dashboard stores everything in Supabase. Until it is connected, the public site shows
         demonstration content and the dashboard is unavailable.

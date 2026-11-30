@@ -56,7 +56,7 @@ export function PageTitle({
       )}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
-          <h1 className="font-serif text-[1.75rem] font-semibold leading-tight tracking-[-0.015em]">{title}</h1>
+          <h1 className="font-display text-[1.75rem] font-semibold leading-tight tracking-[-0.015em]">{title}</h1>
           {description && <p className="mt-1 max-w-2xl text-sm text-slate">{description}</p>}
         </div>
         {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
@@ -248,7 +248,7 @@ export function StatCard({
   const inner = (
     <>
       <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.06em] text-slate">{label}</p>
-      <p className="mt-2 font-serif text-[2rem] font-semibold leading-none tracking-[-0.02em]">{value}</p>
+      <p className="mt-2 font-display text-[2rem] font-semibold leading-none tracking-[-0.02em]">{value}</p>
       {hint && <p className="mt-2 text-xs text-slate">{hint}</p>}
     </>
   );

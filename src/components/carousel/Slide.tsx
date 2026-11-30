@@ -27,17 +27,17 @@ export type SlideData = {
 };
 
 const PALETTE: Record<SlideBackground, { bg: string; fg: string; muted: string; accent: string; rule: string }> = {
-  light: { bg: "#ffffff", fg: "#171717", muted: "#5c5c5c", accent: "#c3262e", rule: "#d9d9d9" },
-  mist: { bg: "#f4f4f4", fg: "#171717", muted: "#5c5c5c", accent: "#c3262e", rule: "#d0d0d0" },
-  dark: { bg: "#171717", fg: "#ffffff", muted: "#b5b5b5", accent: "#e8525a", rule: "#444444" },
-  brand: { bg: "#c3262e", fg: "#ffffff", muted: "#f6d4d6", accent: "#ffffff", rule: "#dc6b71" },
+  light: { bg: "#ffffff", fg: "#101410", muted: "#4a4f49", accent: "#0e7a43", rule: "#dcdad0" },
+  mist: { bg: "#f1f0ea", fg: "#101410", muted: "#4a4f49", accent: "#0e7a43", rule: "#cfcdc2" },
+  dark: { bg: "#0c3b2a", fg: "#efffe0", muted: "#a9c9b4", accent: "#c8f03c", rule: "#2b5a45" },
+  brand: { bg: "#c8f03c", fg: "#101410", muted: "#3d4a12", accent: "#0c3b2a", rule: "#a5cc24" },
 };
 
-// Fonts are applied with the font-serif / font-sans classes, NOT inline
+// Fonts are applied with the font-display / font-sans classes, NOT inline
 // `fontFamily: var(...)` styles. The exporter decides which web fonts to embed
 // by reading each element's font family; an inline CSS variable hides the real
 // family name from it and the PNG silently falls back to system fonts.
-const SERIF = "font-serif";
+const SERIF = "font-display";
 const SANS = "font-sans";
 const PAD = 88;
 

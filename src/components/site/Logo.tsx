@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SITE_NAME } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
-/** Stacked wordmark: small red "PAKISTAN" over a serif "Creator Economy". */
+/** "pce." mark with the full name beside it in small capitals. */
 export function Logo({
   inverted = false,
   size = "md",
@@ -13,27 +13,29 @@ export function Logo({
   href?: string | null;
 }) {
   const mark = (
-    <span className="inline-flex flex-col leading-none" aria-label={SITE_NAME}>
+    <span className="inline-flex items-center gap-2.5" aria-label={SITE_NAME}>
       <span
         className={cn(
-          "font-sans font-bold uppercase tracking-[0.22em]",
-          inverted ? "text-white" : "text-brand",
-          size === "sm" && "text-[0.5625rem]",
-          size === "md" && "text-[0.625rem]",
-          size === "lg" && "text-xs",
+          "font-display font-extrabold leading-none tracking-[-0.035em]",
+          inverted ? "text-white" : "text-ink",
+          size === "sm" && "text-2xl",
+          size === "md" && "text-[1.875rem]",
+          size === "lg" && "text-5xl",
         )}
       >
-        Pakistan
+        pce<span className={inverted ? "text-lime" : "text-brand"}>.</span>
       </span>
       <span
         className={cn(
-          "font-serif font-semibold tracking-[-0.02em]",
-          inverted ? "text-white" : "text-ink",
-          size === "sm" && "mt-0.5 text-lg",
-          size === "md" && "mt-1 text-[1.5rem] sm:text-[1.75rem]",
-          size === "lg" && "mt-1.5 text-4xl",
+          "border-l pl-2.5 font-sans font-bold uppercase leading-[1.2] tracking-[0.08em]",
+          inverted ? "border-white/25 text-white/75" : "border-rule text-slate",
+          size === "sm" && "text-[0.5rem]",
+          size === "md" && "text-[0.5625rem]",
+          size === "lg" && "text-[0.6875rem]",
         )}
       >
+        Pakistan
+        <br />
         Creator Economy
       </span>
     </span>

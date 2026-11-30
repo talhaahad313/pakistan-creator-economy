@@ -49,7 +49,7 @@ async function LoginContent({ searchParams }: Pick<PageProps<"/admin/login">, "s
 
   return (
     <>
-      <h1 className="font-serif text-2xl font-semibold tracking-[-0.01em]">Sign in</h1>
+      <h1 className="font-display text-2xl font-semibold tracking-[-0.01em]">Sign in</h1>
       {state.status === "not_staff" && (
         <Notice tone="error" className="mt-4">
           {state.email || "This account"} is signed in but is not on the staff list. Ask an admin to add you

@@ -185,7 +185,7 @@ export function ArticleEditor({
                   set("title", e.target.value);
                   if (!slugTouched) setForm((f) => ({ ...f, slug: slugify(e.target.value) }));
                 }}
-                className="field-input font-serif text-lg font-semibold"
+                className="field-input font-display text-lg font-semibold"
               />
             </Field>
 
@@ -535,7 +535,7 @@ export function ArticleEditor({
                 type="checkbox"
                 checked={form.is_featured}
                 onChange={(e) => set("is_featured", e.target.checked)}
-                className="mt-0.5 h-4 w-4 accent-[#c3262e]"
+                className="mt-0.5 h-4 w-4 accent-[#0e7a43]"
               />
               <span>
                 <span className="font-semibold">Feature on the homepage</span>

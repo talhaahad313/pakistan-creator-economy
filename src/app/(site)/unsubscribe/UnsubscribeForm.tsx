@@ -12,7 +12,7 @@ export function UnsubscribeForm({ token }: { token: string }) {
   if (state.status === "unsubscribed") {
     return (
       <div className="text-[0.9375rem] leading-relaxed">
-        <p role="status" className="font-serif text-2xl font-semibold">
+        <p role="status" className="font-display text-2xl font-extrabold">
           {state.message}
         </p>
         <p className="mt-3 text-slate">Changed your mind?</p>
@@ -34,7 +34,7 @@ export function UnsubscribeForm({ token }: { token: string }) {
   if (state.status === "resubscribed") {
     return (
       <div className="text-[0.9375rem] leading-relaxed">
-        <p role="status" className="font-serif text-2xl font-semibold">
+        <p role="status" className="font-display text-2xl font-extrabold">
           {state.message}
         </p>
         <p className="mt-4">

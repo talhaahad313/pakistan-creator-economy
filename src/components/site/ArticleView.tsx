@@ -7,6 +7,7 @@ import {
 } from "@/lib/constants";
 import type { PublicArticle } from "@/lib/types";
 import { displayHost, formatDate, isHttpUrl, readingMinutes } from "@/lib/utils";
+import { DemoBadge } from "./ArticleCard";
 import { ArticleCover } from "./ArticleCover";
 import { Markdown } from "./Markdown";
 
@@ -21,36 +22,35 @@ export function ArticleView({ article }: { article: PublicArticle }) {
 
   return (
     <article>
-      <header className="site-container pt-8 sm:pt-12">
+      <header className="site-container pt-4 sm:pt-8">
         <div className="mx-auto max-w-[52rem]">
-          <nav aria-label="Breadcrumb" className="kicker flex flex-wrap items-center gap-x-2 gap-y-1">
-            <Link href={`/${section.slug}`} className="text-brand hover:underline">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2">
+            <Link
+              href={`/${section.slug}`}
+              className="rounded-full bg-forest px-3 py-1.5 text-xs font-bold uppercase tracking-[0.04em] text-lime hover:bg-ink"
+            >
               {section.label}
             </Link>
             {article.category && (
-              <>
-                <span aria-hidden className="text-rule">/</span>
-                <Link href={`/${section.slug}?topic=${article.category.slug}`} className="text-slate hover:text-brand">
-                  {article.category.name}
-                </Link>
-              </>
+              <Link
+                href={`/${section.slug}?topic=${article.category.slug}`}
+                className="rounded-full border-[1.5px] border-rule px-3 py-1.5 text-xs font-bold uppercase tracking-[0.04em] hover:border-ink"
+              >
+                {article.category.name}
+              </Link>
             )}
-            {article.is_demo && (
-              <span className="border border-ink px-1 py-px text-[0.5625rem] leading-none tracking-[0.12em] text-ink">
-                Demo
-              </span>
-            )}
+            {article.is_demo && <DemoBadge />}
           </nav>
 
-          <h1 className="mt-4 font-serif text-[2.25rem] font-semibold leading-[1.06] tracking-[-0.025em] sm:text-[3.25rem]">
+          <h1 className="mt-4 font-display text-[2.25rem] font-extrabold leading-[1.06] tracking-[-0.035em] sm:text-[3.25rem]">
             {article.title}
           </h1>
 
           {article.excerpt && (
-            <p className="mt-5 font-serif text-xl leading-snug text-slate sm:text-2xl">{article.excerpt}</p>
+            <p className="mt-5 text-xl leading-snug text-slate sm:text-[1.375rem]">{article.excerpt}</p>
           )}
 
-          <dl className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 border-y border-rule py-3 text-[0.8125rem] text-slate">
+          <dl className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-[0.8125rem] font-medium text-slate">
             <div>
               <dt className="sr-only">Published</dt>
               <dd>
@@ -96,14 +96,17 @@ export function ArticleView({ article }: { article: PublicArticle }) {
       <div className="site-container mt-10 pb-16 sm:mt-12">
         <div className="mx-auto max-w-[42.5rem]">
           {article.key_takeaways.length > 0 && (
-            <aside aria-labelledby="takeaways-title" className="mb-10 border-t-2 border-ink bg-mist p-5 sm:p-6">
-              <h2 id="takeaways-title" className="kicker text-brand">
+            <aside aria-labelledby="takeaways-title" className="mb-10 rounded-3xl bg-white p-6 sm:p-7">
+              <h2 id="takeaways-title" className="tile-label text-brand">
                 Key takeaways
               </h2>
               <ul className="mt-3 space-y-2.5">
                 {article.key_takeaways.map((point, i) => (
-                  <li key={i} className="grid grid-cols-[1.5rem_1fr] text-[1.0625rem] leading-snug">
-                    <span aria-hidden className="font-serif font-semibold text-brand">
+                  <li key={i} className="grid grid-cols-[1.5rem_1fr] gap-3 text-[1.0625rem] leading-snug">
+                    <span
+                      aria-hidden
+                      className="mt-0.5 grid h-6 w-6 place-items-center rounded-full bg-lime text-xs font-extrabold"
+                    >
                       {i + 1}
                     </span>
                     <span>{point}</span>
@@ -116,11 +119,13 @@ export function ArticleView({ article }: { article: PublicArticle }) {
           {article.content && <Markdown>{article.content}</Markdown>}
 
           {article.why_it_matters && (
-            <aside aria-labelledby="pk-title" className="mt-10 border-l-[3px] border-brand pl-5">
-              <h2 id="pk-title" className="kicker text-brand">
+            <aside aria-labelledby="pk-title" className="mt-10 rounded-3xl bg-lime p-6 sm:p-7">
+              <h2 id="pk-title" className="tile-label">
                 Why it matters for Pakistani creators
               </h2>
-              <p className="mt-2 font-serif text-xl leading-snug sm:text-[1.375rem]">{article.why_it_matters}</p>
+              <p className="mt-3 font-display text-xl font-bold leading-snug tracking-[-0.02em] sm:text-[1.375rem]">
+                {article.why_it_matters}
+              </p>
             </aside>
           )}
 
@@ -135,7 +140,7 @@ export function ArticleView({ article }: { article: PublicArticle }) {
                     href={article.source_url!}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold underline decoration-brand decoration-[1.5px] underline-offset-4 hover:text-brand"
+                    className="font-bold text-brand hover:underline"
                   >
                     {article.source_name || sourceHost}
                     <span aria-hidden> ↗</span>
@@ -164,7 +169,7 @@ export function ArticleView({ article }: { article: PublicArticle }) {
           {article.tags && article.tags.length > 0 && (
             <ul aria-label="Tags" className="mt-8 flex flex-wrap gap-2">
               {article.tags.map((tag) => (
-                <li key={tag.slug} className="border border-rule px-2.5 py-1 text-xs text-slate">
+                <li key={tag.slug} className="rounded-full border-[1.5px] border-rule px-3 py-1 text-xs font-medium text-slate">
                   {tag.name}
                 </li>
               ))}

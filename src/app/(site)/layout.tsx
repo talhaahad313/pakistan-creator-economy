@@ -12,12 +12,15 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       >
         Skip to content
       </a>
-      {isDemoMode && <DemoBanner />}
-      <Header />
-      <main id="main" className="flex-1">
-        {children}
-      </main>
-      <Footer />
+      {/* The warm canvas belongs to the public site only; the dashboard stays white. */}
+      <div className="flex flex-1 flex-col bg-canvas pb-24 lg:pb-0">
+        {isDemoMode && <DemoBanner />}
+        <Header />
+        <main id="main" className="flex-1">
+          {children}
+        </main>
+        <Footer />
+      </div>
     </>
   );
 }

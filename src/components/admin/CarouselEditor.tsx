@@ -269,7 +269,7 @@ export function CarouselEditor({
                   htmlFor="slide-headline"
                   hint={`${current.headline.length} characters. ${current.slide_type === "stat" ? "A number that appears in the article, e.g. 42%." : current.slide_type === "quote" ? "Only words that were actually said or written." : "Shorter is stronger: aim for under 70."}`}
                 >
-                  <textarea id="slide-headline" value={current.headline} rows={3} maxLength={300} onChange={(e) => patch({ headline: e.target.value })} className="field-input font-serif text-base font-semibold" />
+                  <textarea id="slide-headline" value={current.headline} rows={3} maxLength={300} onChange={(e) => patch({ headline: e.target.value })} className="field-input font-display text-base font-semibold" />
                 </Field>
                 <Field label={current.slide_type === "quote" ? "Who said it" : "Body"} htmlFor="slide-body" hint={`${current.body.length} characters. Aim for under 220 so it stays readable on a phone.`}>
                   <textarea id="slide-body" value={current.body} rows={5} maxLength={600} onChange={(e) => patch({ body: e.target.value })} className="field-input" />
@@ -289,7 +289,7 @@ export function CarouselEditor({
             <div className="mx-auto w-[22.5rem] max-w-full">
               <div className="border border-rule bg-white">
                 <div className="flex items-center gap-2.5 px-3 py-2.5">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink font-serif text-sm font-bold text-white">P</span>
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink font-display text-sm font-bold text-white">P</span>
                   <span className="text-[0.8125rem] font-semibold">{footer.replace(/^@/, "")}</span>
                 </div>
                 <ScaledSlide width={358} slide={current} index={currentIndex} total={slides.length} template={template} footer={footer} />

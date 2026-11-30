@@ -24,13 +24,11 @@ export function Pagination({
     return qs ? `${basePath}?${qs}` : basePath;
   };
 
-  const linkClass =
-    "inline-flex h-10 items-center border border-ink px-4 text-[0.8125rem] font-semibold hover:bg-ink hover:text-white";
-  const disabledClass =
-    "inline-flex h-10 items-center border border-rule px-4 text-[0.8125rem] font-semibold text-stone";
+  const linkClass = "btn btn-outline";
+  const disabledClass = "btn border-[1.5px] border-rule text-stone";
 
   return (
-    <nav aria-label="Pagination" className="mt-12 flex items-center justify-between border-t border-rule pt-6">
+    <nav aria-label="Pagination" className="mt-10 flex items-center justify-between">
       {page > 1 ? (
         <Link href={hrefFor(page - 1)} className={linkClass} rel="prev">
           ← Newer

@@ -25,8 +25,8 @@ export function SubscribeForm({
       <div
         role="status"
         className={cn(
-          "border-l-2 border-brand py-1 pl-4 text-[0.9375rem] font-medium",
-          dark ? "text-white" : "text-ink",
+          "rounded-2xl px-4 py-3 text-[0.9375rem] font-semibold",
+          dark ? "bg-white/10 text-white" : "bg-lime text-ink",
           className,
         )}
       >
@@ -40,7 +40,7 @@ export function SubscribeForm({
       <label htmlFor={`${id}-email`} className="sr-only">
         Email address
       </label>
-      <div className="flex flex-col gap-2 sm:flex-row sm:gap-0">
+      <div className="flex flex-col gap-2 sm:flex-row">
         <input
           id={`${id}-email`}
           name="email"
@@ -52,8 +52,10 @@ export function SubscribeForm({
           aria-describedby={`${id}-consent ${id}-error`}
           aria-invalid={state.status === "error" || undefined}
           className={cn(
-            "h-12 min-w-0 flex-1 border px-4 text-base outline-none placeholder:text-stone focus:border-brand",
-            dark ? "border-white/30 bg-transparent text-white" : "border-ink bg-white text-ink",
+            "h-12 min-w-0 flex-1 rounded-full border-[1.5px] px-5 text-base outline-none placeholder:text-stone",
+            dark
+              ? "border-white/30 bg-transparent text-white focus:border-lime"
+              : "border-rule bg-white text-ink focus:border-ink",
           )}
         />
         {/* Honeypot field, hidden from people and assistive technology. */}
@@ -69,7 +71,10 @@ export function SubscribeForm({
         <button
           type="submit"
           disabled={pending}
-          className="h-12 shrink-0 bg-brand px-6 text-[0.9375rem] font-semibold text-white transition-colors hover:bg-brand-dark disabled:opacity-70"
+          className={cn(
+            "h-12 shrink-0 rounded-full px-6 text-[0.9375rem] font-bold transition-colors disabled:opacity-70",
+            dark ? "bg-lime text-ink hover:bg-white" : "bg-forest text-lime hover:bg-ink",
+          )}
         >
           {pending ? "Subscribing…" : "Subscribe"}
         </button>
@@ -77,7 +82,7 @@ export function SubscribeForm({
       <p
         id={`${id}-error`}
         role="alert"
-        className={cn("mt-2 min-h-5 text-sm font-medium", dark ? "text-[#ff9aa0]" : "text-brand")}
+        className={cn("mt-2 min-h-5 text-sm font-semibold", dark ? "text-[#ffb4a8]" : "text-[#b42318]")}
       >
         {state.status === "error" ? state.message : ""}
       </p>

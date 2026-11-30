@@ -332,7 +332,7 @@ export function EditionBuilder({
                 ["Failed", edition.failed_count],
               ].map(([name, value]) => (
                 <div key={name} className="border border-rule py-2">
-                  <dd className="font-serif text-xl font-semibold">{value}</dd>
+                  <dd className="font-display text-xl font-semibold">{value}</dd>
                   <dt className="text-slate">{name}</dt>
                 </div>
               ))}

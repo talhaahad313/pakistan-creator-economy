@@ -15,7 +15,7 @@ export default function AdminError({
 
   return (
     <div className="max-w-xl border border-[#f0c5c8] bg-white p-6">
-      <h1 className="font-serif text-2xl font-semibold">This page could not be loaded</h1>
+      <h1 className="font-display text-2xl font-semibold">This page could not be loaded</h1>
       <p className="mt-2 text-sm text-slate">
         The dashboard could not read from the database. If you have just connected Supabase, check that{" "}
         <code>supabase/setup.sql</code> has been run. Otherwise try again.

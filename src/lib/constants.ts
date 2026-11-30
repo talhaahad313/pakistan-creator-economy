@@ -20,6 +20,7 @@ export const SECTIONS = [
   {
     slug: "news",
     label: "News",
+    short: "News",
     title: "News",
     allLabel: "All news",
     description:
@@ -28,6 +29,7 @@ export const SECTIONS = [
   {
     slug: "interviews",
     label: "Interviews",
+    short: "Interviews",
     title: "Interviews",
     allLabel: "All interviews",
     description:
@@ -36,6 +38,7 @@ export const SECTIONS = [
   {
     slug: "case-studies",
     label: "Case Studies",
+    short: "Cases",
     title: "Case Studies",
     allLabel: "All case studies",
     description: "How individual creators and creator-led businesses grew, earned and made their decisions.",
@@ -43,6 +46,7 @@ export const SECTIONS = [
   {
     slug: "guides",
     label: "Guides",
+    short: "Guides",
     title: "Guides",
     allLabel: "All guides",
     description: "Step-by-step playbooks and plain-language explainers on how the business of content works.",
@@ -51,10 +55,14 @@ export const SECTIONS = [
 
 export type Section = (typeof SECTIONS)[number]["slug"];
 
-/** Top navigation: the four sections, then the newsletter. */
-export const NAV_ITEMS = [
-  ...SECTIONS.map((s) => ({ href: `/${s.slug}`, label: s.label as string })),
-  { href: "/newsletter", label: "Newsletter" },
+/**
+ * Navigation: Home, then the four sections. `short` is the label on the phone
+ * tab bar. The newsletter is not a tab: it delivers all four sections, so it
+ * is the Subscribe button.
+ */
+export const NAV_ITEMS: { href: string; label: string; short: string }[] = [
+  { href: "/", label: "Home", short: "Home" },
+  ...SECTIONS.map((s) => ({ href: `/${s.slug}`, label: s.label, short: s.short })),
 ];
 
 export const CONTENT_TYPES = [
@@ -103,13 +111,17 @@ export const GEOGRAPHIES = [
 
 export type Geography = (typeof GEOGRAPHIES)[number]["value"];
 
+/**
+ * Who a story is for. `slug` is the public address (/for/<slug>) and `chip`
+ * the short label on the "platform" filter readers see.
+ */
 export const CREATOR_TYPES = [
-  { value: "youtube", label: "YouTube" },
-  { value: "podcast", label: "Podcasting" },
-  { value: "short_form", label: "Instagram & Short-form" },
-  { value: "educator", label: "Educators" },
-  { value: "creator_business", label: "Creator Businesses" },
-  { value: "brands_agencies", label: "Brands & Agencies" },
+  { value: "youtube", label: "YouTube", slug: "youtube", chip: "YouTube" },
+  { value: "podcast", label: "Podcasting", slug: "podcasts", chip: "Podcasts" },
+  { value: "short_form", label: "Instagram & Short-form", slug: "short-form", chip: "Short-form" },
+  { value: "educator", label: "Educators", slug: "educators", chip: "Educators" },
+  { value: "creator_business", label: "Creator Businesses", slug: "creator-businesses", chip: "Creator businesses" },
+  { value: "brands_agencies", label: "Brands & Agencies", slug: "brands", chip: "Brands & agencies" },
 ] as const;
 
 export type CreatorType = (typeof CREATOR_TYPES)[number]["value"];
@@ -205,9 +217,9 @@ export type SlideType = (typeof SLIDE_TYPES)[number]["value"];
 
 export const SLIDE_BACKGROUNDS = [
   { value: "light", label: "White" },
-  { value: "mist", label: "Light grey" },
-  { value: "dark", label: "Near-black" },
-  { value: "brand", label: "Red" },
+  { value: "mist", label: "Off-white" },
+  { value: "dark", label: "Forest green" },
+  { value: "brand", label: "Lime" },
 ] as const;
 
 export type SlideBackground = (typeof SLIDE_BACKGROUNDS)[number]["value"];

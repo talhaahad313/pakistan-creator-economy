@@ -2,7 +2,6 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import {
   PAGE_SIZE,
-  SECTIONS,
   contentTypesIn,
   type ContentType,
   type CreatorType,
@@ -233,42 +232,59 @@ export async function listPublishedSlugs(
 }
 
 export type HomepageData = {
-  featured: PublicArticle | null;
-  /** One entry per navigation section that has stories, in navigation order. */
-  sections: { section: (typeof SECTIONS)[number]; items: PublicArticle[] }[];
+  /** The top story. */
+  lead: PublicArticle | null;
+  /** "Today in 60 seconds": the newest news stories after the lead. */
+  brief: PublicArticle[];
+  caseStudy: PublicArticle | null;
+  interview: PublicArticle | null;
+  guide: PublicArticle | null;
+  /** Everything else, newest first. */
+  more: PublicArticle[];
 };
 
-export async function getHomepageData(): Promise<HomepageData> {
+/**
+ * One screen of the homepage. With a creator type it is the same screen for
+ * one audience (/for/youtube and so on).
+ */
+export async function getHomepageData(creatorType?: CreatorType): Promise<HomepageData> {
   "use cache";
   cacheLife(EDITORIAL_CACHE);
   cacheTag(CACHE_TAGS.articles);
 
-  const featured = await getFeaturedArticle();
-  const excludeIds = featured ? [featured.id] : [];
+  const lead = await getFeaturedArticle(creatorType);
+  const skipLead = lead ? [lead.id] : [];
+  const one = async (section: Section) =>
+    (await listArticles({ section, creatorType, excludeIds: skipLead, pageSize: 1 })).items[0] ?? null;
 
-  const pages = await Promise.all(
-    SECTIONS.map((section) => listArticles({ section: section.slug, excludeIds, pageSize: 3 })),
-  );
+  const [brief, caseStudy, interview, guide] = await Promise.all([
+    listArticles({ section: "news", creatorType, excludeIds: skipLead, pageSize: 3 }).then((r) => r.items),
+    one("case-studies"),
+    one("interviews"),
+    one("guides"),
+  ]);
 
-  return {
-    featured,
-    sections: SECTIONS.map((section, i) => ({ section, items: pages[i].items })).filter(
-      ({ items }) => items.length > 0,
-    ),
-  };
+  const shown = [lead, ...brief, caseStudy, interview, guide].flatMap((a) => (a ? [a.id] : []));
+  const more = shown.length
+    ? (await listArticles({ creatorType, excludeIds: shown, pageSize: 9 })).items
+    : [];
+
+  return { lead, brief, caseStudy, interview, guide, more };
 }
 
-async function getFeaturedArticle(): Promise<PublicArticle | null> {
+async function getFeaturedArticle(creatorType?: CreatorType): Promise<PublicArticle | null> {
   const supabase = getPublicClient();
   if (!supabase) {
-    const all = demoArticles();
+    const all = demoArticles().filter((a) => !creatorType || a.creator_type === creatorType);
     return all.find((a) => a.is_featured) ?? all[0] ?? null;
   }
-  const { data, error } = await supabase
+  let q = supabase
     .from("articles")
     .select(CARD_FIELDS)
     .eq("status", "published")
-    .lte("published_at", new Date().toISOString())
+    .lte("published_at", new Date().toISOString());
+  if (creatorType) q = q.eq("creator_type", creatorType);
+  const { data, error } = await q
     .order("is_featured", { ascending: false })
     .order("published_at", { ascending: false })
     .limit(1)

@@ -34,8 +34,8 @@ export default function EditionPage({ params }: Props) {
         <Suspense fallback={<div aria-busy className="h-96 animate-pulse bg-mist" />}>
           <EditionContent params={params} />
         </Suspense>
-        <div className="mt-14 border-t-2 border-ink pt-6">
-          <h2 className="font-serif text-2xl font-semibold tracking-[-0.01em]">Get the next edition by email</h2>
+        <div className="mt-14 border-t border-rule pt-6">
+          <h2 className="font-display text-2xl font-extrabold tracking-[-0.035em]">Get the next edition by email</h2>
           <SubscribeForm source="edition-page" className="mt-4" />
         </div>
       </div>
@@ -62,7 +62,7 @@ async function EditionContent({ params }: Pick<Props, "params">) {
           </span>
         )}
       </p>
-      <h1 className="mt-3 font-serif text-[2.25rem] font-semibold leading-[1.06] tracking-[-0.025em] sm:text-5xl">
+      <h1 className="mt-3 font-display text-[2.25rem] font-extrabold leading-[1.06] tracking-[-0.035em] sm:text-5xl">
         {edition.subject || edition.title}
       </h1>
       <p className="mt-4 border-y border-rule py-3 text-[0.8125rem] text-slate">

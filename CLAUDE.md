@@ -19,14 +19,14 @@ Southeast Asia, Middle East).
 
 ### The MVP is three public products, plus a private dashboard
 
-1. **Website** whose top navigation names each kind of content, so readers go
-   straight to what they want: News, Interviews, Case Studies, Guides,
-   Newsletter (changed from "Latest / Learn / Newsletter" on 30 November 2026
-   because the owner found the first version complicated). Sections are
-   defined once in `SECTIONS` in `src/lib/constants.ts`; each groups one or
-   more content types. Keep the public UI plain: the homepage is one lead
-   story plus the same three-card row per section, and a section page has a
-   single filter (region). Do not add tabs for future products.
+1. **Website** with four content categories, each a named destination: News,
+   Interviews, Case Studies, Guides. They are defined once in `SECTIONS` in
+   `src/lib/constants.ts`; each groups one or more content types. The
+   newsletter is not a fifth category: it delivers all four, so it is the
+   Subscribe button, not a tab. Readers can also filter by who a story is for
+   (YouTube, Podcasts, Short-form ...): `/for/<slug>` is the homepage for one
+   audience, and section pages take `?for=` and `?region=`. Do not add tabs
+   for future products.
 2. **Newsletter system**: The Creator Brief (weekdays) and The Creator Economy
    Weekly, built and sent from the dashboard.
 3. **Instagram carousel workflow**: an internal tool that turns approved
@@ -52,12 +52,12 @@ Instagram Carousels, Subscribers, Settings.
 ## Project structure
 
 ```
-src/app/(site)/        Public site: home, news, interviews, case-studies, guides, newsletter, articles/[slug], static pages, unsubscribe
+src/app/(site)/        Public site: home, for/[creator], news, interviews, case-studies, guides, newsletter, articles/[slug], static pages, unsubscribe
 src/app/admin/         Dashboard. login/ is public; (panel)/ requires staff
 src/app/admin/(panel)/<section>/actions.ts   Server actions for that section
 src/app/api/unsubscribe/   One-click unsubscribe endpoint for mail apps
 src/app/actions/       Public server actions (subscribe, unsubscribe)
-src/components/site/   Public components (cards, covers, filters, forms; SectionPage.tsx is the shared section layout)
+src/components/site/   Public components (HomeView.tsx is the tile homepage, SectionPage.tsx the shared section layout; cards, covers, filters, forms)
 src/components/admin/  Dashboard components (editors, UI kit)
 src/components/carousel/Slide.tsx   The 1080x1350 slide used for preview AND export
 src/lib/constants.ts   Editorial vocabulary: content types, statuses, regions, templates
@@ -94,20 +94,33 @@ After any change to `supabase/migrations`: `npm run db:check` and `npm run db:bu
 
 ## Brand guidelines
 
-Modern, credible, independent digital publication: editorial, minimal,
-confident. Predominantly white and neutral with strong typography.
+The look is called "Signal" (chosen by the owner on 30 November 2026 from six
+options, for readers aged 16 to 30; it replaced the earlier white, serif and
+red editorial look). It should feel like a well-made app: useful within ten
+seconds on a phone, and finished even when a story has no photo.
 
-- Colours (tokens in `globals.css`): ink `#171717`, paper `#FFFFFF`, mist
-  `#F4F4F4`, stone `#777777` (large or decorative text only), slate `#5C5C5C`
-  (small grey text; passes WCAG AA), rule `#E3E3E3`, brand red `#C3262E`.
-- Red is an accent for kickers, key links and calls to action. Never large red
-  surfaces on the public site.
-- Type: Newsreader (serif) for headlines, Inter for interface and body.
-- Square corners, hairline rules, a heavy top rule on section headings.
-- Avoid: gradients, heavy shadows, rounded card stacks, decorative icons,
-  stock photos, anything that looks like a template or a course platform.
+- Colours (tokens in `globals.css`): canvas `#F1F0EA` (public page
+  background), paper `#FFFFFF` (tiles), ink `#101410`, forest `#0C3B2A`, lime
+  `#C8F03C`, brand green `#0E7A43` (accent text and links; passes WCAG AA on
+  white), slate `#4A4F49` (muted text), mist `#E9E7DE`, rule `#DCDAD0`.
+- Lime is a surface or a highlight behind ink text. Never lime text on white.
+- Type: Bricolage Grotesque (`font-display`, weight 800, tight tracking; use
+  the `.display` class) for headlines, Inter for interface and body.
+- Shapes: tiles with `rounded-3xl`, pills for buttons and filters (`.btn`,
+  `.btn-primary`, `.btn-outline`), labels with a dot (`.tile-label`). No
+  hairline-rule layouts, no drop shadows on tiles.
+- Homepage (`HomeView.tsx`): headline, audience filter, then tiles: top story
+  (forest), "Today in 60 seconds" (white), one case study (lime), one
+  interview (white), one guide (ink), newsletter sign-up, then "More to read".
+  Tiles rearrange themselves when something is missing.
+- Phones get a dark tab bar fixed to the bottom of the screen (Home and the
+  four sections). No hamburger menu.
 - Articles with no image get a generated cover (`ArticleCover.tsx`), one
-  pattern per content type.
+  pattern per content type, in one of three tones (forest, sand, lime).
+- Avoid: gradients, stock photos, more than two filter rows, anything that
+  needs a photo to look finished.
+- The same palette is used in carousel slides (`Slide.tsx`), the email
+  template (`render.ts`), the icon and the social sharing image.
 
 ## Editorial principles (also enforced in the AI prompts)
 
@@ -148,7 +161,7 @@ confident. Predominantly white and neutral with strong typography.
 - **Vocabulary changes** (content types, statuses, regions) must be made in
   `src/lib/constants.ts` and in a new migration together.
 - **Migrations are append-only.** Add a new file; never edit an applied one.
-- **Carousel slides** use `font-serif` / `font-sans` classes and px inline
+- **Carousel slides** use `font-display` / `font-sans` classes and px inline
   styles. Do not put `fontFamily: var(...)` inline: the exporter then cannot
   embed the web fonts and PNGs fall back to system fonts.
 - Server actions return `ActionResult` and are wrapped in `runAction()` so

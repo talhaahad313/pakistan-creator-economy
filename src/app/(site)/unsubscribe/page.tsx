@@ -13,10 +13,10 @@ export default function UnsubscribePage({ searchParams }: PageProps<"/unsubscrib
     <div className="site-container pb-24 pt-12 sm:pt-20">
       <div className="mx-auto max-w-[34rem]">
         <p className="kicker text-brand">Newsletter</p>
-        <h1 className="mt-2 font-serif text-[2.25rem] font-semibold leading-[1.05] tracking-[-0.02em] sm:text-5xl">
+        <h1 className="mt-2 font-display text-[2.25rem] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-5xl">
           Unsubscribe
         </h1>
-        <div className="mt-8 border-t-2 border-ink pt-6">
+        <div className="mt-8 border-t border-rule pt-6">
           <Suspense fallback={<p className="text-slate">Loading…</p>}>
             <UnsubscribeContent searchParams={searchParams} />
           </Suspense>

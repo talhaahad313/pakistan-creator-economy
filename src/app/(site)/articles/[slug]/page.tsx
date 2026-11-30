@@ -98,7 +98,7 @@ async function ArticleContent({ params }: Pick<Props, "params">) {
             href={`/${section.slug}`}
             linkLabel={section.allLabel}
           />
-          <div className="mt-8 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((item) => (
               <ArticleCard key={item.id} article={item} />
             ))}
@@ -118,7 +118,7 @@ function ArticleSkeleton() {
         <div className="mt-3 h-10 w-3/4 bg-mist" />
         <div className="mt-6 h-5 w-2/3 bg-mist" />
       </div>
-      <div className="mx-auto mt-10 aspect-[16/9] max-w-[64rem] bg-mist" />
+      <div className="mx-auto mt-10 aspect-[16/9] max-w-[64rem] rounded-3xl bg-mist" />
     </div>
   );
 }

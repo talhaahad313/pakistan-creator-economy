@@ -21,7 +21,7 @@ export function SectionPage({ slug, searchParams }: { slug: Section; searchParam
   return (
     <>
       <PageHeader title={section.title} description={section.description} />
-      <div className="site-container pb-20">
+      <div className="site-container pb-16">
         <Suspense fallback={<ListingSkeleton />}>
           <Listing section={slug} searchParams={searchParams} />
         </Suspense>

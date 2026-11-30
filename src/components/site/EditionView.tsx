@@ -49,14 +49,14 @@ export function EditionBlocks({
         const storyNumber = storyNumbers[blockIndex];
         const source = block.source_name || displayHost(block.source_url);
         return (
-          <li key={block.id} className="grid grid-cols-[2.25rem_1fr] gap-x-3 border-t border-rule py-5 first:border-t-0 first:pt-0 sm:grid-cols-[3rem_1fr]">
-            <span aria-hidden className="font-serif text-2xl font-semibold leading-none text-brand sm:text-[1.75rem]">
+          <li key={block.id} className="grid grid-cols-[2.25rem_1fr] gap-x-3 border-t border-mist py-5 first:border-t-0 first:pt-0 sm:grid-cols-[3rem_1fr]">
+            <span aria-hidden className="font-display text-2xl font-extrabold leading-none text-brand sm:text-[1.75rem]">
               {block.kind === "story" ? String(storyNumber).padStart(2, "0") : "—"}
             </span>
             <div>
               {block.label && <p className="kicker mb-1.5 text-slate">{block.label}</p>}
               {block.headline && (
-                <h3 className="font-serif text-xl font-semibold leading-[1.2] tracking-[-0.01em]">
+                <h3 className="font-display text-xl font-extrabold leading-[1.2] tracking-[-0.035em]">
                   <BlockLink block={block}>
                     <span className="headline-link">{block.headline}</span>
                   </BlockLink>

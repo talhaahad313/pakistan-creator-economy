@@ -33,7 +33,7 @@ export function ArticleCover({
   className,
 }: CoverProps) {
   return (
-    <div className={cn("relative w-full overflow-hidden bg-mist", aspect, className)}>
+    <div className={cn("relative w-full overflow-hidden rounded-2xl bg-mist", aspect, className)}>
       {image ? (
         <Image
           src={image}
@@ -52,16 +52,16 @@ export function ArticleCover({
   );
 }
 
-const INK = "#171717";
-const MIST = "#f4f4f4";
-const RED = "#c3262e";
+// Three tones, picked from the slug so a story always looks the same.
+const TONES = [
+  { bg: "#0c3b2a", fg: "#efffe0", soft: "#1d5a40", accent: "#c8f03c" }, // forest
+  { bg: "#e4e2d6", fg: "#101410", soft: "#c8c5b6", accent: "#17a05d" }, // sand
+  { bg: "#c8f03c", fg: "#101410", soft: "#a5cc24", accent: "#0c3b2a" }, // lime
+] as const;
 
 export function GeneratedCover({ slug, contentType }: { slug: string; contentType: string }) {
   const h = hashString(slug);
-  const dark = h % 3 === 0;
-  const bg = dark ? INK : MIST;
-  const fg = dark ? "#ffffff" : INK;
-  const soft = dark ? "#3a3a3a" : "#d9d9d9";
+  const { bg, fg, soft, accent: hot } = TONES[h % 3];
   const accent = h % 7;
 
   return (
@@ -72,14 +72,14 @@ export function GeneratedCover({ slug, contentType }: { slug: string; contentTyp
       className="absolute inset-0 h-full w-full"
     >
       <rect width="600" height="400" fill={bg} />
-      {pattern(contentType, { fg, soft, accent, h })}
+      {pattern(contentType, { fg, soft, hot, accent, h })}
     </svg>
   );
 }
 
 function pattern(
   contentType: string,
-  { fg, soft, accent, h }: { fg: string; soft: string; accent: number; h: number },
+  { fg, soft, hot, accent, h }: { fg: string; soft: string; hot: string; accent: number; h: number },
 ) {
   switch (contentType) {
     // Sound-wave rings: conversations and interviews.
@@ -93,7 +93,7 @@ function pattern(
               cx={cx}
               cy={420}
               r={60 + i * 46}
-              stroke={i === accent % 9 ? RED : i % 2 ? soft : fg}
+              stroke={i === accent % 9 ? hot : i % 2 ? soft : fg}
               strokeWidth={i === accent % 9 ? 6 : 2}
             />
           ))}
@@ -114,7 +114,7 @@ function pattern(
                 y={400 - height}
                 width={60}
                 height={height}
-                fill={i === accent % cols ? RED : i % 2 ? soft : fg}
+                fill={i === accent % cols ? hot : i % 2 ? soft : fg}
               />
             );
           })}
@@ -132,7 +132,7 @@ function pattern(
             const x = 75 + (i % cols) * 50;
             const y = 75 + Math.floor(i / cols) * 50;
             const hit = i === target;
-            return <circle key={i} cx={x} cy={y} r={hit ? 17 : 5} fill={hit ? RED : i < target ? fg : soft} />;
+            return <circle key={i} cx={x} cy={y} r={hit ? 17 : 5} fill={hit ? hot : i < target ? fg : soft} />;
           })}
         </g>
       );
@@ -148,7 +148,7 @@ function pattern(
               y1={420}
               x2={100 + i * 70}
               y2={-20}
-              stroke={i === 3 + (accent % 8) ? RED : i % 3 ? soft : fg}
+              stroke={i === 3 + (accent % 8) ? hot : i % 3 ? soft : fg}
               strokeWidth={i === 3 + (accent % 8) ? 14 : 3}
             />
           ))}
@@ -172,7 +172,7 @@ function pattern(
             stroke={fg}
             strokeWidth="4"
           />
-          <circle cx={pts[7][0]} cy={pts[7][1]} r="13" fill={RED} />
+          <circle cx={pts[7][0]} cy={pts[7][1]} r="13" fill={hot} />
         </g>
       );
     }
@@ -190,7 +190,7 @@ function pattern(
                 y={(400 - height) / 2}
                 width={11}
                 height={height}
-                fill={i === 4 + (accent % 14) ? RED : i % 4 === 0 ? soft : fg}
+                fill={i === 4 + (accent % 14) ? hot : i % 4 === 0 ? soft : fg}
               />
             );
           })}

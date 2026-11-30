@@ -49,7 +49,7 @@ export default async function NewsletterPage({ searchParams }: PageProps<"/admin
             <input type="hidden" name="type" value={type.value} />
             <div>
               <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.06em] text-brand">{type.cadence}</p>
-              <h2 className="mt-1 font-serif text-xl font-semibold">{type.label}</h2>
+              <h2 className="mt-1 font-display text-xl font-semibold">{type.label}</h2>
               <p className="mt-1 text-[0.8125rem] text-slate">{type.description}</p>
             </div>
             <button type="submit" className={`${buttonClass("primary")} mt-4 self-start`}>

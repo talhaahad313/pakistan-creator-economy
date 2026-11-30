@@ -16,30 +16,23 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#ffffff",
+          background: "#0c3b2a",
           padding: 72,
-          borderTop: "16px solid #171717",
         }}
       >
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div
-            style={{
-              fontSize: 26,
-              fontWeight: 700,
-              letterSpacing: 8,
-              color: "#c3262e",
-              textTransform: "uppercase",
-            }}
-          >
-            Pakistan
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", fontSize: 54, fontWeight: 800, color: "#efffe0", letterSpacing: -3 }}>
+            pce<span style={{ color: "#c8f03c" }}>.</span>
           </div>
-          <div style={{ fontSize: 104, fontWeight: 700, color: "#171717", letterSpacing: -3, marginTop: 6 }}>
-            Creator Economy
+          <div style={{ fontSize: 22, fontWeight: 700, letterSpacing: 3, color: "#c8f03c", textTransform: "uppercase" }}>
+            Pakistan Creator Economy
           </div>
         </div>
-        <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between" }}>
-          <div style={{ fontSize: 34, color: "#5c5c5c", maxWidth: 820, lineHeight: 1.3 }}>{SITE_TAGLINE}</div>
-          <div style={{ width: 56, height: 56, background: "#c3262e" }} />
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ fontSize: 96, fontWeight: 800, color: "#efffe0", letterSpacing: -4, lineHeight: 1 }}>
+            Pakistan&apos;s creator economy, decoded.
+          </div>
+          <div style={{ fontSize: 32, color: "#b9d8c3", maxWidth: 900, lineHeight: 1.3, marginTop: 28 }}>{SITE_TAGLINE}</div>
         </div>
       </div>
     ),

@@ -23,11 +23,11 @@ export type RenderOptions = {
   isTest?: boolean;
 };
 
-const INK = "#171717";
-const SLATE = "#5c5c5c";
-const RULE = "#e3e3e3";
-const RED = "#c3262e";
-const SERIF = "Georgia, 'Times New Roman', serif";
+const INK = "#101410";
+const SLATE = "#4a4f49";
+const RULE = "#dcdad0";
+const RED = "#0e7a43"; // brand accent (green since the 30 Nov 2026 redesign)
+const SERIF = "'Helvetica Neue', Helvetica, Arial, sans-serif"; // headline stack: email clients cannot load the site's display font
 const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
 export function escapeHtml(value: string): string {
@@ -128,9 +128,9 @@ export function renderEditionEmail(edition: EditionEmailInput, options: RenderOp
 <meta name="color-scheme" content="light only">
 <title>${escapeHtml(subject)}</title>
 </head>
-<body style="margin:0;padding:0;background:#f4f4f4;">
+<body style="margin:0;padding:0;background:#f1f0ea;">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">${escapeHtml(preview)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f4f4;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f0ea;">
 <tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff;border-top:4px solid ${INK};">
 <tr><td style="padding:28px 28px 20px;">

@@ -5,39 +5,42 @@ import { usePathname } from "next/navigation";
 import { NAV_ITEMS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
-/**
- * On phones the row shows the sections only, so all of them fit without
- * scrolling; the newsletter is the Subscribe button beside the logo.
- */
-const itemsFor = (sectionsOnly: boolean) =>
-  sectionsOnly ? NAV_ITEMS.filter((item) => item.href !== "/newsletter") : NAV_ITEMS;
+/** Home also covers the platform pages (/for/youtube and so on). */
+function isActive(pathname: string | null, href: string) {
+  if (!pathname) return false;
+  if (href === "/") return pathname === "/" || pathname.startsWith("/for/");
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
 
-/** One link per section, then the newsletter. Do not add tabs for future products. */
-export function NavLinks({ sectionsOnly = false }: { sectionsOnly?: boolean }) {
-  const pathname = usePathname();
-  const items = itemsFor(sectionsOnly);
+const STYLES = {
+  // Desktop: links inside the white pill in the header.
+  pill: {
+    base: "rounded-full px-4 py-2 text-sm font-semibold whitespace-nowrap transition-colors",
+    on: "bg-ink text-white",
+    off: "text-ink hover:bg-canvas",
+  },
+  // Phones: the dark tab bar fixed to the bottom of the screen.
+  tab: {
+    base: "flex-1 rounded-full px-1 py-2.5 text-center text-[0.75rem] font-semibold whitespace-nowrap transition-colors",
+    on: "bg-lime text-ink",
+    off: "text-white",
+  },
+} as const;
+
+function Links({ variant, pathname }: { variant: keyof typeof STYLES; pathname: string | null }) {
+  const style = STYLES[variant];
   return (
     <>
-      {items.map((item) => {
-        const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+      {NAV_ITEMS.map((item) => {
+        const active = isActive(pathname, item.href);
         return (
           <Link
             key={item.href}
             href={item.href}
             aria-current={active ? "page" : undefined}
-            className={cn(
-              "relative shrink-0 whitespace-nowrap py-3 text-[0.9375rem] font-medium transition-colors hover:text-ink",
-              active ? "text-ink" : "text-slate",
-            )}
+            className={cn(style.base, active ? style.on : style.off)}
           >
-            {item.label}
-            <span
-              aria-hidden
-              className={cn(
-                "absolute inset-x-0 -bottom-px h-0.5 bg-brand transition-opacity",
-                active ? "opacity-100" : "opacity-0",
-              )}
-            />
+            {variant === "tab" ? item.short : item.label}
           </Link>
         );
       })}
@@ -45,15 +48,12 @@ export function NavLinks({ sectionsOnly = false }: { sectionsOnly?: boolean }) {
   );
 }
 
+/** Home, then one link per section. Do not add tabs for future products. */
+export function NavLinks({ variant }: { variant: keyof typeof STYLES }) {
+  return <Links variant={variant} pathname={usePathname()} />;
+}
+
 /** Static fallback used while the client pathname is unavailable. */
-export function NavLinksFallback({ sectionsOnly = false }: { sectionsOnly?: boolean }) {
-  return (
-    <>
-      {itemsFor(sectionsOnly).map((item) => (
-        <Link key={item.href} href={item.href} className="shrink-0 whitespace-nowrap py-3 text-[0.9375rem] font-medium text-slate">
-          {item.label}
-        </Link>
-      ))}
-    </>
-  );
+export function NavLinksFallback({ variant }: { variant: keyof typeof STYLES }) {
+  return <Links variant={variant} pathname={null} />;
 }

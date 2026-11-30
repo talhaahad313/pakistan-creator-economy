@@ -5,33 +5,30 @@ import { NavLinks, NavLinksFallback } from "./NavLinks";
 
 export function Header() {
   return (
-    <header className="border-b border-rule bg-paper">
-      <div className="site-container">
-        <div className="flex items-center justify-between gap-4 pb-3 pt-4 sm:pb-4 sm:pt-5">
+    <>
+      <header className="site-container">
+        <div className="flex items-center justify-between gap-4 py-4 sm:py-5">
           <Logo />
-          <div className="flex items-center gap-8">
-            <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
-              <Suspense fallback={<NavLinksFallback />}>
-                <NavLinks />
-              </Suspense>
-            </nav>
-            <Link
-              href="/newsletter"
-              className="inline-flex h-9 items-center bg-brand px-4 text-[0.8125rem] font-semibold text-white transition-colors hover:bg-brand-dark"
-            >
-              Subscribe
-            </Link>
-          </div>
+          <nav aria-label="Primary" className="hidden gap-0.5 rounded-full bg-white p-1.5 lg:flex">
+            <Suspense fallback={<NavLinksFallback variant="pill" />}>
+              <NavLinks variant="pill" />
+            </Suspense>
+          </nav>
+          <Link href="/newsletter" className="btn btn-primary">
+            Subscribe
+          </Link>
         </div>
-      </div>
-      {/* Phones and tablets: the sections stay visible in their own row. No hamburger. */}
-      <nav aria-label="Sections" className="border-t border-rule lg:hidden">
-        <div className="site-container flex items-center justify-between gap-5 overflow-x-auto sm:justify-start sm:gap-8 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          <Suspense fallback={<NavLinksFallback sectionsOnly />}>
-            <NavLinks sectionsOnly />
-          </Suspense>
-        </div>
+      </header>
+
+      {/* Phones and tablets: an app-style tab bar within thumb reach. */}
+      <nav
+        aria-label="Sections"
+        className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-md rounded-full bg-ink p-1.5 shadow-[0_14px_30px_-10px_rgba(0,0,0,0.55)] lg:hidden"
+      >
+        <Suspense fallback={<NavLinksFallback variant="tab" />}>
+          <NavLinks variant="tab" />
+        </Suspense>
       </nav>
-    </header>
+    </>
   );
 }
