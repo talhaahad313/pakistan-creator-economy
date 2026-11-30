@@ -7,47 +7,54 @@
   "slides": [
     {
       "slide_type": "cover",
-      "headline": "Writing a rate card that brands will actually read",
-      "body": "One page, four sections. What to put in and what to leave out."
+      "headline": "Writing a *rate card* that brands will actually read",
+      "body": "One page, four sections. What to put in and what to leave out.",
+      "art": "rate-card"
     },
     {
       "slide_type": "context",
-      "headline": "Answer three questions before they are asked",
-      "body": "Who watches you, what you offer and what it costs. A brand manager should find all three on one page."
+      "headline": "Answer *three questions* before they are asked",
+      "body": "A brand manager should find all three on one page.\n- Who watches you?\n- What do you offer?\n- What does it cost?",
+      "art": "chat"
     },
     {
       "slide_type": "point",
-      "headline": "1. Your audience in one paragraph",
-      "body": "Who follows you, where they are and what they come to you for. Use your platform analytics and say the date you took them."
+      "headline": "1. Your audience in *one paragraph*",
+      "body": "Who follows you, where they are and what they come to you for. Use your platform analytics and say the date you took them.",
+      "art": "users"
     },
     {
       "slide_type": "point",
       "headline": "2. The formats you offer",
-      "body": "List each one separately: a dedicated video, an integrated mention, a set of stories, a post. Say exactly what the brand receives."
+      "body": "List each one separately and say exactly what the brand receives.\n+ Dedicated video\n+ Integrated mention\n+ Set of stories\n+ Post",
+      "art": "camera"
     },
     {
       "slide_type": "point",
-      "headline": "3. Prices as starting points",
-      "body": "Give a \"from\" price for each format. It shows your range and leaves room for scope, exclusivity and usage rights."
+      "headline": "3. Prices as *starting points*",
+      "body": "Give a “from” price for each format. It shows your range and leaves room for scope, exclusivity and usage rights.",
+      "art": "tag"
     },
     {
       "slide_type": "point",
       "headline": "4. Your terms",
-      "body": "Payment schedule, number of revision rounds and how long the brand may reuse the content."
+      "body": "Put them in writing up front.\n+ Payment schedule\n+ Revision rounds\n+ How long they can reuse it",
+      "art": "shield"
     },
     {
       "slide_type": "point",
-      "headline": "What to leave out",
-      "body": "Vanity metrics, long biographies and any number you could not show a screenshot for."
+      "headline": "What to *leave out*",
+      "body": "If you could not show a screenshot for it, it does not belong.\nx Vanity metrics\nx Long biographies\nx Numbers you cannot prove",
+      "art": "x"
     },
     {
       "slide_type": "pakistan",
-      "headline": "From WhatsApp chat to signed deal",
+      "headline": "From WhatsApp chat to *signed deal*",
       "body": "If your brand deals start in a WhatsApp chat, a clear one-page rate card speeds up the conversation and sets a professional tone."
     },
     {
       "slide_type": "cta",
-      "headline": "One page. Four sections. Only numbers you can prove.",
+      "headline": "*One page.* Four sections. Only numbers you can prove.",
       "body": "Follow for creator economy guides written for Pakistan."
     }
   ]

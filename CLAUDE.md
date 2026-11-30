@@ -60,6 +60,7 @@ src/app/actions/       Public server actions (subscribe, unsubscribe)
 src/components/site/   Public components (HomeView.tsx is the tile homepage, SectionPage.tsx the shared section layout; cards, covers, filters, forms)
 src/components/admin/  Dashboard components (editors, UI kit)
 src/components/carousel/Slide.tsx   The 1080x1350 slide used for preview AND export
+src/components/carousel/SlideArt.tsx   Stickers, icons, shapes and cover illustrations drawn for slides
 src/lib/constants.ts   Editorial vocabulary: content types, statuses, regions, templates
 src/lib/data/public.ts Cached public read layer ("use cache" + tags)
 src/lib/auth.ts        requireStaff / requireAdmin / assertStaff / assertAdmin
@@ -67,11 +68,14 @@ src/lib/supabase/      public (cookie-less), server (session) and browser client
 src/lib/ai/            provider.ts (interface), anthropic.ts, tasks.ts (prompts), source.ts (safe fetch)
 src/lib/email/         render.ts (HTML + text email), send.ts (Resend)
 src/lib/carousel/export.ts   html-to-image + JSZip export with size verification
+content/carousels/     Carousels written as JSON, one file each (rendered by npm run carousels)
 src/lib/demo/content.ts      Demonstration content and default static-page copy
 src/proxy.ts           Session refresh + early redirect for /admin (Next 16 name for middleware)
 supabase/migrations/   SQL migrations (source of truth for the schema)
 supabase/setup.sql     Generated bundle of all migrations (npm run db:bundle)
 scripts/db-check.mjs   Runs migrations in embedded Postgres and tests the security rules
+scripts/carousel-export.mjs  Renders content/carousels to PNGs and looping MP4s with headless Chrome, using Slide.tsx
+scripts/carousel-video.swift Mac video encoder used by the export when ffmpeg is not installed
 scripts/local-supabase.mjs, dev-local.mjs   Local stand-in for Supabase (development only)
 docs/SCHEMA.md         Database documentation
 ```
@@ -87,6 +91,7 @@ npm run typecheck    Generate route types and run tsc
 npm run db:check     Apply migrations to embedded Postgres and run 86 security/workflow checks
 npm run db:bundle    Regenerate supabase/setup.sql from the migrations
 npm run snapshot     Save the live homepage as one dated, self-contained HTML file in the project root
+npm run carousels    Render content/carousels/*.json to 1080x1350 PNGs, looping MP4s and caption.txt in "Instagram Carousels/"
 ```
 
 Before finishing any change: `npm run lint`, `npm run typecheck`, `npm run build`.
@@ -215,6 +220,45 @@ version is sent. After deploying a change, run `npm run snapshot`: it writes
 fonts embedded, links pointing to the live site). These files are git-ignored.
 Keep older dated files. A second snapshot on the same day is saved with
 "(2)" after the date, so nothing is overwritten.
+
+### Carousel look and writing conventions
+
+Slides are the Signal palette turned up for readers aged about 15 to 20
+(asked for by the owner on 30 November 2026): very large Bricolage 800
+headlines, lime highlighter marks, stickers, tape, rounded tiles and small
+drawn illustrations instead of photos. `Slide.tsx` understands three writing
+conventions, in the dashboard and in the JSON files alike:
+
+- `*words*` in a headline or body puts a highlighter mark behind them (keep
+  marks short: a mark never wraps).
+- A point headline starting `1. ` shows the number as a sticker.
+- Body lines starting `+ `, `- ` or `x ` become pills with a tick, an arrow or
+  a cross.
+
+A slide may also name an `art`: a cover illustration (`rate-card`, `email`,
+`five-ways`, `cpm-rpm`) or an icon for its sticker. `art` exists only in the
+JSON files; the database has no column for it, so dashboard slides get the
+default sticker for their type.
+
+### Carousels made outside the dashboard
+
+Until production has a database, carousels are written as JSON files in
+`content/carousels/` and rendered with `npm run carousels` (optionally
+`-- <filter>`, `-- --footer=@handle`, `-- --no-video`). The script compiles
+the real `Slide.tsx`, so the PNGs match a dashboard export. It fails if text
+does not fit a slide, if the brand fonts did not load, or if a PNG is not
+1080 x 1350. Output goes to `Instagram Carousels/` (git-ignored): one folder
+per carousel with `slide-01.png`, `slide-01.mp4` ... and `caption.txt`.
+
+The MP4s are six-second loops of the same slides. Motion is CSS in the export
+script, attached to the `data-a` attributes in the slide markup (which do
+nothing in the dashboard). Rule: everything is visible from the first frame
+and every motion returns to where it started, so a video loops without a jump
+and its first frame is a finished slide. Frames are encoded with ffmpeg if
+installed, otherwise with the Mac's own encoder.
+
+Only make carousels from material that is safe to post: the demonstration
+news, interviews and case studies are invented and must never be posted.
 
 ## Important limitations (current state)
 

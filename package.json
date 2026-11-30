@@ -12,7 +12,8 @@
     "db:check": "node scripts/db-check.mjs",
     "db:bundle": "node scripts/db-bundle.mjs",
     "dev:local": "node scripts/dev-local.mjs",
-    "snapshot": "node scripts/portal-snapshot.mjs"
+    "snapshot": "node scripts/portal-snapshot.mjs",
+    "carousels": "node scripts/carousel-export.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

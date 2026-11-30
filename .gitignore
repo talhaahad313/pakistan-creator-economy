@@ -49,3 +49,6 @@ next-env.d.ts
 
 # dated homepage snapshots for sharing (npm run snapshot)
 /Pakistan Creator Economy Portal*.html
+
+# exported Instagram slides (npm run carousels); the text lives in content/carousels
+/Instagram Carousels/

@@ -267,11 +267,11 @@ export function CarouselEditor({
                 <Field
                   label={current.slide_type === "stat" ? "Figure" : current.slide_type === "quote" ? "Quotation" : "Headline"}
                   htmlFor="slide-headline"
-                  hint={`${current.headline.length} characters. ${current.slide_type === "stat" ? "A number that appears in the article, e.g. 42%." : current.slide_type === "quote" ? "Only words that were actually said or written." : "Shorter is stronger: aim for under 70."}`}
+                  hint={`${current.headline.length} characters. ${current.slide_type === "stat" ? "A number that appears in the article, e.g. 42%." : current.slide_type === "quote" ? "Only words that were actually said or written." : "Shorter is stronger: aim for under 70. Put *stars* around words to highlight them."}`}
                 >
                   <textarea id="slide-headline" value={current.headline} rows={3} maxLength={300} onChange={(e) => patch({ headline: e.target.value })} className="field-input font-display text-base font-semibold" />
                 </Field>
-                <Field label={current.slide_type === "quote" ? "Who said it" : "Body"} htmlFor="slide-body" hint={`${current.body.length} characters. Aim for under 220 so it stays readable on a phone.`}>
+                <Field label={current.slide_type === "quote" ? "Who said it" : "Body"} htmlFor="slide-body" hint={`${current.body.length} characters. Aim for under 220 so it stays readable on a phone. Start a line with + or - or x to turn it into a pill.`}>
                   <textarea id="slide-body" value={current.body} rows={5} maxLength={600} onChange={(e) => patch({ body: e.target.value })} className="field-input" />
                 </Field>
                 <details className="border-t border-rule pt-3">
