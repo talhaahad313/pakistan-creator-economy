@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { STYLE_OPTIONS } from "@/lib/constants";
+import { MOCK_7 } from "../mock7";
 import { MOCKS } from "../mocks";
+
+const PREVIEWS: Record<string, string> = { ...MOCKS, "7": MOCK_7 };
 
 type Props = PageProps<"/style/[n]">;
 
-// PREVIEW ONLY. Styles 1 to 5 as homepage previews; style 6 is the real site.
+// PREVIEW ONLY. Styles 1 to 5 and 7 as homepage previews; style 6 is the real site.
 export function generateStaticParams() {
-  return Object.keys(MOCKS).map((n) => ({ n }));
+  return Object.keys(PREVIEWS).map((n) => ({ n }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -27,8 +30,8 @@ export default function StylePage({ params }: Props) {
 
 async function Preview({ params }: Pick<Props, "params">) {
   const { n } = await params;
-  const html = MOCKS[n];
+  const html = PREVIEWS[n];
   if (!html) notFound();
-  // The markup is our own static design file (src/app/style/mocks.ts), not user input.
+  // The markup is our own static design files (mocks.ts, mock7.ts), not user input.
   return <main dangerouslySetInnerHTML={{ __html: html }} />;
 }

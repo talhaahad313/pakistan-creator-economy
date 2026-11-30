@@ -234,3 +234,86 @@
 }
 @media (prefers-reduced-motion:reduce){.a2-tick span{animation:none}.mock *{transition:none!important}}
 
+/* ============ 7. Festival (owner's TCM Media Festival 2026 identity) ============ */
+.a7{background:#F4ECDC;color:#141212;font-family:var(--f-barlow-body),var(--font-inter),sans-serif;--r:#B00F1B;--k:#141212;--m:#F09A10;--p:#F4ECDC}
+.a7-lab{font:700 14px/1.25 var(--f-barlow),sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.a7-top{background:var(--k);color:var(--p);display:flex;justify-content:space-between;gap:12px;padding:9px clamp(16px,4vw,56px);font-size:12px}
+.a7-top span:last-child{color:var(--m)}
+.a7-nav{display:flex;align-items:center;gap:28px;padding:16px clamp(16px,4vw,56px);border-bottom:3px solid var(--k)}
+.a7-logo{display:flex;align-items:center;gap:12px;margin-right:auto}
+.a7-logo svg{width:60px;height:60px;color:var(--r);flex:none}
+.a7-logo b{font:400 23px/.98 var(--f-anton),Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.a7-logo b span{color:var(--r)}
+.a7-links{display:flex;gap:26px}
+.a7-links a:hover{color:var(--r)}
+.a7-btn{background:var(--r);color:var(--p)!important;padding:13px 18px;white-space:nowrap}
+.a7-hero{display:grid;grid-template-columns:1.05fr .95fr;border-bottom:3px solid var(--k)}
+.a7-claim{padding:46px clamp(16px,4vw,56px) 52px}
+.a7-claim>.a7-lab{color:var(--r)}
+.a7 h1{font:400 clamp(56px,8.6vw,128px)/.92 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:12px}
+.a7 h1 span{color:var(--r)}
+.a7-claim>p:not(.a7-lab){font-size:20px;line-height:1.5;max-width:29em;margin-top:22px}
+.a7-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.a7-cta a{padding:15px 22px;border:3px solid var(--k)}
+.a7-cta a:first-child{background:var(--k);color:var(--p)}
+.a7-cta a:last-child:hover{background:var(--m)}
+.a7-lead{background:var(--r);color:var(--p);padding:36px clamp(16px,4vw,56px) 40px;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:460px}
+.a7-lead .ghost{position:absolute;right:-110px;top:-110px;width:420px;height:420px;color:var(--p);opacity:.16}
+.a7-leadtop{display:flex;align-items:center;gap:14px;position:relative}
+.a7-leadtop svg{width:76px;height:76px;color:var(--p)}
+.a7-leadtop span,.a7-lead small{color:var(--m)}
+.a7-lead h2{font:400 clamp(36px,4.6vw,66px)/.98 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:auto;padding-top:40px;max-width:10.5em;position:relative}
+.a7-lead small{display:block;margin-top:18px;position:relative}
+.a7-tiles{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:3px solid var(--k)}
+.a7-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:38px 16px 34px;transition:filter .15s}
+.a7-tile:hover{filter:brightness(1.08)}
+.a7-tile svg{width:96px;height:96px}
+.a7-tile b{font:400 32px/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:8px}
+.a7 .t-r{background-color:var(--r);color:var(--p)}
+.a7 .t-m{background-color:var(--m);color:var(--k)}
+.a7 .t-k{background-color:var(--k);color:var(--p)}
+.a7 .t-p{background-color:var(--p);color:var(--k)}
+.a7 .t-p .a7-lab{color:var(--r)}
+/* the identity's 45 degree hairline texture */
+.a7 .t-r,.a7 .t-k{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 1px,transparent 1px 8px)}
+.a7 .t-m,.a7 .t-p{background-image:repeating-linear-gradient(135deg,rgba(20,18,18,.07) 0 1px,transparent 1px 8px)}
+.a7-sec{padding:46px clamp(16px,4vw,56px) 56px}
+.a7-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:3px solid var(--k);padding-bottom:10px}
+.a7-h h2{font:400 clamp(34px,4vw,48px)/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase}
+.a7-h a{color:var(--r);white-space:nowrap}
+.a7-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:28px}
+.a7-card .cv{aspect-ratio:16/10;display:grid;place-items:center}
+.a7-card .cv svg{width:30%}
+.a7-card>.a7-lab{display:block;color:var(--r);margin-top:14px}
+.a7-card>b{display:block;font:400 29px/1.04 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:6px}
+.a7-card:hover>b{color:var(--r)}
+.a7-card>p{font-size:17px;line-height:1.45;margin-top:8px;color:#3b3632}
+.a7-brief{background:var(--k);color:var(--p);display:flex;align-items:center;gap:22px 30px;flex-wrap:wrap;padding:34px clamp(16px,4vw,56px)}
+.a7-brief>svg{width:112px;height:112px;flex:none}
+.a7-brief h2{font:400 clamp(36px,4.8vw,64px)/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase}
+.a7-brief h2 span{color:var(--m)}
+.a7-brief div .a7-lab{display:block;margin-top:8px}
+.a7-brief form{display:flex;margin-left:auto;flex:1 1 320px;max-width:440px}
+.a7-brief input{flex:1;min-width:0;border:0;background:var(--p);color:var(--k);padding:16px;font-size:17px}
+.a7-brief button{background:var(--m);color:var(--k);border:0;padding:0 22px;cursor:pointer}
+.a7-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px clamp(16px,4vw,56px) 26px}
+.a7-foot i{display:flex;height:12px;flex:1 1 240px;max-width:420px;border:2px solid var(--k)}
+.a7-foot i b:nth-child(1){flex:40;background:var(--p)}
+.a7-foot i b:nth-child(2){flex:25;background:var(--k)}
+.a7-foot i b:nth-child(3){flex:20;background:var(--r)}
+.a7-foot i b:nth-child(4){flex:15;background:var(--m)}
+@media (max-width:860px){
+  .a7-links,.a7-top span:last-child{display:none}
+  .a7-hero{grid-template-columns:1fr}
+  .a7-lead{min-height:380px}
+  .a7-tiles{grid-template-columns:1fr 1fr}
+  .a7-cards{grid-template-columns:1fr}
+  .a7-brief form{margin-left:0;max-width:none}
+}
+@media (max-width:520px){
+  .a7-logo svg{width:50px;height:50px}
+  .a7-logo b{font-size:19px}
+  .a7-tile svg{width:72px;height:72px}
+  .a7-tile b{font-size:26px}
+  .a7-brief>svg{width:84px;height:84px}
+}
