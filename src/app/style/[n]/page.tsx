@@ -2,17 +2,15 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { STYLE_OPTIONS } from "@/lib/constants";
-import { MOCK_7 } from "../mock7";
-import { MOCK_8, MOCK_9 } from "../mock8-9";
+import { FESTIVAL_STYLES, FestivalHome, FestivalShell, isFestivalStyle } from "../festival";
 import { MOCKS } from "../mocks";
-
-const PREVIEWS: Record<string, string> = { ...MOCKS, "7": MOCK_7, "8": MOCK_8, "9": MOCK_9 };
 
 type Props = PageProps<"/style/[n]">;
 
-// PREVIEW ONLY. Every style except 6 is a homepage preview; style 6 is the real site.
+// PREVIEW ONLY. Styles 1 to 5 are static homepage previews. Styles 7 to 9 are
+// working pages that read the site's stories. Style 6 is the real site.
 export function generateStaticParams() {
-  return Object.keys(PREVIEWS).map((n) => ({ n }));
+  return [...Object.keys(MOCKS), ...FESTIVAL_STYLES].map((n) => ({ n }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -31,8 +29,15 @@ export default function StylePage({ params }: Props) {
 
 async function Preview({ params }: Pick<Props, "params">) {
   const { n } = await params;
-  const html = PREVIEWS[n];
+  if (isFestivalStyle(n)) {
+    return (
+      <FestivalShell v={n}>
+        <FestivalHome v={n} />
+      </FestivalShell>
+    );
+  }
+  const html = MOCKS[n];
   if (!html) notFound();
-  // The markup is our own static design files (mocks.ts, mock7.ts, mock8-9.ts), not user input.
+  // The markup is our own static design file (mocks.ts), not user input.
   return <main dangerouslySetInnerHTML={{ __html: html }} />;
 }

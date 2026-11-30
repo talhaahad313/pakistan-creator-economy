@@ -371,8 +371,8 @@
 .fc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:28px}
 .fc-card .cv{aspect-ratio:16/10;display:grid;place-items:center;background:var(--a);--i1:var(--k);--i2:var(--r);--i3:var(--a)}
 .fc-card .cv svg{width:24%}
-.fc-card:nth-child(2) .cv{background:var(--r);--i1:var(--p);--i2:var(--a);--i3:var(--r)}
-.fc-8 .fc-card:nth-child(3) .cv,.fc-9 .fc-card:nth-child(3) .cv{background:var(--card);box-shadow:inset 0 0 0 2px var(--k);--i3:var(--card)}
+.fc-card:nth-child(3n+2) .cv{background:var(--r);--i1:var(--p);--i2:var(--a);--i3:var(--r)}
+.fc .fc-card:nth-child(3n) .cv{background:var(--card);box-shadow:inset 0 0 0 2px var(--k);--i3:var(--card)}
 .fc-card>.fc-lab{display:block;color:var(--r);margin-top:14px}
 .fc-card>b{display:block;font:400 27px/1.05 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:6px}
 .fc-card:hover>b{color:var(--r)}
@@ -406,4 +406,52 @@
   .fc-logo b{font-size:18px}
   .fc-tile b{font-size:25px}
   .fc-brief>i{width:64px;height:64px;font-size:23px}
+}
+
+/* ============ 7, 8 and 9 as working pages: shared pieces ============ */
+.a7{--a:#F09A10;--card:#FBF5E8}
+.fx-note{background:#141212;color:#F4ECDC;text-align:center;padding:8px 16px;font-size:12px}
+.a7 .fx-note{border-bottom:1px solid #3a3634}
+.fx-demo{display:inline-block;border:2px solid currentColor;padding:0 5px;font-size:10px;line-height:1.5;margin-left:8px;vertical-align:middle}
+.a7-card .cv,.fc-card .cv,.fx-cover{position:relative;overflow:hidden}
+.a7-cards,.fc-cards{row-gap:44px}
+.fx-kick{color:var(--r)}
+.fx-kick a:hover{text-decoration:underline}
+.mock h1.fx-title{font:400 clamp(40px,5.6vw,80px)/.96 var(--f-anton),Impact,sans-serif;text-transform:uppercase;margin-top:10px;max-width:16em}
+.fx-desc{font-size:19px;line-height:1.5;max-width:34em;margin:14px 0 6px;color:#3b3632}
+.fx-empty{margin-top:28px;padding:36px;border:2px solid var(--k);font-size:18px}
+.fx-art{max-width:900px;margin:0 auto;padding:44px clamp(16px,4vw,56px) 24px}
+.mock .fx-art h1.fx-title{font-size:clamp(36px,5vw,68px)}
+.fx-dek{font-size:22px;line-height:1.45;margin-top:16px;color:#3b3632}
+.fx-meta{margin-top:20px;padding:12px 0;border-top:2px solid var(--k);border-bottom:2px solid var(--k)}
+.fx-cover{aspect-ratio:16/8;display:grid;place-items:center;margin-top:28px}
+.fx-cover svg{width:15%}
+.fc .fx-cover{background:var(--a);--i1:var(--k);--i2:var(--r);--i3:var(--a)}
+.fx-take{margin-top:32px;padding:24px 26px;background:var(--card);border:2px solid var(--k)}
+.fx-take h2{color:var(--r)}
+.fx-take ol{list-style:none;padding:0;margin-top:14px;display:grid;gap:12px}
+.fx-take li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:18px;line-height:1.4}
+.fx-take li i{width:28px;height:28px;border-radius:50%;background:var(--r);color:var(--p);display:grid;place-items:center;font:400 15px var(--f-anton),Impact,sans-serif;font-style:normal}
+.fx-prose{margin-top:32px}
+.fx-prose .prose-article{font-size:19px;line-height:1.7;color:var(--k)}
+.fx-prose .prose-article h2{font:400 34px/1.05 var(--f-anton),Impact,sans-serif;text-transform:uppercase;letter-spacing:0}
+.fx-prose .prose-article h3{font:700 21px/1.25 var(--f-barlow),sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.fx-prose .prose-article a{text-decoration-color:var(--r)}
+.fx-prose .prose-article a:hover{color:var(--r)}
+.fx-prose .prose-article blockquote{background:var(--a);color:var(--k);border-radius:0;font-family:inherit;font-weight:600;letter-spacing:0}
+.fx-prose .prose-article img{border-radius:0}
+.fx-prose .prose-article code{background:var(--card);border-radius:0}
+.fx-why{margin-top:36px;padding:26px 28px;background:var(--r);color:var(--p)}
+.fx-why h2{color:var(--a)}
+.fx-why p{font-size:22px;line-height:1.4;font-weight:600;margin-top:10px}
+.fx-src{margin-top:28px;padding-top:16px;border-top:2px solid var(--k);font-size:16px;line-height:1.6;color:#3b3632}
+.fx-src a,.fx-src strong{color:var(--r);font-weight:600}
+.fx-src a:hover{text-decoration:underline}
+@media (max-width:860px){
+  /* On phones the section links stay reachable in a row under the logo. */
+  .a7-nav,.fc-nav{flex-wrap:wrap;row-gap:12px}
+  .a7-links,.fc-links{display:flex;order:3;width:100%;gap:22px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .a7-links::-webkit-scrollbar,.fc-links::-webkit-scrollbar{display:none}
+  .fx-cover svg{width:22%}
+  .fx-dek{font-size:19px}
 }

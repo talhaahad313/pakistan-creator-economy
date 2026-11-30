@@ -14,21 +14,22 @@ export const SITE_DESCRIPTION =
 /**
  * PREVIEW ONLY: the looks the owner is choosing between. While this list
  * exists a bar at the top of every public page switches between them. Style 6
- * is the real site; the others are homepage previews at /style/<n> (7 uses
- * the owner's TCM Media Festival identity; 8 and 9 are toned-down versions of 7). Before
+ * is the real site. 1 to 5 are static homepage previews at /style/<n>. 7 to 9
+ * (the owner's TCM Media Festival identity, and two toned-down versions) are
+ * working pages under /style/<n> with sections and articles. Before
  * launch: keep the chosen look, then delete this list, StyleSwitcher.tsx and
  * src/app/style.
  */
 export const STYLE_OPTIONS = [
-  { n: 1, name: "Friendly teacher", href: "/style/1" },
-  { n: 2, name: "Creator show", href: "/style/2" },
-  { n: 3, name: "Documentary", href: "/style/3" },
-  { n: 4, name: "Explainer", href: "/style/4" },
-  { n: 5, name: "Video-first", href: "/style/5" },
-  { n: 6, name: "Signal", href: "/" },
-  { n: 7, name: "Festival", href: "/style/7" },
-  { n: 8, name: "Festival, calm", href: "/style/8" },
-  { n: 9, name: "Festival, soft yellow", href: "/style/9" },
+  { n: 1, name: "Friendly teacher", href: "/style/1", note: "homepage preview, sample content" },
+  { n: 2, name: "Creator show", href: "/style/2", note: "homepage preview, sample content" },
+  { n: 3, name: "Documentary", href: "/style/3", note: "homepage preview, sample content" },
+  { n: 4, name: "Explainer", href: "/style/4", note: "homepage preview, sample content" },
+  { n: 5, name: "Video-first", href: "/style/5", note: "homepage preview, sample content" },
+  { n: 6, name: "Signal", href: "/", note: "the full working site" },
+  { n: 7, name: "Festival", href: "/style/7", note: "sections and articles open" },
+  { n: 8, name: "Festival, calm", href: "/style/8", note: "sections and articles open" },
+  { n: 9, name: "Festival, soft yellow", href: "/style/9", note: "sections and articles open" },
 ] as const;
 
 /**

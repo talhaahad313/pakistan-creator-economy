@@ -127,9 +127,13 @@ seconds on a phone, and finished even when a story has no photo.
 The owner is still comparing nine looks on the live site. A dark bar at the top
 of every public page (`StyleSwitcher.tsx`, driven by `STYLE_OPTIONS` in
 `constants.ts`) switches between them. Style 6 ("Signal") is the real site.
-Every style except 6 is a homepage preview at `/style/<n>`: static sample
-markup in `src/app/style/` (`mocks.ts`, `mock7.ts`, `mock8-9.ts`, `mocks.css`), `noindex`,
-not connected to the database, and their links do nothing. Style 7
+Styles 1 to 5 are static homepage previews at `/style/<n>` (sample markup in
+`src/app/style/mocks.ts`; their links do nothing). Styles 7 to 9 are working
+pages (`src/app/style/festival.tsx`): `/style/<n>`, `/style/<n>/<section>`
+and `/style/<n>/articles/<slug>` read the same stories as the real site, so
+the owner can click through and read; their Subscribe links go to the real
+newsletter page. All preview styling is in `src/app/style/mocks.css`, and
+every `/style` page is `noindex`. Style 7
 ("Festival") reuses the owner's own TCM Media Festival 2026 identity, with
 the TCM name replaced by Pakistan Creator Economy: sunburst of 36 tapered
 rays, Festival Red `#B00F1B`, Ink `#141212`, Marigold `#F09A10`, Paper

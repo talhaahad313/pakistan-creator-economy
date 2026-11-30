@@ -54,7 +54,8 @@ function Bar({ pathname }: { pathname: string | null }) {
         {current && (
           <p className="hidden shrink-0 text-xs text-white/60 md:block">
             <span className="font-semibold text-white">{current.name}</span>
-            {current.n === 6 ? " · the full working site" : " · homepage preview, sample content"}
+            {" · "}
+            {current.note}
           </p>
         )}
       </div>
