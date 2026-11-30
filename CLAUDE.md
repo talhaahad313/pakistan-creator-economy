@@ -206,8 +206,9 @@ Keep older dated files. A second snapshot on the same day is saved with
   second). Fine for a few thousand subscribers; move to a queue beyond that.
 - No bounce/complaint handling yet (needs Resend webhooks).
 - Subscribe form has a honeypot but no rate limiting or double opt-in.
-- Unknown article URLs render the not-found page with `noindex` but HTTP 200
-  (a consequence of streaming). Unknown top-level paths return 404.
+- Unknown article URLs and unknown `/for/<audience>` URLs render the not-found
+  page with `noindex` but HTTP 200 (a consequence of streaming). Unknown
+  top-level paths return 404.
 - Instagram publishing is manual by design.
 - The source library is manual; RSS fields are stored but nothing polls them.
 
