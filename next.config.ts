@@ -1,0 +1,54 @@
+import type { NextConfig } from "next";
+
+// Allow next/image to optimise images served from the project's Supabase
+// Storage bucket. The host is derived from the public Supabase URL so no
+// code change is needed when the project is connected.
+const supabase = (() => {
+  try {
+    return process.env.NEXT_PUBLIC_SUPABASE_URL ? new URL(process.env.NEXT_PUBLIC_SUPABASE_URL) : null;
+  } catch {
+    return null;
+  }
+})();
+
+const nextConfig: NextConfig = {
+  cacheComponents: true,
+  partialPrefetching: true,
+  turbopack: {
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
+  images: {
+    remotePatterns: supabase
+      ? [
+          {
+            // https in production; http only for the local stand-in (npm run dev:local).
+            protocol: supabase.protocol === "http:" ? "http" : "https",
+            hostname: supabase.hostname,
+            port: supabase.port,
+            pathname: "/storage/v1/object/public/**",
+          },
+        ]
+      : [],
+    // The local stand-in serves images from 127.0.0.1, which the optimiser blocks by default.
+    dangerouslyAllowLocalIP: supabase?.hostname === "127.0.0.1",
+  },
+  async headers() {
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+    ];
+  },
+};
+
+export default nextConfig;
