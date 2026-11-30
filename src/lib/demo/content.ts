@@ -20,11 +20,18 @@ import { CASE_STUDIES } from "./articles/case-studies";
 import { GUIDES } from "./articles/guides";
 import { INTERVIEWS } from "./articles/interviews";
 import { NEWS } from "./articles/news";
+import { TRIALS } from "./articles/trials";
 import { d, type DemoArticle } from "./shared";
 
 export { DEMO_CATEGORIES, type DemoArticle } from "./shared";
 
 export const DEMO_ARTICLES: DemoArticle[] = [...NEWS, ...INTERVIEWS, ...CASE_STUDIES, ...GUIDES];
+
+/**
+ * Sample pieces that can be opened by link but are left out of every list
+ * (voice trials). Not loaded into the database by Settings.
+ */
+export const DEMO_UNLISTED: DemoArticle[] = TRIALS;
 
 const block = (
   slug: string,

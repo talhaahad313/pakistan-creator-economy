@@ -9,7 +9,14 @@ import {
   type NewsletterType,
   type Section,
 } from "../constants";
-import { DEFAULT_PAGES, DEMO_ARTICLES, DEMO_CATEGORIES, DEMO_EDITION } from "../demo/content";
+import {
+  DEFAULT_PAGES,
+  DEMO_ARTICLES,
+  DEMO_CATEGORIES,
+  DEMO_EDITION,
+  DEMO_UNLISTED,
+  type DemoArticle,
+} from "../demo/content";
 import { isSupabaseConfigured } from "../env";
 import { getPublicClient } from "../supabase/public";
 import type { Category, Edition, PublicArticle, SiteSettings, StaticPage } from "../types";
@@ -43,8 +50,8 @@ const DETAIL_FIELDS = `${CARD_FIELDS},content,tags:article_tags(tag:tags(name,sl
 
 // --- Demo adapters ---------------------------------------------------------
 
-function demoArticles(): PublicArticle[] {
-  return DEMO_ARTICLES.map((a) => {
+function demoArticles(source: DemoArticle[] = DEMO_ARTICLES): PublicArticle[] {
+  return source.map((a) => {
     const category = DEMO_CATEGORIES.find((c) => c.slug === a.category);
     return {
       id: a.slug,
@@ -189,7 +196,10 @@ export async function getArticleBySlug(slug: string): Promise<PublicArticle | nu
   cacheTag(CACHE_TAGS.articles);
 
   const supabase = getPublicClient();
-  if (!supabase) return demoArticles().find((a) => a.slug === slug) ?? null;
+  if (!supabase) {
+    // Unlisted samples (voice trials) open by link but never appear in lists.
+    return [...demoArticles(), ...demoArticles(DEMO_UNLISTED)].find((a) => a.slug === slug) ?? null;
+  }
 
   const { data, error } = await supabase
     .from("articles")
@@ -215,7 +225,13 @@ export async function listPublishedSlugs(
   cacheTag(CACHE_TAGS.articles);
 
   const supabase = getPublicClient();
-  if (!supabase) return demoArticles().map((a) => ({ slug: a.slug, updated_at: a.updated_at, is_demo: true }));
+  if (!supabase) {
+    return [...demoArticles(), ...demoArticles(DEMO_UNLISTED)].map((a) => ({
+      slug: a.slug,
+      updated_at: a.updated_at,
+      is_demo: true,
+    }));
+  }
 
   const { data, error } = await supabase
     .from("articles")

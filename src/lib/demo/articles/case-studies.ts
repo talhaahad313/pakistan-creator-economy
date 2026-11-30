@@ -1,4 +1,5 @@
 import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
+import { versionLinks } from "./trials";
 
 /**
  * Ten sample case studies. Format: the starting point, what they did, what
@@ -314,13 +315,16 @@ Find your best five videos from last year. Ask what they share. Then make more o
   // (conversational, a clear opinion, "steal this"), with more substance: the
   // options, the trade-offs, what to measure and how the money works. It does
   // not follow the fixed case-study format. If the owner approves it, this
-  // becomes the pattern for the rest.
+  // becomes the pattern for the rest. Two more versions of the same story, in
+  // other voices, are in ./trials.ts and linked from the top of this one.
   {
     slug: "demo-case-study-coding-teacher-two-languages",
     title: "One course, two languages: what a coding teacher learned by teaching it twice",
     excerpt:
       "Recording a whole course again in a second language sounds like double the work. For one teacher it built a second audience, and a second business.",
     content: `${NOTE}
+
+${versionLinks(1)}
 
 A coding teacher had a channel that was growing nicely in English. Then the same message kept arriving from students at home. They could follow the code. They could not follow the explanation.
 
