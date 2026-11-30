@@ -129,7 +129,9 @@ seconds on a phone, and finished even when a story has no photo.
 
 ### Style preview (temporary, remove before launch)
 
-The owner is still comparing ten looks on the live site. A dark bar at the top
+On 30 November 2026 the owner chose style 6 ("Signal", the real site) as the
+one to fill with content "for now". The other nine stay on the live site for
+comparison until the owner says to remove them. A dark bar at the top
 of every public page (`StyleSwitcher.tsx`, driven by `STYLE_OPTIONS` in
 `constants.ts`) switches between them. Style 6 ("Signal") is the real site.
 Styles 1 to 5 are static homepage previews at `/style/<n>` (sample markup in
@@ -164,11 +166,31 @@ the two `/style` redirects in `next.config.ts`.
 - Do not invent facts, figures, earnings or quotations. Do not exaggerate.
 - Separate verified information from analysis.
 - Concise, clear, useful. British spelling. No clickbait.
+- Voice (asked for by the owner, 30 November 2026): very human and easy to
+  understand. Talk to the reader as "you". Short sentences, everyday words,
+  jargon explained the first time it appears. Readers are 16 to 30.
+- One format per section, so readers learn where to look (documented in
+  `src/lib/demo/shared.ts`): News is what happened / What changed / What it
+  means for you / What to do now. Interviews are Who is talking / The five
+  lessons / Try this week. Case studies are The starting point / What they
+  did / What worked / What did not / What you can copy. Guides are The short
+  version / Step by step / Common mistakes / Quick checklist.
 - AI assists; people publish. AI output is only ever a suggestion inside a
   draft. It works only from source material the editor supplies; if a source
   cannot be read, the assistant says so and stops.
 - Demonstration content is labelled "Demo", is `noindex`, and is excluded from
   the sitemap. Remove it before launch (Settings → Demonstration content).
+  The current set is 40 sample pieces, ten per section
+  (`src/lib/demo/articles/`), written for the owner to judge voice and
+  format. Their news, interviews and case studies describe unnamed,
+  illustrative people and events; real ones need real sources.
+- Owner's decision, 30 November 2026: for now, content is added without the
+  owner approving each piece, and they will approve the style, design and
+  formats as a whole before real publishing starts. Nothing has been built
+  for this yet. The database still requires a recorded approval to publish,
+  so when scheduled publishing is built, decide with the owner how that
+  approval is recorded. Skipping approval never relaxes the rules above: no
+  invented facts, figures or quotations, and every source named and linked.
 
 ## Development conventions
 
