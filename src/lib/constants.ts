@@ -15,8 +15,9 @@ export const SITE_DESCRIPTION =
  * PREVIEW ONLY: the looks the owner is choosing between. While this list
  * exists a bar at the top of every public page switches between them. Style 6
  * is the real site. 1 to 5 are static homepage previews at /style/<n>. 7 to 9
- * (the owner's TCM Media Festival identity, and two toned-down versions) are
- * working pages under /style/<n> with sections and articles. Before
+ * (the owner's TCM Media Festival identity, and two toned-down versions) and
+ * 10 (in the spirit of Axios) are working pages under /style/<n> with
+ * sections and articles. Before
  * launch: keep the chosen look, then delete this list, StyleSwitcher.tsx and
  * src/app/style.
  */
@@ -30,6 +31,7 @@ export const STYLE_OPTIONS = [
   { n: 7, name: "Festival", href: "/style/7", note: "sections and articles open" },
   { n: 8, name: "Festival, calm", href: "/style/8", note: "sections and articles open" },
   { n: 9, name: "Festival, soft yellow", href: "/style/9", note: "sections and articles open" },
+  { n: 10, name: "Smart brief", href: "/style/10", note: "sections and articles open" },
 ] as const;
 
 /**

@@ -24,13 +24,13 @@ function Current() {
 
 function Bar({ pathname }: { pathname: string | null }) {
   // Anything outside /style/<n> is the real site, which is style 6.
-  const active = pathname === null ? null : Number(pathname.match(/^\/style\/(\d)/)?.[1] ?? 6);
+  const active = pathname === null ? null : Number(pathname.match(/^\/style\/(\d+)/)?.[1] ?? 6);
   const current = STYLE_OPTIONS.find((s) => s.n === active);
 
   return (
     <nav aria-label="Design styles" className="sticky top-0 z-50 bg-[#111] font-sans text-white">
       <div className="mx-auto flex max-w-[78rem] items-center gap-3 px-4 py-2 sm:px-8">
-        {/* Nine buttons need the full width of a phone, so the label waits for wider screens. */}
+        {/* The buttons need the full width of a phone, so the label waits for wider screens. */}
         <span className="hidden shrink-0 text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-white/60 sm:inline">
           Style
         </span>
@@ -42,7 +42,7 @@ function Bar({ pathname }: { pathname: string | null }) {
                 aria-current={style.n === active ? "page" : undefined}
                 aria-label={`Style ${style.n}: ${style.name}`}
                 className={cn(
-                  "grid h-8 w-8 place-items-center rounded-full text-[0.8125rem] font-bold transition-colors",
+                  "grid h-7 w-7 place-items-center rounded-full text-[0.75rem] font-bold transition-colors sm:h-8 sm:w-8 sm:text-[0.8125rem]",
                   style.n === active ? "bg-lime text-ink" : "bg-white/10 text-white hover:bg-white/20",
                 )}
               >

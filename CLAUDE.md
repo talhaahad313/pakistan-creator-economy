@@ -129,12 +129,13 @@ seconds on a phone, and finished even when a story has no photo.
 
 ### Style preview (temporary, remove before launch)
 
-The owner is still comparing nine looks on the live site. A dark bar at the top
+The owner is still comparing ten looks on the live site. A dark bar at the top
 of every public page (`StyleSwitcher.tsx`, driven by `STYLE_OPTIONS` in
 `constants.ts`) switches between them. Style 6 ("Signal") is the real site.
 Styles 1 to 5 are static homepage previews at `/style/<n>` (sample markup in
-`src/app/style/mocks.ts`; their links do nothing). Styles 7 to 9 are working
-pages (`src/app/style/festival.tsx`): `/style/<n>`, `/style/<n>/<section>`
+`src/app/style/mocks.ts`; their links do nothing). Styles 7 to 10 are working
+pages (`festival.tsx` for 7 to 9, `brief.tsx` for 10, routed through
+`working.tsx`): `/style/<n>`, `/style/<n>/<section>`
 and `/style/<n>/articles/<slug>` read the same stories as the real site, so
 the owner can click through and read; their Subscribe links go to the real
 newsletter page. All preview styling is in `src/app/style/mocks.css`, and
@@ -148,7 +149,10 @@ Barlow for body, square icon tiles with a 45 degree hairline texture. Styles 8 a
 2026): they liked the red and the paper, and did not like the rays around
 "PCE", the textures and see-through shapes, or the strong marigold. 8 uses
 no yellow (warm sand `#E5D9C1`); 9 uses a soft butter yellow `#F6D878`. Both
-use a plain red disc as the logo and clearer pictogram icons. Once the owner picks:
+use a plain red disc as the logo and clearer pictogram icons. Style 10 ("Smart
+brief") is an original design in the spirit of Axios, asked for by the owner:
+one quiet column of short story cards on white, each giving the news, "Why it
+matters" and the key points, with one colour per section. Once the owner picks:
 build the chosen look properly if it is not 6, then delete `src/app/style`,
 `StyleSwitcher.tsx`, `STYLE_OPTIONS`, the switcher in `(site)/layout.tsx` and
 the two `/style` redirects in `next.config.ts`.

@@ -455,3 +455,76 @@
   .fx-cover svg{width:22%}
   .fx-dek{font-size:19px}
 }
+
+/* ============ 10. Smart brief (in the spirit of Axios) ============ */
+.ax{background:#fff;color:#1b1b1b;font-family:var(--font-inter),system-ui,sans-serif;--ink:#1b1b1b;--mut:#5d6470;--line:#e4e7eb;--acc:#1f56e0}
+.ax-note{background:#f4f5f7;color:var(--mut);text-align:center;font-size:12px;padding:8px 16px;border-bottom:1px solid var(--line)}
+.ax-top{border-bottom:1px solid var(--line)}
+.ax-bar{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:28px;padding:16px 20px}
+.ax-logo{font-weight:900;font-size:24px;letter-spacing:-.04em;margin-right:auto;display:flex;align-items:baseline;gap:10px}
+.ax-logo small{font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.ax-links{display:flex;gap:24px;font-weight:600;font-size:15px}
+.ax-links a:hover{color:var(--acc)}
+.ax-sub{border:1.5px solid var(--ink);border-radius:6px;padding:9px 16px;font-weight:700;font-size:14px;white-space:nowrap}
+.ax-sub:hover{background:var(--ink);color:#fff}
+.ax-wrap{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:64px;padding:40px 20px 72px}
+.ax-feed{max-width:700px;min-width:0}
+.ax-intro h1{font-weight:800;font-size:clamp(30px,3.8vw,42px);line-height:1.08;letter-spacing:-.035em;margin-top:6px}
+.ax-intro>p:last-child{color:var(--mut);font-size:17px;line-height:1.5;margin-top:10px;max-width:34em}
+.ax-story{border-top:3px solid var(--c,var(--acc));padding-top:20px;margin-top:36px}
+.ax-kick{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--c,var(--acc))}
+.ax-kick span{color:var(--mut);font-weight:600}
+.ax-kick a:hover{text-decoration:underline}
+.ax-kick .ax-demo{border:1px solid currentColor;border-radius:4px;padding:0 5px;font-size:10px;line-height:1.5}
+.ax-story h2{font-weight:800;font-size:clamp(23px,2.7vw,29px);line-height:1.15;letter-spacing:-.025em;margin-top:8px}
+.ax-story h2 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.ax-meta{color:var(--mut);font-size:13px;margin-top:8px}
+.ax-img{display:block;position:relative;aspect-ratio:16/9;margin-top:16px;border-radius:8px;overflow:hidden;background:#f4f5f7}
+.ax-lede{font-size:18px;line-height:1.55;margin-top:14px}
+.ax-point{font-size:17px;line-height:1.55;margin-top:14px}
+.ax-point b{font-weight:800}
+.ax-list{list-style:disc;margin:8px 0 0;padding-left:22px;font-size:17px;line-height:1.5}
+.ax-list li{margin-top:6px}
+.ax-list li::marker{color:var(--c,var(--acc))}
+.ax-more{display:inline-block;margin-top:16px;font-weight:700;font-size:15px;color:var(--c,var(--acc))}
+.ax-more:hover{text-decoration:underline}
+.ax-empty{margin-top:32px;padding:28px;border:1px solid var(--line);border-radius:10px;color:var(--mut)}
+.ax-rail{align-self:start;position:sticky;top:64px}
+.ax-box{border:1px solid var(--line);border-radius:10px;padding:20px;background:#fff}
+.ax-box h3{font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1.2}
+.ax-box p{color:var(--mut);font-size:15px;line-height:1.5;margin-top:8px}
+.ax-box form{display:grid;gap:8px;margin-top:14px}
+.ax-box input{border:1px solid #c9ced6;border-radius:6px;padding:11px 12px;font-size:15px;background:#fff;color:var(--ink)}
+.ax-box button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:11px;font-weight:700;font-size:15px;cursor:pointer}
+.ax-box button:hover{background:#1846bb}
+.ax-secs{margin-top:16px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ax-secs a{display:flex;align-items:center;gap:10px;padding:13px 16px;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.ax-secs a:first-child{border-top:0}
+.ax-secs a:hover{background:#f7f8fa}
+.ax-secs a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.ax-secs a span{margin-left:auto;color:var(--mut);font-weight:500;font-size:13px}
+.ax-foot{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:22px 20px;text-align:center}
+.ax-art h1{font-weight:800;font-size:clamp(30px,4.2vw,44px);line-height:1.08;letter-spacing:-.035em;margin-top:10px}
+.ax-art .ax-lede{font-size:20px;line-height:1.5;margin-top:18px}
+.ax-why{border-left:4px solid var(--c,var(--acc));padding:2px 0 2px 16px;margin-top:22px}
+.ax-prose{margin-top:10px}
+.ax-prose .prose-article{font-size:17px;line-height:1.65;color:var(--ink);margin-top:10px}
+.ax-prose .prose-article h2{font:800 22px/1.2 var(--font-inter),sans-serif;letter-spacing:-.02em;text-transform:none}
+.ax-prose .prose-article h3{font:700 18px/1.3 var(--font-inter),sans-serif;letter-spacing:-.01em}
+.ax-prose .prose-article a{color:var(--acc);text-decoration-color:var(--acc)}
+.ax-prose .prose-article blockquote{background:#f4f5f7;border-radius:8px;font-family:inherit;font-weight:600;letter-spacing:0}
+.ax-prose .prose-article img{border-radius:8px}
+.ax-src{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--mut)}
+.ax-src b{color:var(--ink)}
+.ax-src a{color:var(--acc);font-weight:600}
+.ax-src a:hover{text-decoration:underline}
+.ax-next{margin-top:56px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.ax-next+.ax-story{margin-top:14px}
+@media (max-width:900px){
+  .ax-wrap{grid-template-columns:1fr;gap:40px;padding-top:28px}
+  .ax-rail{position:static}
+  .ax-bar{flex-wrap:wrap;gap:12px 16px}
+  .ax-links{order:3;width:100%;gap:22px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .ax-links::-webkit-scrollbar{display:none}
+  .ax-logo small{display:none}
+}
