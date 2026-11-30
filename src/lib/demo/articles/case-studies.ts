@@ -308,45 +308,89 @@ Find your best five videos from last year. Ask what they share. Then make more o
     source_name: SOURCE,
     published_at: d(17, 13),
   },
+  // TRIAL (30 November 2026): the owner asked for this one piece to be rewritten
+  // as a blend of two voices, an Axios-style editor (bold lead-ins, short
+  // bullets, a bottom line) and a Colin and Samir-style creator writer
+  // (conversational, a clear opinion, "steal this"), with more substance: the
+  // options, the trade-offs, what to measure and how the money works. It does
+  // not follow the fixed case-study format. If the owner approves it, this
+  // becomes the pattern for the rest.
   {
     slug: "demo-case-study-coding-teacher-two-languages",
-    title: "A coding teacher who launched the same course in two languages",
+    title: "One course, two languages: what a coding teacher learned by teaching it twice",
     excerpt:
-      "English reached viewers abroad. The local-language version reached the students who needed it most.",
+      "Recording a whole course again in a second language sounds like double the work. For one teacher it built a second audience, and a second business.",
     content: `${NOTE}
 
-## The starting point
+A coding teacher had a channel that was growing nicely in English. Then the same message kept arriving from students at home. They could follow the code. They could not follow the explanation.
 
-A coding teacher taught in English. The channel grew, but many local students wrote to say they could follow the code and not the explanation.
+So the teacher did something most creators avoid. They taught the whole course again, in the local language.
 
-## What they did
+**The big picture:** Most advice says pick one language and stick to it. This teacher treated language as a second product instead. Same lessons, same code, two audiences that want different things.
 
-1. **Recorded the same lessons again in the local language.** Same code, same order, new explanation.
-2. **Kept the technical words in English.** With a plain explanation the first time each one appeared.
-3. **Opened a second channel.** So each audience got videos in one language only.
-4. **Compared the two.** Which lessons were watched to the end, and where people dropped off.
+## Three ways to do it, and why they picked the hardest
 
-## What worked
+There are three ways to reach people in a second language. They are not equal.
 
-The local-language channel grew more slowly, but students finished more lessons and asked better questions.
+- **Subtitles.** The cheapest option. They help people who read quickly. But a beginner struggles to read subtitles and type code at the same time.
+- **Dubbing.** A new voice over the old video, recorded by a person or made by AI. It is fast. It often sounds stiff, because a spoken explanation does not translate word for word.
+- **Recording again.** Teaching the lesson from scratch. The most work, and the only one that sounds like a real teacher in the room.
 
-## What did not
+They chose to record again, with three rules:
 
-Translating word for word. The first attempts sounded stiff. Explaining the idea freshly, the way they would in a classroom, worked far better.
+1. **Same code, same order.** A student can move between the two versions without getting lost.
+2. **Technical words stay in English.** Variable, function, loop. Job adverts, error messages and help pages are all in English, so students need those words. Each one gets a plain explanation the first time it appears.
+3. **A separate channel.** One language per channel. Titles, thumbnails and comments all match, and the app learns exactly who each channel is for.
 
-## What you can copy
+## The trade-off
 
-If your audience speaks two languages, try your best lesson in the other one. Explain the idea again instead of translating the script.`,
+**Yes, but:** it is close to double the recording, plus two comment sections to answer.
+
+- The first attempt was a word-for-word translation of the English script. It sounded like reading, not teaching. They threw it away.
+- What worked was explaining each idea fresh, the way you would to a student sitting next to you, with examples from daily life at home.
+
+## What to measure
+
+**Views will fool you here.** The local-language channel grew more slowly, and for months it looked like the weaker one. Three other signs told the real story:
+
+- **Do people finish?** Look at how much of each lesson gets watched, lesson by lesson.
+- **What do the comments ask?** "What is this?" means people are confused. "How do I do the next thing?" means they are learning.
+- **Do they come back** for lesson two, three and four?
+
+On the first two, the local-language version was clearly ahead.
+
+## The money
+
+**Follow the audience, not the views.** The two channels earn in different ways.
+
+- **English** reaches viewers in many countries. Advertisers usually pay more to reach those viewers.
+- **The local language** reaches students at home. The ad income per view is lower. But these are the viewers most likely to pay for a course priced for them, in their own currency.
+
+One set of lessons. Two different businesses.
+
+## Our take
+
+The lazy version of this story is "translate your content". The real lesson is harder. A second language only works if you are willing to teach again, not just talk again. That effort is exactly why so few people do it, and why the ones who do have so little competition.
+
+## Steal this
+
+1. Pick your **five best lessons**. Not the whole course.
+2. Record them again in the second language. Explain the idea fresh. Do not translate the script.
+3. Run them for a month. Compare finishing, questions and returning viewers with the originals.
+4. Only then decide whether to do the rest.
+
+**The bottom line:** Test with five lessons before you bet a year on fifty.`,
     content_type: "case_study",
     category: "growth-audience",
     geography: "south_asia",
     creator_type: "educator",
     why_it_matters:
-      "Skills teaching in Urdu and regional languages has far fewer good channels than English. That gap is an opening.",
+      "Good skills teaching in Urdu and regional languages is far rarer than in English. For a Pakistani educator, the second language is where the open space is, and where a course priced in rupees can find its buyers.",
     key_takeaways: [
-      "The same lesson can serve two audiences in two languages.",
-      "Keep technical terms, but explain each one simply.",
-      "Explain the idea again. Do not translate line by line.",
+      "Subtitles and dubbing are cheaper, but only recording again sounds like teaching.",
+      "Keep technical words in English and explain each one once, simply.",
+      "Judge the second language by finishing and questions, not by views.",
+      "The two audiences earn differently: one through ads, one through paid courses.",
     ],
     source_name: SOURCE,
     published_at: d(15, 13),
