@@ -1,13 +1,16 @@
 import type { MetadataRoute } from "next";
-import { STATIC_PAGES } from "@/lib/constants";
+import { SECTIONS, STATIC_PAGES } from "@/lib/constants";
 import { isDemoMode, listPublishedSlugs, listSentEditions } from "@/lib/data/public";
 import { siteUrl } from "@/lib/env";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base: MetadataRoute.Sitemap = [
     { url: `${siteUrl}/`, changeFrequency: "daily", priority: 1 },
-    { url: `${siteUrl}/latest`, changeFrequency: "daily", priority: 0.9 },
-    { url: `${siteUrl}/learn`, changeFrequency: "weekly", priority: 0.9 },
+    ...SECTIONS.map((section) => ({
+      url: `${siteUrl}/${section.slug}`,
+      changeFrequency: "daily" as const,
+      priority: 0.9,
+    })),
     { url: `${siteUrl}/newsletter`, changeFrequency: "weekly", priority: 0.8 },
     ...STATIC_PAGES.map((page) => ({
       url: `${siteUrl}/${page.slug}`,

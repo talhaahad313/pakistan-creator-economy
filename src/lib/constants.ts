@@ -11,49 +11,87 @@ export const SITE_TAGLINE =
 export const SITE_DESCRIPTION =
   "A Pakistan-first publication on the creator economy: news, interview breakdowns, case studies and practical playbooks for YouTubers, podcasters, short-form creators and creator-led businesses.";
 
-/** The three launch destinations. Do not add tabs for future products. */
-export const NAV_ITEMS = [
-  { href: "/latest", label: "Latest" },
-  { href: "/learn", label: "Learn" },
-  { href: "/newsletter", label: "Newsletter" },
+/**
+ * Public sections. Each one is a named destination in the top navigation and
+ * has its own page at /<slug>. A section groups one or more content types, so
+ * readers pick what they came for by name.
+ */
+export const SECTIONS = [
+  {
+    slug: "news",
+    label: "News",
+    title: "News",
+    allLabel: "All news",
+    description:
+      "Creator economy developments and new research from Pakistan and the world, each with a short note on why it matters.",
+  },
+  {
+    slug: "interviews",
+    label: "Interviews",
+    title: "Interviews",
+    allLabel: "All interviews",
+    description:
+      "Long conversations with creators and operators, reduced to the lessons you can use.",
+  },
+  {
+    slug: "case-studies",
+    label: "Case Studies",
+    title: "Case Studies",
+    allLabel: "All case studies",
+    description: "How individual creators and creator-led businesses grew, earned and made their decisions.",
+  },
+  {
+    slug: "guides",
+    label: "Guides",
+    title: "Guides",
+    allLabel: "All guides",
+    description: "Step-by-step playbooks and plain-language explainers on how the business of content works.",
+  },
 ] as const;
 
+export type Section = (typeof SECTIONS)[number]["slug"];
+
+/** Top navigation: the four sections, then the newsletter. */
+export const NAV_ITEMS = [
+  ...SECTIONS.map((s) => ({ href: `/${s.slug}`, label: s.label as string })),
+  { href: "/newsletter", label: "Newsletter" },
+];
+
 export const CONTENT_TYPES = [
-  { value: "news", label: "News", plural: "News", section: "latest" },
+  { value: "news", label: "News", plural: "News", section: "news" },
   {
     value: "research_report",
     label: "Research / Report",
     plural: "Research & Reports",
-    section: "latest",
+    section: "news",
   },
   {
     value: "interview_breakdown",
     label: "Interview Breakdown",
     plural: "Interview Breakdowns",
-    section: "learn",
+    section: "interviews",
   },
   {
     value: "case_study",
     label: "Creator Case Study",
     plural: "Case Studies",
-    section: "learn",
+    section: "case-studies",
   },
   {
     value: "practical_guide",
     label: "Practical Guide",
     plural: "Playbooks",
-    section: "learn",
+    section: "guides",
   },
   {
     value: "industry_insight",
     label: "Industry Insight",
     plural: "Explainers",
-    section: "learn",
+    section: "guides",
   },
 ] as const;
 
 export type ContentType = (typeof CONTENT_TYPES)[number]["value"];
-export type Section = "latest" | "learn";
 
 export const GEOGRAPHIES = [
   { value: "global", label: "Global" },
@@ -215,7 +253,11 @@ export const sourceTypeLabel = (v?: string | null) => labelOf(SOURCE_TYPES, v);
 export const templateLabel = (v?: string | null) => labelOf(CAROUSEL_TEMPLATES, v);
 
 export function sectionOf(contentType: string): Section {
-  return CONTENT_TYPES.find((t) => t.value === contentType)?.section ?? "latest";
+  return CONTENT_TYPES.find((t) => t.value === contentType)?.section ?? "news";
+}
+
+export function getSection(slug: Section) {
+  return SECTIONS.find((s) => s.slug === slug)!;
 }
 
 export function contentTypesIn(section: Section): ContentType[] {

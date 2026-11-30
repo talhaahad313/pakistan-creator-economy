@@ -2,6 +2,7 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import {
   PAGE_SIZE,
+  SECTIONS,
   contentTypesIn,
   type ContentType,
   type CreatorType,
@@ -233,40 +234,27 @@ export async function listPublishedSlugs(
 
 export type HomepageData = {
   featured: PublicArticle | null;
-  latest: PublicArticle[];
-  brief: Edition | null;
-  interviews: PublicArticle[];
-  caseStudies: PublicArticle[];
-  guides: PublicArticle[];
+  /** One entry per navigation section that has stories, in navigation order. */
+  sections: { section: (typeof SECTIONS)[number]; items: PublicArticle[] }[];
 };
 
 export async function getHomepageData(): Promise<HomepageData> {
   "use cache";
   cacheLife(EDITORIAL_CACHE);
-  cacheTag(CACHE_TAGS.articles, CACHE_TAGS.editions);
+  cacheTag(CACHE_TAGS.articles);
 
   const featured = await getFeaturedArticle();
-  const exclude = featured ? [featured.id] : [];
+  const excludeIds = featured ? [featured.id] : [];
 
-  const [latest, brief, interviews, caseStudies, guides] = await Promise.all([
-    listArticles({ section: "latest", excludeIds: exclude, pageSize: 6 }),
-    getLatestSentEdition("creator_brief"),
-    listArticles({ contentTypes: ["interview_breakdown"], excludeIds: exclude, pageSize: 3 }),
-    listArticles({ contentTypes: ["case_study"], excludeIds: exclude, pageSize: 3 }),
-    listArticles({
-      contentTypes: ["practical_guide", "industry_insight"],
-      excludeIds: exclude,
-      pageSize: 4,
-    }),
-  ]);
+  const pages = await Promise.all(
+    SECTIONS.map((section) => listArticles({ section: section.slug, excludeIds, pageSize: 3 })),
+  );
 
   return {
     featured,
-    latest: latest.items,
-    brief,
-    interviews: interviews.items,
-    caseStudies: caseStudies.items,
-    guides: guides.items,
+    sections: SECTIONS.map((section, i) => ({ section, items: pages[i].items })).filter(
+      ({ items }) => items.length > 0,
+    ),
   };
 }
 

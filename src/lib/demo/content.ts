@@ -689,8 +689,10 @@ We cover YouTubers, podcasters, short-form video creators, educators and creator
 
 ## What we publish
 
-- **Latest.** Creator economy news and industry developments, with a short explanation of why each one matters.
-- **Learn.** Interview breakdowns, creator case studies, practical playbooks and explainers.
+- **News.** Creator economy developments and new research, with a short explanation of why each one matters.
+- **Interviews.** Long conversations with creators and operators, reduced to the lessons you can use.
+- **Case Studies.** How individual creators and creator-led businesses grew and earned.
+- **Guides.** Practical playbooks and plain-language explainers.
 - **Newsletter.** The Creator Brief on weekdays and The Creator Economy Weekly once a week.
 
 ## Our editorial mix

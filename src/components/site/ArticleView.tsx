@@ -1,8 +1,8 @@
 import Link from "next/link";
 import {
-  contentTypeLabel,
   creatorTypeLabel,
   geographyLabel,
+  getSection,
   sectionOf,
 } from "@/lib/constants";
 import type { PublicArticle } from "@/lib/types";
@@ -15,7 +15,7 @@ import { Markdown } from "./Markdown";
  * preview so editors see exactly what readers will see.
  */
 export function ArticleView({ article }: { article: PublicArticle }) {
-  const section = sectionOf(article.content_type);
+  const section = getSection(sectionOf(article.content_type));
   const sourceHost = displayHost(article.source_url);
   const hasSource = Boolean(article.source_name || article.source_url);
 
@@ -24,15 +24,13 @@ export function ArticleView({ article }: { article: PublicArticle }) {
       <header className="site-container pt-8 sm:pt-12">
         <div className="mx-auto max-w-[52rem]">
           <nav aria-label="Breadcrumb" className="kicker flex flex-wrap items-center gap-x-2 gap-y-1">
-            <Link href={`/${section}`} className="text-brand hover:underline">
-              {section === "latest" ? "Latest" : "Learn"}
+            <Link href={`/${section.slug}`} className="text-brand hover:underline">
+              {section.label}
             </Link>
-            <span aria-hidden className="text-rule">/</span>
-            <span className="text-slate">{contentTypeLabel(article.content_type)}</span>
             {article.category && (
               <>
                 <span aria-hidden className="text-rule">/</span>
-                <Link href={`/${section}?topic=${article.category.slug}`} className="text-slate hover:text-brand">
+                <Link href={`/${section.slug}?topic=${article.category.slug}`} className="text-slate hover:text-brand">
                   {article.category.name}
                 </Link>
               </>

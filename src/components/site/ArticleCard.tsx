@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { contentTypeLabel, geographyLabel, sectionOf } from "@/lib/constants";
+import { contentTypeLabel, geographyLabel, getSection, sectionOf } from "@/lib/constants";
 import type { PublicArticle } from "@/lib/types";
 import { cn, displayHost, formatShortDate } from "@/lib/utils";
 import { ArticleCover } from "./ArticleCover";
@@ -8,7 +8,11 @@ export function articleHref(article: Pick<PublicArticle, "slug">): string {
   return `/articles/${article.slug}`;
 }
 
-/** Red category label followed by geography, e.g. "MONETISATION · PAKISTAN". */
+/**
+ * Red label followed by geography, e.g. "MONETISATION / PAKISTAN". The label is
+ * the topic; with `showType` it is the section instead (used where the story
+ * is shown outside its own section, such as the lead story).
+ */
 export function Kicker({
   article,
   showType = false,
@@ -18,10 +22,9 @@ export function Kicker({
   showType?: boolean;
   className?: string;
 }) {
-  const primary =
-    showType || sectionOf(article.content_type) === "learn"
-      ? contentTypeLabel(article.content_type)
-      : (article.category?.name ?? contentTypeLabel(article.content_type));
+  const primary = showType
+    ? getSection(sectionOf(article.content_type)).label
+    : (article.category?.name ?? contentTypeLabel(article.content_type));
   return (
     <p className={cn("kicker flex flex-wrap items-center gap-x-2 gap-y-1", className)}>
       <span className="text-brand">{primary}</span>
@@ -69,7 +72,7 @@ export function FeatureCard({ article }: { article: PublicArticle }) {
         />
       </Link>
       <div className="flex flex-col justify-center lg:col-span-5">
-        <Kicker article={article} />
+        <Kicker article={article} showType />
         <h2 className="mt-3 font-serif text-[2rem] font-semibold leading-[1.08] tracking-[-0.02em] sm:text-[2.75rem] lg:text-[3rem]">
           <Link href={articleHref(article)}>
             <span className="headline-link">{article.title}</span>

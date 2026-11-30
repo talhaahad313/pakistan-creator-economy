@@ -9,20 +9,20 @@ export default function NotFound() {
           We could not find that page.
         </h1>
         <p className="mt-4 text-[1.0625rem] leading-relaxed text-slate">
-          The story may have been moved or unpublished. Try the latest news or the knowledge library.
+          The story may have been moved or unpublished. Start again from the homepage, or go straight to the news.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Link
-            href="/latest"
+            href="/"
             className="inline-flex h-11 items-center bg-ink px-5 text-[0.875rem] font-semibold text-white hover:bg-brand"
           >
-            Latest news
+            Homepage
           </Link>
           <Link
-            href="/learn"
+            href="/news"
             className="inline-flex h-11 items-center border border-ink px-5 text-[0.875rem] font-semibold hover:bg-ink hover:text-white"
           >
-            Learn
+            News
           </Link>
         </div>
       </div>

@@ -19,8 +19,14 @@ Southeast Asia, Middle East).
 
 ### The MVP is three public products, plus a private dashboard
 
-1. **Website** with exactly three navigation destinations: Latest, Learn,
-   Newsletter. Do not add tabs for future products.
+1. **Website** whose top navigation names each kind of content, so readers go
+   straight to what they want: News, Interviews, Case Studies, Guides,
+   Newsletter (changed from "Latest / Learn / Newsletter" on 30 November 2026
+   because the owner found the first version complicated). Sections are
+   defined once in `SECTIONS` in `src/lib/constants.ts`; each groups one or
+   more content types. Keep the public UI plain: the homepage is one lead
+   story plus the same three-card row per section, and a section page has a
+   single filter (region). Do not add tabs for future products.
 2. **Newsletter system**: The Creator Brief (weekdays) and The Creator Economy
    Weekly, built and sent from the dashboard.
 3. **Instagram carousel workflow**: an internal tool that turns approved
@@ -46,12 +52,12 @@ Instagram Carousels, Subscribers, Settings.
 ## Project structure
 
 ```
-src/app/(site)/        Public site: home, latest, learn, newsletter, articles/[slug], static pages, unsubscribe
+src/app/(site)/        Public site: home, news, interviews, case-studies, guides, newsletter, articles/[slug], static pages, unsubscribe
 src/app/admin/         Dashboard. login/ is public; (panel)/ requires staff
 src/app/admin/(panel)/<section>/actions.ts   Server actions for that section
 src/app/api/unsubscribe/   One-click unsubscribe endpoint for mail apps
 src/app/actions/       Public server actions (subscribe, unsubscribe)
-src/components/site/   Public components (cards, covers, filters, forms)
+src/components/site/   Public components (cards, covers, filters, forms; SectionPage.tsx is the shared section layout)
 src/components/admin/  Dashboard components (editors, UI kit)
 src/components/carousel/Slide.tsx   The 1080x1350 slide used for preview AND export
 src/lib/constants.ts   Editorial vocabulary: content types, statuses, regions, templates

@@ -37,6 +37,13 @@ const nextConfig: NextConfig = {
     // The local stand-in serves images from 127.0.0.1, which the optimiser blocks by default.
     dangerouslyAllowLocalIP: supabase?.hostname === "127.0.0.1",
   },
+  // The first version had two broad tabs. Old links still land somewhere useful.
+  async redirects() {
+    return [
+      { source: "/latest", destination: "/news", permanent: true },
+      { source: "/learn", destination: "/guides", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

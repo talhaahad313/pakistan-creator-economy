@@ -1,7 +1,7 @@
 # Pakistan Creator Economy
 
 A Pakistan-first publication about the creator economy: a public website
-(Latest, Learn, Newsletter), a newsletter system and an Instagram carousel
+(News, Interviews, Case Studies, Guides, Newsletter), a newsletter system and an Instagram carousel
 tool, all managed from a private dashboard at `/admin`.
 
 Built with Next.js 16, TypeScript, Tailwind CSS, Supabase, Resend and the
@@ -154,7 +154,7 @@ Every `git push` to the main branch deploys automatically.
 
 - [ ] The homepage loads and shows no "Preview mode" banner.
 - [ ] `/admin` redirects to the login page; you can sign in.
-- [ ] Create a draft article, publish it, and see it on `/latest`.
+- [ ] Create a draft article, publish it, and see it on its section page (for example `/news`).
 - [ ] Subscribe with your own email on `/newsletter`; it appears under
       Subscribers.
 - [ ] Send yourself a test newsletter; the unsubscribe link works.
@@ -176,8 +176,10 @@ public site, an inbox or Instagram without an admin's approval.
    and a Preview tab). Add key takeaways and "Why it matters for Pakistani
    creators".
 3. Under **Source attribution**, name and link the original source.
-4. Choose the content type, topic, region and creator type. News and research
-   appear under **Latest**; everything else under **Learn**.
+4. Choose the content type, topic, region and creator type. The content type
+   decides the section: News and research appear under **News**, interview
+   breakdowns under **Interviews**, case studies under **Case Studies**,
+   practical guides and industry insights under **Guides**.
 5. Upload a featured image (optional; a generated cover is used otherwise).
 6. **Save draft**, then **Submit for approval**.
 7. An admin opens it, uses **Preview**, then **Approve** or **Reject** (with a

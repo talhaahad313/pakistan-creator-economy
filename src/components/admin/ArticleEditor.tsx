@@ -481,7 +481,7 @@ export function ArticleEditor({
 
         <Card title="Classification">
           <div className="space-y-4">
-            <Field label="Content type" htmlFor="content_type" hint="News and research appear under Latest; everything else under Learn.">
+            <Field label="Content type" htmlFor="content_type" hint="Decides the section: News and research go to News, interview breakdowns to Interviews, case studies to Case Studies, guides and insights to Guides.">
               <select id="content_type" value={form.content_type} onChange={(e) => set("content_type", e.target.value)} className="field-input">
                 {CONTENT_TYPES.map((t) => (
                   <option key={t.value} value={t.value}>

@@ -6,7 +6,7 @@ import { ArticleView } from "@/components/site/ArticleView";
 import { JsonLd } from "@/components/site/Misc";
 import { NewsletterBand } from "@/components/site/NewsletterBand";
 import { SectionHeading } from "@/components/site/SectionHeading";
-import { SITE_NAME, contentTypeLabel, sectionOf } from "@/lib/constants";
+import { SITE_NAME, contentTypeLabel, getSection, sectionOf } from "@/lib/constants";
 import { getArticleBySlug, getRelatedArticles, listPublishedSlugs } from "@/lib/data/public";
 import { siteUrl } from "@/lib/env";
 
@@ -68,7 +68,7 @@ async function ArticleContent({ params }: Pick<Props, "params">) {
   if (!article) notFound();
 
   const related = await getRelatedArticles(article);
-  const section = sectionOf(article.content_type);
+  const section = getSection(sectionOf(article.content_type));
   const url = `${siteUrl}/articles/${article.slug}`;
 
   return (
@@ -94,13 +94,13 @@ async function ArticleContent({ params }: Pick<Props, "params">) {
       {related.length > 0 && (
         <section aria-label="More to read" className="site-container pb-16 sm:pb-20">
           <SectionHeading
-            title={section === "latest" ? "More news" : "Keep learning"}
-            href={`/${section}`}
-            linkLabel="View all"
+            title={`More ${section.label.toLowerCase()}`}
+            href={`/${section.slug}`}
+            linkLabel={section.allLabel}
           />
           <div className="mt-8 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((item) => (
-              <ArticleCard key={item.id} article={item} showType={section === "learn"} />
+              <ArticleCard key={item.id} article={item} />
             ))}
           </div>
         </section>
