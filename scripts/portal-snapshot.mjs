@@ -10,9 +10,11 @@
  * The file opens by double-click with no internet connection: styles and the
  * brand fonts are embedded and scripts are removed. Every link in it points to
  * the live site, so it is a shareable preview, not a second copy of the app.
- * Run it again after a release to produce a new dated file.
+ * Run it again after a release to produce a new dated file. A second snapshot
+ * on the same day is saved as "... (2).html", so an earlier one is never
+ * overwritten.
  */
-import { writeFileSync } from "node:fs";
+import { existsSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -79,7 +81,9 @@ html = html
     `$1<div style="background:#f4f4f4;border-bottom:1px solid #e3e3e3;color:#5c5c5c;font:500 12px/1.5 -apple-system,Segoe UI,Arial,sans-serif;padding:8px 20px;text-align:center">Pakistan Creator Economy Portal &middot; snapshot of the homepage saved ${longDate} &middot; live site: <a href="${base}" style="color:#171717;font-weight:700;text-decoration:underline">${base.replace(/^https?:\/\//, "")}</a></div>`,
   );
 
-const file = join(root, `Pakistan Creator Economy Portal - ${shortDate}.html`);
+const name = `Pakistan Creator Economy Portal - ${shortDate}`;
+let file = join(root, `${name}.html`);
+for (let n = 2; existsSync(file); n++) file = join(root, `${name} (${n}).html`);
 writeFileSync(file, html);
 console.log(`Saved ${file}`);
 console.log(`${(Buffer.byteLength(html) / 1024).toFixed(0)} KB, from ${base}`);

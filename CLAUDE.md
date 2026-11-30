@@ -174,7 +174,8 @@ with the date in the name, saved in the project root, each time an updated
 version is sent. After deploying a change, run `npm run snapshot`: it writes
 `Pakistan Creator Economy Portal - <D Mon YYYY>.html` (homepage, styles and
 fonts embedded, links pointing to the live site). These files are git-ignored.
-Keep older dated files; do not overwrite them with a different date.
+Keep older dated files. A second snapshot on the same day is saved with
+"(2)" after the date, so nothing is overwritten.
 
 ## Important limitations (current state)
 
