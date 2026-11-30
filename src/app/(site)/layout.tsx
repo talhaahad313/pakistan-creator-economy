@@ -1,6 +1,7 @@
 import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { DemoBanner } from "@/components/site/Misc";
+import { StyleSwitcher } from "@/components/site/StyleSwitcher";
 import { isDemoMode } from "@/lib/data/public";
 
 export default function SiteLayout({ children }: LayoutProps<"/">) {
@@ -12,6 +13,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       >
         Skip to content
       </a>
+      <StyleSwitcher />
       {/* The warm canvas belongs to the public site only; the dashboard stays white. */}
       <div className="flex flex-1 flex-col bg-canvas pb-24 lg:pb-0">
         {isDemoMode && <DemoBanner />}

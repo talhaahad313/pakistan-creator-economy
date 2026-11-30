@@ -12,6 +12,22 @@ export const SITE_DESCRIPTION =
   "A Pakistan-first publication on the creator economy: news, interview breakdowns, case studies and practical playbooks for YouTubers, podcasters, short-form creators and creator-led businesses.";
 
 /**
+ * PREVIEW ONLY: the six looks the owner is choosing between. While this list
+ * exists a bar at the top of every public page switches between them. Style 6
+ * is the real site; 1 to 5 are homepage previews at /style/<n>. Before
+ * launch: keep the chosen look, then delete this list, StyleSwitcher.tsx and
+ * src/app/style.
+ */
+export const STYLE_OPTIONS = [
+  { n: 1, name: "Friendly teacher", href: "/style/1" },
+  { n: 2, name: "Creator show", href: "/style/2" },
+  { n: 3, name: "Documentary", href: "/style/3" },
+  { n: 4, name: "Explainer", href: "/style/4" },
+  { n: 5, name: "Video-first", href: "/style/5" },
+  { n: 6, name: "Signal", href: "/" },
+] as const;
+
+/**
  * Public sections. Each one is a named destination in the top navigation and
  * has its own page at /<slug>. A section groups one or more content types, so
  * readers pick what they came for by name.

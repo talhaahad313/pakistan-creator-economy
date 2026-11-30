@@ -1,0 +1,236 @@
+/*
+ * PREVIEW ONLY. Styles 1 to 5 of the homepage design options, shown at
+ * /style/1 ... /style/5 so the owner can compare them with the live look
+ * (style 6). Generated from the design options file; delete this folder once
+ * a style has been chosen. Class names are prefixed (.a1 ... .a5), so nothing
+ * here touches the real site.
+ */
+.mock{color:#111;min-height:100vh}
+:where(.mock a){color:inherit;text-decoration:none}
+.mock ul,.mock ol{margin:0}
+/* generated artwork, used in place of photos */
+.vz-stripes{background:repeating-linear-gradient(135deg,var(--c1) 0 10px,var(--c2) 10px 22px)}
+.vz-rings{background:repeating-radial-gradient(circle at 28% 78%,var(--c1) 0 2px,transparent 2px 15px),var(--c2)}
+.vz-dots{background:radial-gradient(var(--c1) 2px,transparent 2.6px) 0 0/15px 15px,var(--c2)}
+.vz-sun{background:radial-gradient(circle at 70% 42%,var(--c1) 0 27%,transparent 27.6%),var(--c2)}
+.vz-bars{background:repeating-linear-gradient(90deg,var(--c1) 0 7px,transparent 7px 21px) center/70% 56% no-repeat,var(--c2)}
+
+/* ============ 1. Friendly teacher (Ali Abdaal spirit) ============ */
+.a1{background:#FBF5EA;color:#2A2622;font-family:var(--f-dm),var(--font-inter),sans-serif;padding:0 clamp(18px,4vw,56px) 56px}
+.a1-nav{display:flex;align-items:center;gap:22px;padding:22px 0}
+.a1-logo{font:700 19px var(--f-fraunces),Georgia,serif;margin-right:auto;display:flex;align-items:center;gap:10px}
+.a1-logo i{width:24px;height:24px;border-radius:50%;background:#F26B4E;box-shadow:9px 0 0 -3px #FFC94D;margin-right:6px}
+.a1-links{display:flex;gap:24px;font-weight:500;font-size:15px}
+.a1-links a:hover{color:#F26B4E}
+.a1-btn{background:#2A2622;color:#FBF5EA!important;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.a1-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:34px 0 56px}
+.a1-hand{font:600 27px var(--f-caveat),cursive;color:#F26B4E}
+.a1 h1{font:700 clamp(34px,5vw,60px)/1.05 var(--f-fraunces),Georgia,serif;letter-spacing:-.02em;margin-top:4px}
+.a1 h1 em{color:#F26B4E}
+.a1-sub{font-size:18px;line-height:1.55;color:#5d564e;margin-top:18px;max-width:34em}
+.a1-form{display:flex;gap:8px;margin-top:26px;background:#fff;padding:7px;border-radius:999px;box-shadow:0 14px 34px -14px rgba(70,45,10,.3);max-width:480px}
+.a1-form input{flex:1;border:0;outline:0;padding:0 16px;background:transparent;min-width:0;color:inherit}
+.a1-form button{border:0;background:#F26B4E;color:#fff;font-weight:700;font-size:15px;padding:13px 20px;border-radius:999px;white-space:nowrap;cursor:pointer}
+.a1-fine{font-size:13px;color:#8a8177;margin-top:12px}
+.a1-stack{position:relative;height:330px}
+.a1-stack div{position:absolute;width:72%;border-radius:22px;padding:22px;box-shadow:0 20px 40px -20px rgba(70,45,10,.4)}
+.a1-stack small{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.a1-stack b{display:block;font:700 21px/1.2 var(--f-fraunces),serif;margin-top:8px}
+.a1-stack .s1{background:#CFE8F7;top:0;left:0;transform:rotate(-6deg)}
+.a1-stack .s2{background:#FFE39A;top:92px;right:0;transform:rotate(5deg)}
+.a1-stack .s3{background:#fff;bottom:0;left:9%;transform:rotate(-2deg)}
+.a1 h2{font:700 28px/1.2 var(--f-fraunces),serif;letter-spacing:-.01em}
+.a1-start{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0 52px}
+.a1-start a{border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px;min-height:190px;transition:transform .15s}
+.a1-start a:hover{transform:translateY(-4px)}
+.a1-start i{width:38px;height:38px;border-radius:12px;background:rgba(42,38,34,.9);color:#fff;display:grid;place-items:center;font:700 16px var(--f-fraunces),serif;font-style:normal}
+.a1-start b{font:700 22px var(--f-fraunces),serif;margin-top:6px}
+.a1-start span{font-size:15px;line-height:1.45;color:#4c463f}
+.a1-start u{margin-top:auto;text-decoration:none;font-weight:700;font-size:14px}
+.a1-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.a1-card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px -20px rgba(70,45,10,.35)}
+.a1-card .th{height:150px}
+.a1-card .bd{padding:18px 20px 22px}
+.a1-tag{display:inline-block;font-weight:700;font-size:12px;padding:5px 11px;border-radius:999px;background:#FFE1D8;color:#B4472F}
+.a1-card h3{font:700 20px/1.25 var(--f-fraunces),serif;margin-top:10px}
+.a1-card p{font-size:13px;color:#8a8177;margin-top:10px}
+
+/* ============ 2. Creator show (Colin and Samir spirit) ============ */
+.a2{background:#F4EFE4;color:#0E0E10;font-family:var(--f-archivo),var(--font-inter),sans-serif;--ink:#0E0E10}
+.a2-top{display:flex;justify-content:space-between;gap:12px;font:500 11px var(--f-plex),monospace;padding:9px clamp(16px,3vw,40px);border-bottom:2px solid var(--ink);text-transform:uppercase;letter-spacing:.06em}
+.a2-mast{padding:20px clamp(16px,3vw,40px) 16px;display:flex;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;border-bottom:2px solid var(--ink)}
+.a2-mast h1{font:400 clamp(30px,5.2vw,66px)/.9 var(--f-archivo-black),var(--f-archivo),sans-serif;letter-spacing:-.03em;text-transform:uppercase;margin-right:auto}
+.a2-mast h1 span{color:#1F4BFF}
+.a2-pills{display:flex;gap:9px;flex-wrap:wrap}
+.a2-pills a{border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;background:#fff;box-shadow:3px 3px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.a2-pills a:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.a2-pills a.sub{background:#FF5A1F;color:#fff}
+.a2-tick{background:#1F4BFF;color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:9px 0;white-space:nowrap;overflow:hidden;border-bottom:2px solid var(--ink)}
+.a2-tick span{display:inline-block;animation:a2m 30s linear infinite}
+@keyframes a2m{to{transform:translateX(-50%)}}
+.a2-hero{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;padding:28px clamp(16px,3vw,40px)}
+.a2-th{position:relative;border:2px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
+.a2-feat .a2-th{aspect-ratio:16/9}
+.a2-badge{position:absolute;top:12px;left:12px;background:#FFD23F;border:2px solid var(--ink);border-radius:8px;font-weight:900;font-size:12px;padding:4px 9px;text-transform:uppercase;letter-spacing:.04em}
+.a2-dur{position:absolute;bottom:12px;right:12px;background:var(--ink);color:#fff;border-radius:6px;font:500 12px var(--f-plex),monospace;padding:4px 8px}
+.a2-play{position:absolute;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:grid;place-items:center}
+.a2-play::after{content:"";border-left:22px solid var(--ink);border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.a2-feat h2{font:400 clamp(26px,3.4vw,42px)/1.02 var(--f-archivo-black),sans-serif;letter-spacing:-.02em;margin-top:20px}
+.a2-feat p{font-size:17px;line-height:1.5;margin-top:10px;max-width:38em;font-weight:500}
+.a2-top3{background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:20px;align-self:start}
+.a2-top3 h3{font:400 15px var(--f-archivo-black),sans-serif;text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:#fff;display:inline-block;padding:5px 10px;border-radius:6px}
+.a2-top3 ol{list-style:none;padding:0;margin-top:6px}
+.a2-top3 li{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:15px 0;border-bottom:2px dashed #cfc9bb}
+.a2-top3 li:last-child{border:0;padding-bottom:4px}
+.a2-top3 li i{font:400 34px/1 var(--f-archivo-black),sans-serif;color:#FF5A1F;font-style:normal}
+.a2-top3 li b{font-weight:700;font-size:16px;line-height:1.25}
+.a2-top3 li small{display:block;font:500 11px var(--f-plex),monospace;text-transform:uppercase;color:#666;margin-top:5px}
+.a2-row{padding:8px clamp(16px,3vw,40px) 40px}
+.a2-rowh{display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid var(--ink);padding-top:14px}
+.a2-rowh h3{font:400 30px var(--f-archivo-black),sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.a2-rowh a{font-weight:700;font-size:14px;border-bottom:2px solid #FF5A1F}
+.a2-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:18px}
+.a2-cards .a2-th{aspect-ratio:16/10;box-shadow:4px 4px 0 var(--ink)}
+.a2-cards b{display:block;font-weight:900;font-size:19px;line-height:1.2;margin-top:14px}
+.a2-cards small{display:block;font:500 11px var(--f-plex),monospace;text-transform:uppercase;color:#555;margin-top:7px}
+
+/* ============ 3. Documentary (Johnny Harris spirit) ============ */
+.a3{background:#0F100D;color:#E9E2D0;font-family:var(--f-plex),ui-monospace,monospace}
+.a3-bar{display:flex;gap:8px 18px;justify-content:space-between;flex-wrap:wrap;padding:11px clamp(16px,4vw,56px);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9b957f;border-bottom:1px solid #2b2c25}
+.a3-nav{display:flex;align-items:center;gap:26px;padding:18px clamp(16px,4vw,56px);position:relative;z-index:2}
+.a3-logo{font:700 24px var(--f-barlow),sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-right:auto}
+.a3-logo span{color:#F2B632}
+.a3-links{display:flex;gap:24px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.a3-links a:hover{color:#F2B632}
+.a3-sub{border:1px solid #F2B632;color:#F2B632!important;padding:8px 14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.a3-hero{position:relative;padding:44px clamp(16px,4vw,56px) 76px;overflow:hidden}
+.a3-map{position:absolute;inset:0;width:100%;height:100%}
+.a3-hero>*:not(.a3-map){position:relative}
+.a3-file{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#F2B632}
+.a3-hero h1{font:700 clamp(42px,7.6vw,108px)/.9 var(--f-barlow),Impact,sans-serif;text-transform:uppercase;max-width:9.5em;margin-top:14px}
+.a3-hl{position:relative;color:#F2B632;white-space:nowrap}
+.a3-hl svg{position:absolute;left:-7%;top:-10%;width:114%;height:124%;overflow:visible}
+.a3-dek{font-size:15px;line-height:1.7;color:#bdb6a2;max-width:44em;margin-top:24px}
+.a3-cta{display:inline-block;margin-top:26px;background:#E9E2D0;color:#0F100D!important;padding:13px 20px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.a3-note{position:absolute!important;right:clamp(16px,7vw,110px);top:27%;font:600 25px/1.1 var(--f-caveat),cursive;color:#F2B632;transform:rotate(-5deg);max-width:9em;text-align:center}
+.a3-ch{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2b2c25;border-bottom:1px solid #2b2c25}
+.a3-ch a{padding:24px clamp(16px,2vw,28px) 26px;border-right:1px solid #2b2c25;display:block;transition:background .15s}
+.a3-ch a:last-child{border-right:0}
+.a3-ch a:hover{background:#17180f}
+.a3-ch small{font-size:11px;letter-spacing:.14em;color:#9b957f;text-transform:uppercase}
+.a3-ch b{display:block;font:700 34px/1 var(--f-barlow),sans-serif;text-transform:uppercase;margin-top:10px}
+.a3-ch span{display:block;font-size:13px;line-height:1.6;color:#bdb6a2;margin-top:10px}
+.a3-ev{padding:44px clamp(16px,4vw,56px) 60px}
+.a3-ev>small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9b957f}
+.a3-evg{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.a3-evg a{background:#E9E2D0;color:#1b1b16;padding:12px 12px 20px;position:relative;box-shadow:0 22px 40px -18px #000;display:block}
+.a3-evg a:nth-child(1){transform:rotate(-1.6deg)}
+.a3-evg a:nth-child(2){transform:rotate(1.1deg) translateY(10px)}
+.a3-evg a:nth-child(3){transform:rotate(-.6deg)}
+.a3-evg a::before{content:"";position:absolute;top:-12px;left:50%;width:92px;height:24px;margin-left:-46px;background:rgba(242,182,50,.75);transform:rotate(-2deg)}
+.a3-evg .ph{aspect-ratio:4/3}
+.a3-evg small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:12px;color:#6a6555}
+.a3-evg b{display:block;font:700 26px/1.02 var(--f-barlow),sans-serif;text-transform:uppercase;margin-top:6px}
+
+/* ============ 4. Explainer (Vox spirit) ============ */
+.a4{background:#fff;color:#111;font-family:var(--f-franklin),var(--font-inter),sans-serif}
+.a4-nav{display:flex;align-items:center;gap:24px;padding:14px clamp(16px,3vw,40px);border-bottom:1px solid #111}
+.a4-logo{font-weight:900;font-size:20px;letter-spacing:-.04em;background:#111;color:#FFF200!important;padding:7px 11px;margin-right:auto;white-space:nowrap}
+.a4-links{display:flex;gap:22px;font-weight:800;font-size:12px;letter-spacing:.09em;text-transform:uppercase}
+.a4-links a:hover{background:linear-gradient(transparent 60%,#FFF200 60%)}
+.a4-sub{font-weight:800;font-size:12px;letter-spacing:.09em;text-transform:uppercase;background:#FFF200;border:1px solid #111;padding:9px 14px;white-space:nowrap}
+.a4-hero{display:grid;grid-template-columns:1.65fr 1fr;gap:44px;padding:44px clamp(16px,3vw,40px) 48px;border-bottom:1px solid #111}
+.a4-k{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.a4-k::before{content:"";width:11px;height:11px;background:#FFF200;border:1px solid #111}
+.a4 h1{font-weight:900;font-size:clamp(34px,5.6vw,72px);line-height:1.02;letter-spacing:-.035em;margin-top:14px}
+.a4 mark{background:linear-gradient(transparent 52%,#FFF200 52%);color:inherit;padding:0 .06em}
+.a4-dek{font:400 20px/1.5 var(--f-source),Georgia,serif;margin-top:20px;color:#333;max-width:34em}
+.a4-by{font-size:13px;color:#555;margin-top:18px;font-weight:500}
+.a4-three{border-top:6px solid #111;padding-top:12px;align-self:start}
+.a4-three h3{font-weight:900;font-size:18px;letter-spacing:-.01em}
+.a4-three ol{list-style:none;padding:0;margin-top:4px}
+.a4-three li{display:grid;grid-template-columns:38px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid #ddd;font:400 16px/1.45 var(--f-source),Georgia,serif}
+.a4-three li i{font:900 22px var(--f-franklin),sans-serif;font-style:normal;background:#FFF200;width:32px;height:32px;display:grid;place-items:center}
+.a4-grid{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #111}
+.a4-grid a{padding:26px clamp(16px,2vw,26px) 30px;border-right:1px solid #111;display:block}
+.a4-grid a:last-child{border-right:0}
+.a4-grid a:hover b{background:linear-gradient(transparent 60%,#FFF200 60%)}
+.a4-grid small{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#555}
+.a4-grid b{font-weight:900;font-size:23px;line-height:1.14;letter-spacing:-.02em;display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.a4-grid .q{margin-top:10px}
+.a4-grid p{font:400 15px/1.5 var(--f-source),Georgia,serif;color:#444;margin-top:12px}
+.a4-grid em{display:block;font-style:normal;font-weight:800;font-size:12px;margin-top:16px}
+.a4-strip{background:#FFF200;padding:30px clamp(16px,3vw,40px);display:flex;gap:18px 34px;align-items:center;flex-wrap:wrap}
+.a4-strip b{font-weight:900;font-size:clamp(20px,2.6vw,30px);letter-spacing:-.02em;line-height:1.1;flex:1 1 320px}
+.a4-strip form{display:flex;flex:1 1 320px;max-width:460px}
+.a4-strip input{flex:1;min-width:0;border:1px solid #111;border-right:0;padding:13px 14px;background:#fff}
+.a4-strip button{background:#111;color:#fff;border:1px solid #111;padding:0 18px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+
+/* ============ 5. Video-first (TCM spirit) ============ */
+.a5{background:#0A0A0A;color:#fff;font-family:var(--font-inter),sans-serif;--y:#FFD400}
+.a5-nav{display:flex;align-items:center;gap:24px;padding:18px clamp(16px,3vw,44px)}
+.a5-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.02em;text-transform:uppercase;margin-right:auto}
+.a5-logo i{background:var(--y);color:#000;font:400 19px var(--f-anton),Impact,sans-serif;font-style:normal;padding:5px 8px 4px;border-radius:5px;letter-spacing:.03em}
+.a5-links{display:flex;gap:24px;font-weight:600;font-size:14px;color:#cfcfcf}
+.a5-links a:hover{color:var(--y)}
+.a5-sub{background:var(--y);color:#000!important;font-weight:800;font-size:13px;padding:10px 16px;border-radius:6px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.a5-hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:36px;padding:26px 0 44px clamp(16px,3vw,44px);align-items:center}
+.a5 h1{font:400 clamp(44px,6.6vw,96px)/.96 var(--f-anton),Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.a5 h1 b{color:var(--y);font-weight:400}
+.a5-dek{color:#b9b9b9;font-size:17px;line-height:1.55;margin-top:18px;max-width:30em}
+.a5-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.a5-chips a{border:1px solid #444;border-radius:6px;padding:8px 14px;font-weight:600;font-size:14px}
+.a5-chips a:hover{border-color:var(--y)}
+.a5-chips a.on{background:var(--y);color:#000;border-color:var(--y)}
+.a5-rail{display:flex;gap:14px;overflow-x:auto;padding:4px clamp(16px,3vw,44px) 8px 0;scroll-snap-type:x mandatory;scrollbar-width:none}
+.a5-rail::-webkit-scrollbar{display:none}
+.a5-reel{flex:0 0 clamp(168px,21vw,226px);aspect-ratio:9/16;border-radius:14px;position:relative;overflow:hidden;scroll-snap-align:start;display:block}
+.a5-reel .ph{position:absolute;inset:0}
+.a5-reel::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.a5-prog{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:2}
+.a5-prog i{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:2px}
+.a5-prog i.on{background:#fff}
+.a5-cat{position:absolute;top:22px;left:10px;z-index:2;background:#000;color:var(--y);font-weight:800;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:4px}
+.a5-cap{position:absolute;left:12px;right:12px;bottom:12px;z-index:2}
+.a5-cap u{display:block;text-decoration:none;font-weight:800;font-size:12px;color:var(--y);text-transform:uppercase;letter-spacing:.03em}
+.a5-cap b{display:block;font-weight:800;font-style:italic;font-size:18px;line-height:1.14;margin-top:4px;text-shadow:0 2px 0 #000}
+.a5-cap small{display:block;font-size:10px;color:#aaa;margin-top:8px}
+.a5-low{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;padding:8px clamp(16px,3vw,44px) 48px}
+.a5-low h3{font:400 26px var(--f-anton),Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;border-top:3px solid var(--y);padding-top:12px}
+.a5-list a{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:16px 0;border-bottom:1px solid #2a2a2a}
+.a5-list i{font:400 34px/1 var(--f-anton),Impact,sans-serif;color:var(--y);font-style:normal}
+.a5-list b{font-weight:700;font-size:18px;line-height:1.25}
+.a5-list small{display:block;font-size:12px;color:#9a9a9a;margin-top:5px;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.a5-box{background:var(--y);color:#000;border-radius:14px;padding:24px;align-self:start}
+.a5-box b{font:400 32px/1 var(--f-anton),Impact,sans-serif;text-transform:uppercase;display:block}
+.a5-box p{font-size:15px;line-height:1.5;margin-top:10px;font-weight:500}
+.a5-box form{display:flex;margin-top:16px;gap:6px}
+.a5-box input{flex:1;min-width:0;border:0;border-radius:6px;padding:12px;background:#fff;color:#000}
+.a5-box button{background:#000;color:#fff;border:0;border-radius:6px;padding:0 16px;font-weight:800;cursor:pointer}
+
+/* ---------- Small screens ---------- */
+@media (max-width:860px){
+  .a1-links,.a3-links,.a4-links,.a5-links{display:none}
+  .a1-hero,.a2-hero,.a4-hero,.a5-hero,.a5-low{grid-template-columns:1fr}
+  .a1-stack{height:300px;max-width:420px}
+  .a1-start,.a3-ch,.a4-grid{grid-template-columns:1fr 1fr}
+  .a1-cards,.a2-cards,.a3-evg{grid-template-columns:1fr}
+  .a3-ch a:nth-child(2n){border-right:0}
+  .a3-ch a:nth-child(-n+2){border-bottom:1px solid #2b2c25}
+  .a3-note{display:none}
+  .a4-grid a:nth-child(2n){border-right:0}
+  .a4-grid a:nth-child(-n+2){border-bottom:1px solid #111}
+  .a5-hero{padding-right:0}
+  .a5-hero>div:first-child{padding-right:clamp(16px,3vw,44px)}
+}
+@media (max-width:520px){
+  .a1-start{grid-template-columns:1fr}
+  .a1-form,.a4-strip form{flex-wrap:wrap;border-radius:22px}
+  .a1-form input{padding:10px 12px;flex-basis:100%}
+  .a2-top span:last-child{display:none}
+  .a4-nav{gap:10px}
+  .a4-logo{font-size:14px;padding:6px 8px}
+  .a4-sub{padding:8px 10px}
+}
+@media (prefers-reduced-motion:reduce){.a2-tick span{animation:none}.mock *{transition:none!important}}
+

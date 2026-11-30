@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/latest", destination: "/news", permanent: true },
       { source: "/learn", destination: "/guides", permanent: true },
+      // Style 6 is the real site (preview bar; remove with src/app/style).
+      { source: "/style/6", destination: "/", permanent: false },
+      { source: "/style", destination: "/", permanent: false },
     ];
   },
   async headers() {

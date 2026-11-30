@@ -1,0 +1,49 @@
+{
+  "title": "CPM, RPM and why your earnings do not match your views",
+  "article_slug": "demo-explainer-cpm-rpm-earnings-vs-views",
+  "template": "key_takeaways",
+  "caption": "CPM, RPM and why your earnings do not match your views.\n\nCPM is what advertisers pay for a thousand ad impressions. RPM is what you earn per thousand views after the platform's share. Audience location, topic and season move both.\n\nSend this to a creator who is confused by their analytics.\n\nRead the full explainer: link in bio.",
+  "hashtags": "#CreatorEconomy #PakistanCreators #ContentCreators #CreatorBusiness #YouTubeTips #Monetisation",
+  "slides": [
+    {
+      "slide_type": "cover",
+      "headline": "CPM, RPM and why your earnings do not match your views",
+      "body": "Two acronyms explain most of the confusion about video income."
+    },
+    {
+      "slide_type": "context",
+      "headline": "Same views, different income",
+      "body": "Two creators with the same views can earn very different amounts. The explanation usually sits in two measures."
+    },
+    {
+      "slide_type": "point",
+      "headline": "CPM: what advertisers pay",
+      "body": "Cost per mille is the price an advertiser pays for a thousand ad impressions. It changes with the viewer's country, the topic and the time of year."
+    },
+    {
+      "slide_type": "point",
+      "headline": "RPM: what you receive",
+      "body": "Revenue per mille is what you earn per thousand views after the platform's share, counting every view, including those with no advert."
+    },
+    {
+      "slide_type": "point",
+      "headline": "Why they differ",
+      "body": "Not every view shows an advert, and the platform keeps part of the revenue. So RPM is usually lower than CPM."
+    },
+    {
+      "slide_type": "point",
+      "headline": "What moves the numbers",
+      "body": "Audience location: advertisers pay more to reach some markets than others.\n\nTopic: finance and business content generally attracts higher rates than entertainment.\n\nSeason: rates tend to rise ahead of major shopping periods."
+    },
+    {
+      "slide_type": "pakistan",
+      "headline": "Who watches matters",
+      "body": "A channel with a largely Pakistani audience will usually see a lower RPM than one with viewers abroad. Language and topic choices affect who watches."
+    },
+    {
+      "slide_type": "cta",
+      "headline": "CPM is what advertisers pay. RPM is what you earn.",
+      "body": "Follow for creator economy explainers written for Pakistan."
+    }
+  ]
+}

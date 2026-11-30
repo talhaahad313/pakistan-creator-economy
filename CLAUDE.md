@@ -122,6 +122,18 @@ seconds on a phone, and finished even when a story has no photo.
 - The same palette is used in carousel slides (`Slide.tsx`), the email
   template (`render.ts`), the icon and the social sharing image.
 
+### Style preview (temporary, remove before launch)
+
+The owner is still comparing six looks on the live site. A dark bar at the top
+of every public page (`StyleSwitcher.tsx`, driven by `STYLE_OPTIONS` in
+`constants.ts`) switches between them. Style 6 ("Signal") is the real site.
+Styles 1 to 5 are homepage previews at `/style/1` ... `/style/5`: static
+sample markup in `src/app/style/` (`mocks.ts`, `mocks.css`), `noindex`, not
+connected to the database, and their links do nothing. Once the owner picks:
+build the chosen look properly if it is not 6, then delete `src/app/style`,
+`StyleSwitcher.tsx`, `STYLE_OPTIONS`, the switcher in `(site)/layout.tsx` and
+the two `/style` redirects in `next.config.ts`.
+
 ## Editorial principles (also enforced in the AI prompts)
 
 - Original summaries, analysis and takeaways. Never copy another publication's
