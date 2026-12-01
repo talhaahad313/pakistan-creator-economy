@@ -12,8 +12,8 @@
  * voice and the format of each section (see ./shared.ts for both). Every piece
  * is illustrative. News items describe generic, unnamed actors and are not
  * reports of real events. No statistics or earnings are invented, and nothing
- * is attributed to a real person. The one Q&A sample contains answers written
- * to show the format, and says so on the page. Each body opens with a visible
+ * is attributed to a real person. The Q&A samples contain answers written to
+ * show the format, and each one says so on the page. Each body opens with a visible
  * demonstration notice.
  */
 

@@ -176,14 +176,14 @@ the two `/style` redirects in `next.config.ts`.
   words: never copy their text, and never attribute anything to them.
 - House formats, one per section, modelled on how their newsletter (The
   Publish Press) and their courses are built. Full notes are in
-  `src/lib/demo/shared.ts`; one finished sample of each is marked HOUSE STYLE
-  SAMPLE in `src/lib/demo/articles/`. The other sample pieces still use the
-  earlier formats until the owner approves these four.
+  `src/lib/demo/shared.ts`. The owner approved these four on 1 December 2026
+  and all forty sample pieces in `src/lib/demo/articles/` now follow them.
   - News: plain headline naming who did what / what happened / By the
     numbers / Our take / Your move.
   - Interview: "Q&A: ..." headline / short introduction / bold questions with
     the guest's own answers / Our take / Steal this. Real Q&As use only the
-    guest's actual words.
+    guest's actual words; the sample Q&As carry a line saying their answers
+    are sample text.
   - Case study: hook question / The move / The part nobody tells you / The
     scoreboard / The business model / Our take / Run the play.
   - Guide: The promise / This is for you if / By the end you will have / a

@@ -1,9 +1,11 @@
-import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
+import { NOTE, QA_NOTE, SOURCE, d, type DemoArticle } from "../shared";
 
 /**
- * Ten sample interview breakdowns. Format: who is talking, the five lessons,
- * one thing to try this week. Lessons are paraphrased. A real breakdown names
- * the guest, links the interview and never invents a quotation.
+ * Ten sample interviews in the house style: a "Q&A:" headline, a short
+ * introduction, bold questions with answers, "Our take", "Steal this". The
+ * guests are illustrative, so the answers are sample text and every piece
+ * says so on the page (QA_NOTE). A real Q&A names the guest, links the
+ * interview and uses only the guest's actual words.
  */
 export const INTERVIEWS: DemoArticle[] = [
   // HOUSE STYLE SAMPLE (interview). Colin and Samir style, chosen by the owner
@@ -72,26 +74,48 @@ It also explains why so many shows stop around episode ten. That is usually when
   },
   {
     slug: "demo-interview-breakdown-pricing-first-course",
-    title: "A YouTube educator on pricing a first course",
+    title: "Q&A: A YouTube educator on pricing a first course",
     excerpt:
-      "They priced their first course far too low. Here is what they learned, and how they would do it again.",
+      "They priced their first course far too low. We asked what went wrong, and how they would do it again.",
     content: `${NOTE}
 
-## Who is talking
+Almost every educator we talk to tells the same story about their first course. They made it cheap, to be safe. Then they regretted it.
 
-A teacher who spent years making free tutorials before selling a first paid course. The lessons below are paraphrased from their account of that first launch.
+This teacher spent years making free tutorials before selling anything. We asked about that first launch, and what the price taught them.
 
-## The five lessons
+${QA_NOTE}
 
-1. **A low price does not make people trust you.** They set a very low price to be safe. Students took the course less seriously, and fewer finished it.
-2. **Sell the result, not the hours.** "Twenty hours of video" is hard to value. "Build your first app in four weeks" is easy to value.
-3. **Price for your two audiences separately.** They now offer one price in rupees for local students and one in dollars for viewers abroad.
-4. **Start with a small group.** A first class of thirty people showed them which lessons were confusing before hundreds joined.
-5. **Raise the price slowly, and say why.** Each new round added something, such as feedback or a community, and the price went up with it.
+**How did you pick the price for your first course?**
 
-## Try this week
+Badly. I chose a number low enough that nobody could complain. I thought a low price would make people trust me. It did the opposite.
 
-Write one sentence that finishes this line: "After this course, you will be able to..." If you cannot finish it, the course is not ready to sell.`,
+**What went wrong?**
+
+People did not take it seriously. They bought it and never opened it. Fewer students finished than I expected, and the ones who paid least asked for the most.
+
+**What do you say now, when someone asks what the course is?**
+
+I stopped selling hours. "Twenty hours of video" means nothing. Now I say what you will be able to do at the end. "Build your first app in four weeks." People can put a value on that.
+
+**You have viewers at home and abroad. How do you price for both?**
+
+Two prices. One in rupees for students here, one in dollars for viewers abroad. Same course, same support. It felt strange at first. It is simply fair.
+
+**How do you raise the price without upsetting people?**
+
+Slowly, and I always say why. Each round adds something, like feedback or a community, and the price goes up with it. Nobody minds paying more for more.
+
+## Our take
+
+We think the instinct to price low comes from a good place. You do not want to take advantage of your audience. But a very low price sends a signal you did not mean to send: this is not worth much.
+
+The real fix is not a higher number. It is a clearer promise. Once you can say exactly what a student will be able to do, the price stops feeling like a guess.
+
+## Steal this
+
+1. Finish this sentence: **"After this course, you will be able to..."**
+2. If you cannot finish it, the course is not ready to sell.
+3. Test it on a **small first group** before a big launch.`,
     content_type: "interview_breakdown",
     category: "monetisation",
     geography: "south_asia",
@@ -108,26 +132,48 @@ Write one sentence that finishes this line: "After this course, you will be able
   },
   {
     slug: "demo-interview-breakdown-brand-manager-signing-creators",
-    title: "What a brand manager looks for before signing a creator",
+    title: "Q&A: A brand manager on what they check before signing a creator",
     excerpt:
-      "It is not your follower count. A brand manager explains the five things they actually check.",
+      "It is not your follower count. We asked the person who actually makes the decision what they look at.",
     content: `${NOTE}
 
-## Who is talking
+Creators spend a lot of time guessing what brands want. So we asked one.
 
-A brand manager at a consumer company who chooses which creators the brand works with. The lessons below are paraphrased from a conversation about how those choices are made.
+This brand manager works at a consumer company and decides which creators the brand hires. We wanted to know what really happens on their side of the email.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Followers come last.** They look first at whether your audience is the people who buy the product. A small, right audience beats a big, wrong one.
-2. **Comments tell the truth.** They read your comments to see if real people are talking, or if it is all emojis and bots.
-3. **Your last five posts matter most.** Nobody scrolls back a year. If the recent work is weak, the deal stops there.
-4. **Reply fast and clearly.** Creators who answer within a day, with a price and dates, get booked again. Slow replies lose deals.
-5. **Send results without being asked.** A simple report after the campaign makes the manager look good to their boss. They remember that.
+**What is the first thing you look at?**
 
-## Try this week
+Not followers. I look at who is following. If your audience is the people who buy our product, you are interesting to me, even if the number is small. A big audience of the wrong people is no use.
 
-Look at your last five posts as if you were a stranger. Would you hire this person? Fix the one that lets you down.`,
+**How do you tell if an audience is real?**
+
+I read the comments. Are people actually talking, or is it rows of emojis? Real questions and real replies tell me more than any statistic you send.
+
+**How far back do you scroll?**
+
+About five posts. Nobody goes back a year. If your recent work is weak, I stop there, however good the old videos were.
+
+**What makes you work with someone a second time?**
+
+Speed and clarity. Creators who reply within a day, with a price and dates, get booked again. I have lost count of the good creators I gave up on because they took a week to answer.
+
+**What do most creators never do?**
+
+Send results. A short report after the campaign makes me look good in front of my boss. I remember the people who do that.
+
+## Our take
+
+We found this strangely comforting. Almost nothing on this list is about being famous. It is about being the right fit, and being easy to work with.
+
+That is good news if you are small. You cannot fix your follower count this week. You can fix your reply time today.
+
+## Steal this
+
+1. Look at your **last five posts** as if you were a stranger. Would you hire this person?
+2. Fix or replace the weakest one.
+3. After your next campaign, send a **short results note** without being asked.`,
     content_type: "interview_breakdown",
     category: "brand-partnerships",
     geography: "pakistan",
@@ -144,26 +190,48 @@ Look at your last five posts as if you were a stranger. Would you hire this pers
   },
   {
     slug: "demo-interview-breakdown-food-vlogger-phone-only",
-    title: "A food vlogger on filming everything alone with one phone",
+    title: "Q&A: A food vlogger on filming everything alone with one phone",
     excerpt:
-      "No crew, no camera bag. A street-food vlogger explains how a single phone became enough.",
+      "No crew, no camera bag. We asked a street-food vlogger how a single phone became enough.",
     content: `${NOTE}
 
-## Who is talking
+There is a belief that you need a proper camera before you can start. We wanted to talk to someone who proves it wrong every week.
 
-A food vlogger who films, edits and posts every video alone, using one phone. The lessons below are paraphrased from a conversation about working with very little.
+This food vlogger films, edits and posts every video alone, on one phone. We asked how they make it work.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Sound matters more than picture.** A small clip-on microphone made the biggest difference. Viewers forgive shaky video. They do not forgive bad sound.
-2. **Film the food first.** Steam and sizzle only last a moment. Talk to the camera afterwards.
-3. **Ask before you film people.** A quick, friendly ask gets better footage and avoids trouble with shop owners.
-4. **Edit on the phone, the same day.** Waiting a week makes the job feel heavy. A same-day edit keeps it light.
-5. **One style, repeated.** Same opening line, same order of shots. Viewers start to recognise the video in the first two seconds.
+**If you could only upgrade one thing, what would it be?**
 
-## Try this week
+Sound. I bought a small clip-on microphone and it changed everything. Viewers forgive a shaky picture. They will not sit through bad sound.
 
-Film one short video with a rule: sound first. Stand close, find a quiet corner, and listen back before you leave.`,
+**What do you film first when you arrive?**
+
+The food. Steam and sizzle last a few seconds, so I catch them straight away. I talk to the camera afterwards, when nothing is going cold.
+
+**How do you film in a busy shop without causing trouble?**
+
+I ask. A quick, friendly question to the owner gets me better shots and no arguments. Most people say yes when you ask first.
+
+**When do you edit?**
+
+The same day, on the phone. If I wait a week, it starts to feel like homework. Same day keeps it light.
+
+**How do you make your videos feel like yours?**
+
+I repeat myself on purpose. Same opening line, same order of shots. People recognise the video in the first two seconds, before they see my name.
+
+## Our take
+
+We think gear is the most common reason people give for not starting, and the least true. This is a full-time-quality channel made with what is already in your pocket.
+
+What is doing the work here is habit, not equipment. Sound first. Edit the same day. Repeat one style until people know it.
+
+## Steal this
+
+1. Film one short video with a single rule: **sound first**.
+2. Stand close, find a quiet corner, and **listen back before you leave**.
+3. Edit it **today**, not next week.`,
     content_type: "interview_breakdown",
     category: "growth-audience",
     geography: "pakistan",
@@ -180,26 +248,48 @@ Film one short video with a rule: sound first. Stand close, find a quiet corner,
   },
   {
     slug: "demo-interview-breakdown-gaming-streamer-paying-community",
-    title: "A gaming streamer on building a community that pays",
+    title: "Q&A: A gaming streamer on building a community that pays",
     excerpt:
-      "Views pay a little. A few hundred loyal members pay the rent. A streamer explains the difference.",
+      "Views pay a little. A few hundred loyal members pay the rent. We asked a streamer how they built the second thing.",
     content: `${NOTE}
 
-## Who is talking
+Most creators think about growth as one number going up. This streamer thinks about it differently.
 
-A gaming streamer whose income comes mostly from paying members, not from ads. The lessons below are paraphrased from a conversation about how that community was built.
+Their income comes mostly from paying members, not from adverts. We asked how you turn people who watch into people who stay.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Learn names.** They greet regulars by name on stream. People stay where they feel known.
-2. **Give members something small but real.** Early access, a private chat, a monthly game night. Nothing fancy.
-3. **Stream on a timetable.** Same days, same time. Viewers plan their evenings around it.
-4. **Let the community help run things.** Trusted members became moderators, the people who keep the chat friendly.
-5. **Do not chase every new game.** Jumping between games brought new viewers who left again. Staying with a few built a home.
+**What is the first thing you did that worked?**
 
-## Try this week
+I learned names. When a regular joins the stream, I say hello to them by name. It sounds tiny. People stay where they feel known.
 
-Pick one small thing only your most loyal viewers will get this month. Tell them about it by name.`,
+**What do members actually get for their money?**
+
+Small things that are real. Early access, a private chat, one game night a month. Nothing fancy. It only has to feel like it is for them.
+
+**How important is a schedule?**
+
+It is everything. Same days, same time. My viewers plan their evenings around the stream. If I moved it around, they would find something else to do.
+
+**You let members help run things. Why?**
+
+Because I cannot be everywhere. A few trusted members became moderators, the people who keep the chat friendly. They care about the place as much as I do.
+
+**What mistake did you make early on?**
+
+Chasing every new game. It brought in new viewers who left as soon as the next game came out. When I stuck with a few games, people stayed.
+
+## Our take
+
+We talk to a lot of creators who are stressed about views. This is a useful reset. A few hundred people who pay every month are worth more, and feel better, than a huge crowd passing through.
+
+Notice how unglamorous the method is. Names, a timetable, a private chat. Community is mostly just turning up when you said you would.
+
+## Steal this
+
+1. Pick **one small thing** only your most loyal viewers will get this month.
+2. Tell them about it **by name**.
+3. Fix your **days and time**, and keep them for a month.`,
     content_type: "interview_breakdown",
     category: "monetisation",
     geography: "global",
@@ -216,26 +306,48 @@ Pick one small thing only your most loyal viewers will get this month. Tell them
   },
   {
     slug: "demo-interview-breakdown-newsletter-first-thousand-readers",
-    title: "A newsletter writer on reaching the first thousand readers",
+    title: "Q&A: A newsletter writer on reaching the first thousand readers",
     excerpt:
-      "No ads, no tricks. A writer explains the slow, simple steps that got them to a thousand readers.",
+      "No adverts, no tricks. We asked a writer about the slow, simple steps that got them to a thousand.",
     content: `${NOTE}
 
-## Who is talking
+Everyone wants to know how to get to a thousand readers. The honest answer is usually boring, and that is why we like it.
 
-A writer who sends a weekly email newsletter on one narrow subject. The lessons below are paraphrased from a conversation about the first year.
+This writer sends a weekly email on one narrow subject. We asked them to walk us through the first year.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Pick a subject smaller than feels safe.** A narrow topic was easier to be known for than a broad one.
-2. **Ask the first fifty people yourself.** Friends, colleagues, old classmates. One message at a time.
-3. **Send on the same day every week.** Readers began to expect it. Some even wrote in when it was late.
-4. **End every email with one question.** Replies taught them what readers wanted next.
-5. **Be useful to other writers.** Sharing someone else's newsletter often led to them sharing back.
+**How did you choose what to write about?**
 
-## Try this week
+I picked a subject smaller than felt safe. A broad topic would have put me up against everybody. A narrow one let me be the person for that one thing.
 
-Write down the fifty people who would truly want your first email. Send it to them, one by one.`,
+**Where did your first readers come from?**
+
+I asked them. Friends, colleagues, old classmates, one message at a time. The first fifty did not find me. I went and found them.
+
+**How strict are you about sending?**
+
+Very. Same day every week. After a few months, readers expected it. A couple even wrote to me when it was late, which told me it mattered to them.
+
+**How do you know what to write next?**
+
+I end every email with one question. The replies tell me what people want. I rarely have to guess.
+
+**What helped you grow that people do not expect?**
+
+Being useful to other writers. When I shared someone else's newsletter, they often shared mine back. Nobody grows alone.
+
+## Our take
+
+We think the first fifty readers are the part people skip. They want a growth trick, when what works is sending fifty personal messages.
+
+It is slow. It is also the only stage where you can talk to every single reader, and those conversations shape everything after.
+
+## Steal this
+
+1. Write down the **fifty people** who would truly want your first email.
+2. Send it to them **one by one**.
+3. End it with **one question**, and read every reply.`,
     content_type: "interview_breakdown",
     category: "growth-audience",
     geography: "global",
@@ -252,26 +364,48 @@ Write down the fifty people who would truly want your first email. Send it to th
   },
   {
     slug: "demo-interview-breakdown-talent-manager-when-to-hire",
-    title: "A talent manager on when a creator actually needs a manager",
+    title: "Q&A: A talent manager on when a creator actually needs one",
     excerpt:
-      "Most creators hire a manager too early or too late. A manager explains how to tell which one you are.",
+      "Most creators hire a manager too early or too late. We asked a manager how to tell which one you are.",
     content: `${NOTE}
 
-## Who is talking
+"Do I need a manager?" is one of the questions we hear most. So we asked someone who is one.
 
-A talent manager who looks after a small group of creators. A talent manager handles brand deals, contracts and scheduling in return for a share of the income. The lessons below are paraphrased.
+A talent manager handles brand deals, contracts and scheduling for creators, in return for a share of the income. This one looks after a small group. We asked for the honest answer.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Hire when replies are costing you money.** If you are missing or delaying brand emails every week, it is time.
-2. **Not before the deals exist.** A manager cannot create demand from nothing. Early on, you are better off learning to do it yourself.
-3. **Ask how many creators they manage.** Too many, and you will be at the back of the line.
-4. **Read the contract for the exit.** How long are you tied in? What happens to deals in progress if you leave?
-5. **A good manager says no for you.** Turning down the wrong brand protects your name.
+**When does a creator really need a manager?**
 
-## Try this week
+When unanswered messages are costing you money. If you are missing or delaying brand emails every week, you need help. That is the sign.
 
-Count the brand messages you got last month, and how many you answered within two days. That number tells you if you need help yet.`,
+**And when is it too early?**
+
+Before the deals exist. I cannot create demand out of nothing. If brands are not writing to you yet, you are better off learning to do it yourself. You will understand your own business far better.
+
+**What should a creator ask before signing with a manager?**
+
+How many creators I look after. If the answer is a big number, you will be at the back of the line. Then ask who actually replies to your messages, me or an assistant.
+
+**What should they look for in the contract?**
+
+The exit. How long are you tied in? What happens to deals that are half-done if you leave? People read the percentage and skip the ending.
+
+**What does a good manager do that creators do not expect?**
+
+Says no for you. Turning down the wrong brand protects your name. It is the most valuable thing I do, and nobody sees it.
+
+## Our take
+
+We like how plain this is. A manager is not a sign you have made it. A manager is someone you hire to solve one specific problem: too many deals, not enough hours.
+
+If you do not have that problem yet, a manager cannot fix it. And if you do, the contract's ending matters more than its percentage.
+
+## Steal this
+
+1. Count the **brand messages** you got last month.
+2. Count how many you answered **within two days**.
+3. If you are missing most of them, start asking around. If not, **wait**.`,
     content_type: "interview_breakdown",
     category: "creator-businesses",
     geography: "pakistan",
@@ -288,26 +422,48 @@ Count the brand messages you got last month, and how many you answered within tw
   },
   {
     slug: "demo-interview-breakdown-editor-ai-tools-own-voice",
-    title: "A video editor on using AI tools without losing your own voice",
+    title: "Q&A: A video editor on using AI without losing your own voice",
     excerpt:
-      "AI can cut hours from editing. It can also make every video sound the same. An editor explains where to draw the line.",
+      "AI can cut hours from editing. It can also make every video sound the same. We asked an editor where the line is.",
     content: `${NOTE}
 
-## Who is talking
+Every creator we know is asking the same thing about AI: how much of this should I hand over?
 
-A video editor who now runs their own channel and uses AI tools every day. The lessons below are paraphrased from a conversation about what to hand over and what to keep.
+This video editor now runs their own channel and uses AI tools every day. We asked what they give to the machine, and what they keep.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Give AI the boring jobs.** Captions, removing silences, sorting clips. These save hours and nobody notices.
-2. **Keep the writing yours.** Scripts written by AI sounded like everyone else. Viewers felt it.
-3. **Always check the captions.** Tools still get names, Urdu words and numbers wrong.
-4. **Tell viewers when it matters.** If a voice or image is made by AI, they say so. Trust is slow to earn back.
-5. **Learn one tool well.** Trying ten tools wasted more time than it saved.
+**What do you let AI do?**
 
-## Try this week
+The boring jobs. Captions, cutting out silences, sorting clips. Those save me hours and nobody watching can tell.
 
-Pick the single most boring part of your editing. Find one tool for only that job, and time how long it saves you.`,
+**What do you never hand over?**
+
+The writing. I tried scripts written by AI and they sounded like everybody else. My viewers felt it before I did. The comments went quiet.
+
+**Where does AI still get things wrong?**
+
+Captions. Names, numbers, and especially Urdu words. I check every line. A wrong name in a caption is embarrassing, and it stays there forever.
+
+**Do you tell viewers when you use it?**
+
+When it matters, yes. If a voice or an image is made by AI, I say so. Trust takes years to build and one video to lose.
+
+**What would you tell someone who is just starting with these tools?**
+
+Learn one tool properly. I wasted months trying ten of them. One tool you know well beats ten you half understand.
+
+## Our take
+
+We think this is the clearest rule we have heard on AI: hand over what nobody notices, keep what people came for.
+
+Viewers do not follow you for your captions. They follow you for how you think and how you sound. That is the one part a tool makes worse, not better.
+
+## Steal this
+
+1. Name the **most boring part** of your editing.
+2. Find **one tool** for only that job.
+3. **Time it.** If it does not save you real time, drop it.`,
     content_type: "interview_breakdown",
     category: "tools-ai",
     geography: "global",
@@ -324,26 +480,48 @@ Pick the single most boring part of your editing. Find one tool for only that jo
   },
   {
     slug: "demo-interview-breakdown-fashion-creator-clothing-label",
-    title: "A fashion creator on turning followers into a clothing label",
+    title: "Q&A: A fashion creator on turning followers into a clothing label",
     excerpt:
-      "Followers liked the outfits. Would they pay for them? A creator explains how they found out before spending much.",
+      "Followers liked the outfits. Would they pay for them? We asked a creator how they found out without betting their savings.",
     content: `${NOTE}
 
-## Who is talking
+A like is free. A purchase is not. That gap is where a lot of creator products fail.
 
-A fashion creator who launched a small clothing label for their own audience. The lessons below are paraphrased from a conversation about the first collection.
+This fashion creator launched a small clothing label for their own audience. We asked how they tested the idea before spending real money.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Test with a pre-order.** They showed the designs first and made only what people ordered. No unsold stock.
-2. **Start with three pieces, not thirty.** A small range was easier to make well and easier to explain.
-3. **Sizes cause most returns.** A clear size guide, with real measurements, cut complaints sharply.
-4. **Show the making.** Videos of fabric, stitching and mistakes built more trust than polished shoots.
-5. **Keep the content going.** When they stopped posting to run the label, sales dropped. The audience is the shop window.
+**How did you know people would actually buy?**
 
-## Try this week
+I did not, so I asked them to prove it. I showed the designs first and only made what people ordered. That is a pre-order. No unsold boxes in my bedroom.
 
-Ask your followers one question: which of these three pieces would you actually buy? Count the answers before you make anything.`,
+**How big was the first collection?**
+
+Three pieces. I wanted thirty. Three was easier to make well, and much easier to explain in one video.
+
+**What caused the most problems?**
+
+Sizes. Almost every return was a sizing issue. Once I posted a proper guide with real measurements, the complaints dropped right away.
+
+**What kind of content sold the clothes?**
+
+The messy kind. Fabric, stitching, the samples that went wrong. People trusted that far more than polished photo shoots.
+
+**What surprised you most?**
+
+When I stopped posting to run the label, sales fell. I had thought the business was the clothes. The business is the audience. The content is the shop window.
+
+## Our take
+
+We think the pre-order is the most underused tool creators have. It turns "would you buy this?" into "you have bought this", before a single thing is made.
+
+And that last answer is the real lesson. The moment you treat content as a distraction from the product, the product stops selling.
+
+## Steal this
+
+1. Show your followers **three pieces** and ask which one they would actually buy.
+2. **Count the answers** before you make anything.
+3. Take **orders first**, then produce.`,
     content_type: "interview_breakdown",
     category: "creator-businesses",
     geography: "middle_east",
@@ -360,26 +538,48 @@ Ask your followers one question: which of these three pieces would you actually 
   },
   {
     slug: "demo-interview-breakdown-finance-educator-simple-urdu",
-    title: "A finance educator on explaining money in simple Urdu",
+    title: "Q&A: A finance educator on explaining money in simple Urdu",
     excerpt:
-      "Money advice is full of hard words. One educator built an audience by removing them.",
+      "Money advice is full of hard words. We asked an educator who built an audience by taking them out.",
     content: `${NOTE}
 
-## Who is talking
+Money is one of those subjects that makes people feel stupid. Most of that is the vocabulary, not the ideas.
 
-An educator who explains saving, budgeting and investing in everyday Urdu. The lessons below are paraphrased from a conversation about making a hard subject feel easy.
+This educator explains saving, budgeting and investing in everyday Urdu. We asked how they make a hard subject feel easy.
 
-## The five lessons
+${QA_NOTE}
 
-1. **Use the words people use at home.** If a term needs explaining, they explain it once, with an example from daily life.
-2. **One idea per video.** A video that tries to cover everything teaches nothing.
-3. **Use real, small numbers.** Examples built around a normal monthly salary land better than big, distant figures.
-4. **Say what you do not know.** Admitting limits made viewers trust the rest.
-5. **Never promise returns.** They explain how things work, and leave the decision to the viewer.
+**What is your rule for language?**
 
-## Try this week
+I use the words people use at home. If I need a difficult term, I explain it once, with an example from daily life. After that I can use it freely.
 
-Take the hardest word in your next video. Explain it the way you would to a younger cousin, in two sentences.`,
+**How much do you try to cover in one video?**
+
+One idea. Only one. A video that tries to cover everything teaches nothing. People remember a single clear thought.
+
+**How do you choose your examples?**
+
+I keep the numbers small and familiar. An example built around a normal monthly salary lands far better than huge figures nobody can picture.
+
+**What do you do when you do not know something?**
+
+I say so. I used to worry it would make me look weak. It did the opposite. People trusted everything else more.
+
+**Is there anything you refuse to do?**
+
+Promise returns. I explain how things work and I leave the decision to the viewer. I am a teacher, not their adviser.
+
+## Our take
+
+We think being clear is badly underrated as a skill. Anyone can make a subject sound complicated. Making it sound simple takes real understanding.
+
+There is also a quiet business point here. The audience for plain, useful Urdu is enormous, and very few people serve it well. Simple is not the small market. It is the big one.
+
+## Steal this
+
+1. Take the **hardest word** in your next video.
+2. Explain it the way you would to a **younger cousin**, in two sentences.
+3. Cut the video down to **one idea**.`,
     content_type: "interview_breakdown",
     category: "growth-audience",
     geography: "pakistan",

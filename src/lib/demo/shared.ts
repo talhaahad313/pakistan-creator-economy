@@ -12,9 +12,7 @@ import type { ContentType, CreatorType, Geography } from "../constants";
  * opinion in every piece.
  *
  * HOUSE FORMATS, modelled on how Colin and Samir's newsletter and courses are
- * built. One finished sample of each exists (marked HOUSE STYLE SAMPLE in
- * ./articles); the other pieces still use the earlier formats until the
- * owner approves these.
+ * built. All forty sample pieces follow them.
  *  - News: plain headline naming who did what; what happened; "By the
  *    numbers"; "Our take"; "Your move".
  *  - Interview: "Q&A: ..." headline; a short introduction; bold questions
@@ -24,15 +22,6 @@ import type { ContentType, CreatorType, Geography } from "../constants";
  *  - Guide: "The promise"; "This is for you if"; "By the end you will have";
  *    a named framework in numbered steps, each with a short exercise; a
  *    worksheet to fill in; "Questions we get"; "Our take".
- *
- * EARLIER FORMATS (the pieces not yet rewritten):
- *  - News: what happened, "What changed", "What it means for you",
- *    "What to do now".
- *  - Interview: "Who is talking", "The five lessons", "Try this week".
- *  - Case study: "The starting point", "What they did", "What worked",
- *    "What did not", "What you can copy".
- *  - Guide: "The short version", "Step by step", "Common mistakes",
- *    "Quick checklist".
  */
 
 export const NOTE =
@@ -69,3 +58,10 @@ export const d = (day: number, hour = 9) =>
   new Date(Date.UTC(2026, 10, day, hour - 5, 0, 0)).toISOString();
 
 export const SOURCE = "Illustrative example";
+
+/** Shown under "By the numbers" in sample news, where real figures would go. */
+export const NUMBERS_NOTE = "*In a real story, the actual figures go here, each one linked to its source.*";
+
+/** Shown above the questions in every sample Q&A. */
+export const QA_NOTE =
+  "*This is a sample. The answers below are written to show the format. They are not a real person's words. A real Q&A names the guest, links the full interview and is edited only for length and clarity.*";

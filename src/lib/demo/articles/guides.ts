@@ -1,331 +1,14 @@
 import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
 
 /**
- * Ten sample guides and explainers. Format: the short version, step by step,
- * common mistakes, quick checklist. The advice is general. Nothing here quotes
- * a platform threshold or a market price, because those change and must be
- * checked at the source before a real guide is published.
+ * Ten sample guides and explainers in the house style: "The promise", "This
+ * is for you if", "By the end you will have", a named framework in numbered
+ * steps with a short exercise each, a worksheet to fill in, "Questions we
+ * get", "Our take". The advice is general. Nothing here quotes a platform
+ * threshold or a market price, because those change and must be checked at
+ * the source before a real guide is published.
  */
 export const GUIDES: DemoArticle[] = [
-  {
-    slug: "demo-playbook-rate-card-brands-will-read",
-    title: "Writing a rate card that brands will actually read",
-    excerpt:
-      "One page, four sections. What to put in, what to leave out, and how to show prices without trapping yourself.",
-    content: `${NOTE}
-
-## The short version
-
-A rate card is a one-page price list for your work. It answers a brand's first three questions before they ask: who watches you, what do you offer, and what does it cost?
-
-## Step by step
-
-1. **Your audience, in one paragraph.** Who follows you, where they live and why they come to you. Take the numbers from your app's analytics and write the date you took them.
-2. **What you offer.** List each thing separately: a full video, a mention inside a video, a set of stories, a post. Say exactly what the brand gets.
-3. **Prices as starting points.** Write "from" before each price. It shows your range and leaves room to charge more for bigger jobs.
-4. **Your terms.** When you get paid, how many rounds of changes are included, and how long the brand can reuse your content.
-
-## Common mistakes
-
-- Making it three pages long. Nobody reads past the first.
-- Filling it with your life story.
-- Using numbers you cannot prove with a screenshot.
-
-## Quick checklist
-
-- One page only
-- Each offer listed on its own line
-- A "from" price for each
-- Payment, changes and reuse all stated`,
-    content_type: "practical_guide",
-    category: "brand-partnerships",
-    geography: "pakistan",
-    creator_type: "brands_agencies",
-    why_it_matters:
-      "Many deals in Pakistan are still agreed over WhatsApp. A clear one-page rate card speeds things up and shows you take the work seriously.",
-    key_takeaways: [
-      "Keep it to one page.",
-      "List each offer separately, with a starting price.",
-      "State payment, changes and reuse up front.",
-      "Only include numbers you can prove.",
-    ],
-    source_name: SOURCE,
-    published_at: d(28, 9),
-  },
-  {
-    slug: "demo-playbook-sponsorship-pitch-email-structure",
-    title: "The five-part structure of a sponsorship pitch email",
-    excerpt:
-      "A short email about the brand beats a long one about you. Here is a simple structure you can copy.",
-    content: `${NOTE}
-
-## The short version
-
-Brand inboxes are full. If your email can be understood in thirty seconds, it has a real chance of a reply. Keep the whole thing under 150 words.
-
-## Step by step
-
-1. **A clear subject line.** Name the brand and your idea. Never just "Collaboration".
-2. **Why this brand.** One sentence that shows you know what they sell and who buys it.
-3. **Your idea.** What you would make, in what format, and why your audience would care.
-4. **Proof.** One or two results or examples, with links.
-5. **One next step.** Offer to send your rate card, or suggest a short call.
-
-## Common mistakes
-
-- Starting with a long introduction about yourself.
-- Sending the same email to fifty brands.
-- Asking "are you interested?" with no idea attached.
-
-## Quick checklist
-
-- Under 150 words
-- The brand's name in the subject line
-- One clear idea
-- One link that proves you can do it
-- One easy next step`,
-    content_type: "practical_guide",
-    category: "brand-partnerships",
-    geography: "global",
-    creator_type: null,
-    why_it_matters:
-      "Creators who write to brands directly, instead of waiting to be found, build their own flow of work without depending on agencies.",
-    key_takeaways: [
-      "Lead with the brand's interest, not your story.",
-      "Pitch one clear idea.",
-      "End with a single, easy next step.",
-    ],
-    source_name: SOURCE,
-    published_at: d(21, 10),
-  },
-  {
-    slug: "demo-explainer-five-ways-creators-earn",
-    title: "The five ways creators earn, and how they fit together",
-    excerpt:
-      "Ads, sponsors, payments from your audience, products and services. Most creators who last use at least three.",
-    content: `${NOTE}
-
-## The short version
-
-Almost all creator income comes from five places. Once you can name them, it gets much easier to decide what to try next.
-
-## Step by step
-
-1. **Platform ads.** The app shows adverts and shares the money with you. It grows with views, and you have the least control over it.
-2. **Sponsorship.** A brand pays to reach your audience. This depends on trust and on your topic, more than on raw numbers.
-3. **Payments from your audience.** Memberships, subscriptions and tips. A small share of your viewers pay you directly.
-4. **Products.** Courses, merchandise, physical goods. More work to make, but you own them.
-5. **Services.** Consulting, speaking, editing or making content for others. Limited by your time, but often the quickest to start.
-
-## Common mistakes
-
-- Relying on ads alone.
-- Launching a product before you have an audience that trusts you.
-- Trying all five at once.
-
-## Quick checklist
-
-- Which of the five do you earn from today?
-- Which one would be easiest to add next?
-- If one stopped tomorrow, would you be all right?`,
-    content_type: "industry_insight",
-    category: "monetisation",
-    geography: "global",
-    creator_type: null,
-    why_it_matters:
-      "Ad money per view is low for audiences in Pakistan. That makes sponsorship, products and services matter more here than in richer ad markets.",
-    key_takeaways: [
-      "There are five main ways creators earn.",
-      "Ads and sponsors follow attention. Products and services follow trust.",
-      "A mix of at least three protects you if one changes.",
-    ],
-    source_name: SOURCE,
-    published_at: d(25, 13),
-  },
-  {
-    slug: "demo-explainer-cpm-rpm-earnings-vs-views",
-    title: "CPM, RPM and why your earnings do not match your views",
-    excerpt:
-      "Two short terms explain most of the confusion about video income. One is what advertisers pay. The other is what you get.",
-    content: `${NOTE}
-
-## The short version
-
-Two creators with the same views can earn very different amounts. The reason usually comes down to two numbers: CPM and RPM.
-
-## Step by step
-
-1. **CPM is what advertisers pay.** It stands for cost per mille, and "mille" means a thousand. It is the price an advertiser pays for a thousand ad views.
-2. **RPM is what you receive.** It stands for revenue per mille. It is what you earn for every thousand views of your videos, after the platform takes its share.
-3. **Why RPM is usually lower.** Not every view shows an advert, and the platform keeps part of the money.
-4. **What moves the numbers.** Where your viewers live, what your videos are about, and the time of year.
-
-## Common mistakes
-
-- Comparing your earnings with a creator whose viewers are in another country.
-- Judging a video by views alone.
-- Changing your topic only to chase higher ad rates.
-
-## Quick checklist
-
-- Do you know your RPM for the last three months?
-- Which countries do most of your viewers come from?
-- Which of your topics earns the most per thousand views?`,
-    content_type: "industry_insight",
-    category: "monetisation",
-    geography: "global",
-    creator_type: "youtube",
-    why_it_matters:
-      "A channel watched mostly in Pakistan will usually earn less per view than one watched abroad. Your language and topic affect who watches.",
-    key_takeaways: [
-      "CPM is what advertisers pay. RPM is what you earn.",
-      "RPM is usually lower than CPM.",
-      "Viewer location, topic and season change both.",
-    ],
-    source_name: SOURCE,
-    published_at: d(20, 10),
-  },
-  {
-    slug: "demo-playbook-read-brand-contract-before-signing",
-    title: "How to read a brand contract before you sign it",
-    excerpt:
-      "You do not need to be a lawyer. You need to find six things. Here is where to look.",
-    content: `${NOTE}
-
-## The short version
-
-A contract is just a written list of promises. Before you sign, find six things: the work, the money, the dates, the changes, the reuse and the exit.
-
-## Step by step
-
-1. **The work.** Exactly what are you making, and how many pieces?
-2. **The money.** How much, and when is it paid? Before or after you post?
-3. **The dates.** When is your draft due, and when must it go live?
-4. **The changes.** How many rounds of edits can the brand ask for?
-5. **The reuse.** Can the brand use your content elsewhere, such as in ads? For how long?
-6. **The exit.** What happens if the brand cancels, or if you cannot deliver?
-
-## Common mistakes
-
-- Signing on your phone without reading to the end.
-- Agreeing to "exclusivity", which means not working with competitors, without an end date.
-- Starting work before the contract is signed by both sides.
-
-## Quick checklist
-
-- All six points found and understood
-- An end date on anything that limits you
-- Payment date written in days, not "soon"
-- A copy saved somewhere safe
-
-If a large deal has terms you do not understand, pay a lawyer to read it once. It costs far less than a bad contract.`,
-    content_type: "practical_guide",
-    category: "brand-partnerships",
-    geography: "pakistan",
-    creator_type: "brands_agencies",
-    why_it_matters:
-      "Late payment is one of the most common complaints among creators in Pakistan. A written payment date gives you something firm to point to.",
-    key_takeaways: [
-      "Find the work, money, dates, changes, reuse and exit.",
-      "Anything that limits you needs an end date.",
-      "Do not start until both sides have signed.",
-    ],
-    source_name: SOURCE,
-    published_at: d(18, 9),
-  },
-  {
-    slug: "demo-playbook-start-channel-with-a-phone",
-    title: "How to start a video channel with only a phone",
-    excerpt:
-      "You already own the camera. Here is what to do in your first month, without buying anything expensive.",
-    content: `${NOTE}
-
-## The short version
-
-The phone in your pocket is enough to start. What you need most is a clear topic, decent sound and the habit of posting.
-
-## Step by step
-
-1. **Pick one topic.** Something you can talk about fifty times without getting bored.
-2. **Fix your sound first.** Record in a quiet room, close to the phone. A cheap clip-on microphone is the best first purchase.
-3. **Face a window.** Daylight on your face looks better than most lights.
-4. **Keep the first videos short.** Say one useful thing, then stop.
-5. **Post on fixed days.** Two days a week you can keep is better than every day for a fortnight.
-6. **Read every comment.** Your next ten video ideas are in there.
-
-## Common mistakes
-
-- Waiting for a better camera.
-- Covering five topics so nobody knows what the channel is for.
-- Deleting early videos because they feel awkward. Everyone's do.
-
-## Quick checklist
-
-- One topic chosen
-- Sound tested by listening back
-- Two posting days picked
-- Five video ideas written down before you film the first`,
-    content_type: "practical_guide",
-    category: "growth-audience",
-    geography: "pakistan",
-    creator_type: "youtube",
-    why_it_matters:
-      "Most people in Pakistan come online through a phone, as both viewers and creators. Starting with what you have is normal here, not a weakness.",
-    key_takeaways: [
-      "A phone, a quiet room and a window are enough.",
-      "Good sound matters more than a good camera.",
-      "A posting routine you can keep beats a burst of effort.",
-    ],
-    source_name: SOURCE,
-    published_at: d(16, 9),
-  },
-  {
-    slug: "demo-playbook-plan-month-of-content-one-afternoon",
-    title: "How to plan a month of content in one afternoon",
-    excerpt:
-      "Stop waking up wondering what to post. Three hours of planning can cover the next four weeks.",
-    content: `${NOTE}
-
-## The short version
-
-The hardest part of posting is deciding what to post. Do all of that deciding in one sitting, and the rest of the month gets lighter.
-
-## Step by step
-
-1. **Choose three themes.** For example: teach something, show your process, answer a question.
-2. **Give each theme a day.** Monday teaches, Wednesday shows, Friday answers.
-3. **List four ideas under each theme.** That is twelve posts, enough for a month.
-4. **Write one line for each.** Just the main point. Not a script.
-5. **Mark which ones you can film together.** Same place, same clothes, one session.
-6. **Leave two gaps.** For something that happens in the news or a trend worth joining.
-
-## Common mistakes
-
-- Planning so tightly there is no room for anything new.
-- Writing full scripts on planning day. You will run out of energy.
-- Throwing the plan away after one bad week.
-
-## Quick checklist
-
-- Three themes
-- Fixed days for each
-- Twelve one-line ideas
-- Two free slots
-- One filming session booked in your calendar`,
-    content_type: "practical_guide",
-    category: "growth-audience",
-    geography: "global",
-    creator_type: "short_form",
-    why_it_matters:
-      "Most Pakistani creators fit content around studies or a job. One planning session a month makes it possible to stay consistent.",
-    key_takeaways: [
-      "Decide everything in one sitting, then just make it.",
-      "Three themes on fixed days give your page a rhythm.",
-      "Leave space for something unplanned.",
-    ],
-    source_name: SOURCE,
-    published_at: d(14, 9),
-  },
   // HOUSE STYLE SAMPLE (guide). Colin and Samir style, chosen by the owner on
   // 1 December 2026. They publish no written guides; they teach through
   // courses. This follows the shape of those courses: a promise, who it is
@@ -429,37 +112,694 @@ New creators ask "what should I charge?" as if one correct answer exists somewhe
     published_at: d(12, 9),
   },
   {
+    slug: "demo-playbook-rate-card-brands-will-read",
+    title: "Writing a rate card that brands will actually read",
+    excerpt:
+      "One page, four boxes. Leave with a rate card you can send the next time a brand asks what you charge.",
+    content: `${NOTE}
+
+**The promise:** in twenty minutes you will have a one-page rate card you can send to a brand today.
+
+## This is for you if
+
+- A brand has asked for your rates and you sent a long, messy message.
+- You answer the same questions about your prices every time.
+- You have a rate card, and it runs to three pages.
+
+**Skip this one if** you have never been approached by a brand yet. Start with your content.
+
+## By the end you will have
+
+- **One page** that answers a brand's first three questions: who watches you, what you offer, what it costs.
+- A **"from" price** for each thing you sell.
+- Your **terms**, written down once, so you never argue about them again.
+
+## One page, four boxes
+
+A rate card is just a price list for your work. We build it in four boxes, in this order.
+
+### 1. Your audience
+
+One paragraph. Who follows you, where they live, and why they come to you. Take the numbers from your app's analytics, and write the date you took them.
+
+**Exercise (5 minutes):** write that paragraph. If it runs past four lines, cut it.
+
+### 2. What you offer
+
+List each thing on its own line: a full video, a mention inside a video, a set of stories, a post. Say exactly what the brand receives.
+
+**Exercise (3 minutes):** list every format you have ever been paid for. That is your menu.
+
+### 3. Your prices
+
+Put the word "from" before each price. It shows your range, and leaves you room to charge more for bigger jobs.
+
+**Exercise (5 minutes):** write a "from" price next to each line on your menu.
+
+### 4. Your terms
+
+When you get paid. How many rounds of changes are included. How long the brand can reuse your content.
+
+**Exercise (3 minutes):** write those three as one sentence each.
+
+## Your rate card
+
+Copy this and fill it in:
+
+- My audience, in one paragraph: [ ]
+- Numbers taken on this date: [ ]
+- Offer 1, and its "from" price: [ ]
+- Offer 2, and its "from" price: [ ]
+- Offer 3, and its "from" price: [ ]
+- Payment is due: [ ]
+- Rounds of changes included: [ ]
+- Reuse of my content is allowed for: [ ]
+
+## Questions we get
+
+**Should I put my prices on it at all?** Yes. A rate card without prices is just a biography. "From" prices protect you without hiding you.
+
+**What should I leave out?** Your life story, anything longer than one page, and any number you could not prove with a screenshot.
+
+**How often should I update it?** Whenever your numbers change meaningfully, and at least twice a year.
+
+## Our take
+
+We think the rate card is less about price and more about signal. Sending one clean page tells a brand you have done this before, even if you have not. Most deals here still start as a chat message. Be the creator who replies with a document.`,
+    content_type: "practical_guide",
+    category: "brand-partnerships",
+    geography: "pakistan",
+    creator_type: "brands_agencies",
+    why_it_matters:
+      "Many deals in Pakistan are still agreed over WhatsApp. A clear one-page rate card speeds things up and shows you take the work seriously.",
+    key_takeaways: [
+      "Keep it to one page.",
+      "List each offer separately, with a starting price.",
+      "State payment, changes and reuse up front.",
+      "Only include numbers you can prove.",
+    ],
+    source_name: SOURCE,
+    published_at: d(28, 9),
+  },
+  {
+    slug: "demo-playbook-sponsorship-pitch-email-structure",
+    title: "The five-part structure of a sponsorship pitch email",
+    excerpt:
+      "Five parts, under 150 words. Leave with a pitch you can send to a brand before lunch.",
+    content: `${NOTE}
+
+**The promise:** in fifteen minutes you will have a pitch email, under 150 words, ready to send to one brand.
+
+## This is for you if
+
+- You are waiting for brands to find you, and they are not.
+- You have sent pitches before and heard nothing back.
+- You do not know what to say after "Hi".
+
+**Skip this one if** agencies already bring you more work than you can take.
+
+## By the end you will have
+
+- **One email** written for one specific brand.
+- A **subject line** that gets it opened.
+- A **next step** so easy the brand can say yes in one line.
+
+## The 150-word pitch
+
+Brand inboxes are full. If yours can be understood in thirty seconds, it has a real chance. Five parts, in this order.
+
+### 1. The subject line
+
+Name the brand and your idea. Never just "Collaboration".
+
+**Exercise (2 minutes):** write three subject lines. Pick the most specific.
+
+### 2. Why this brand
+
+One sentence that shows you know what they sell, and who buys it.
+
+**Exercise (3 minutes):** look at the brand's last five posts. Write one sentence only a real follower could write.
+
+### 3. Your idea
+
+What you would make, in what format, and why your audience would care.
+
+**Exercise (3 minutes):** describe the idea in two sentences. If it takes more, it is two ideas.
+
+### 4. Proof
+
+One or two results or examples, with links.
+
+**Exercise (2 minutes):** find the one link that best shows you can do this.
+
+### 5. One next step
+
+Offer to send your rate card, or suggest a short call. One thing, not three.
+
+## Your pitch
+
+Copy this and fill it in:
+
+- Subject: [brand] × [your idea]
+- Why them, in one sentence: [ ]
+- My idea, in two sentences: [ ]
+- Proof, with one link: [ ]
+- The next step: [ ]
+- Word count, under 150: [ ]
+
+## Questions we get
+
+**Can I send the same email to lots of brands?** You can. It will read like it. One email written for one brand beats fifty copies.
+
+**What if they do not reply?** Send one short follow-up after a week. After that, move on. Silence is not a no for ever.
+
+**Should I mention my price?** Not in the first email. Offer the rate card as your next step.
+
+## Our take
+
+We read a lot of pitches, and almost all of them make the same mistake. They open with the creator. Their story, their numbers, their dreams. A brand manager is reading with one question in mind: what is in this for us? Answer that in your second sentence and you are already ahead of nearly everyone.`,
+    content_type: "practical_guide",
+    category: "brand-partnerships",
+    geography: "global",
+    creator_type: null,
+    why_it_matters:
+      "Creators who write to brands directly, instead of waiting to be found, build their own flow of work without depending on agencies.",
+    key_takeaways: [
+      "Lead with the brand's interest, not your story.",
+      "Pitch one clear idea.",
+      "End with a single, easy next step.",
+    ],
+    source_name: SOURCE,
+    published_at: d(21, 10),
+  },
+  {
+    slug: "demo-explainer-five-ways-creators-earn",
+    title: "The five ways creators earn, and how they fit together",
+    excerpt:
+      "Five income engines, one simple map. Leave knowing which ones you run today, and which to add next.",
+    content: `${NOTE}
+
+**The promise:** in ten minutes you will know exactly how your income is built, and which piece to add next.
+
+## This is for you if
+
+- All your income comes from one place, and that worries you.
+- You hear words like "memberships" and "products" and are not sure where to start.
+- You earn a little from several things and cannot see the pattern.
+
+**Skip this one if** you already earn from three or more of these and are happy with the mix.
+
+## By the end you will have
+
+- A **map** of the five ways creators earn.
+- A tick against the ones **you use today**.
+- **One** to try next, and a reason for choosing it.
+
+## The five engines
+
+Almost all creator income comes from five places. We think of them as engines. Most creators who last are running at least three.
+
+### 1. Platform ads
+
+The app shows adverts and shares the money. It grows with views, and you control it least.
+
+### 2. Sponsorship
+
+A brand pays to reach your audience. It depends on trust and on your topic, more than on raw numbers.
+
+### 3. Payments from your audience
+
+Memberships, subscriptions and tips. A small share of viewers pay you directly.
+
+### 4. Products
+
+Courses, merchandise, physical goods. More work to make, but you own them.
+
+### 5. Services
+
+Consulting, speaking, editing, making content for others. Limited by your hours, and often the fastest to start.
+
+**The pattern:** ads and sponsors follow **attention**. Products and services follow **trust**. Audience payments sit in between.
+
+**Exercise (5 minutes):** next to each engine, write what you earned from it last month. A zero is a useful answer.
+
+## Your income map
+
+Copy this and fill it in:
+
+- Ads: [ ]
+- Sponsorship: [ ]
+- Audience payments: [ ]
+- Products: [ ]
+- Services: [ ]
+- My biggest engine is: [ ]
+- If it stopped tomorrow, I would: [ ]
+- The engine I will add next: [ ]
+
+## Questions we get
+
+**Which one should I start with?** Usually services. You need no audience to sell a skill, only one customer.
+
+**Is it bad to rely on ads?** It is risky, not bad. Ad income can change overnight, for reasons that have nothing to do with you.
+
+**Should I try all five?** No. Add one at a time. Each one is a small business of its own.
+
+## Our take
+
+We think the question "how do creators make money?" has a much less mysterious answer than people expect. It is these five, in different mixes. What separates a stable creator from a stressed one is rarely talent. It is how many engines are running when one of them stalls.`,
+    content_type: "industry_insight",
+    category: "monetisation",
+    geography: "global",
+    creator_type: null,
+    why_it_matters:
+      "Ad money per view is low for audiences in Pakistan. That makes sponsorship, products and services matter more here than in richer ad markets.",
+    key_takeaways: [
+      "There are five main ways creators earn.",
+      "Ads and sponsors follow attention. Products and services follow trust.",
+      "A mix of at least three protects you if one changes.",
+    ],
+    source_name: SOURCE,
+    published_at: d(25, 13),
+  },
+  {
+    slug: "demo-explainer-cpm-rpm-earnings-vs-views",
+    title: "CPM, RPM and why your earnings do not match your views",
+    excerpt:
+      "Two short terms explain most of the confusion about video income. Leave able to read your own numbers.",
+    content: `${NOTE}
+
+**The promise:** in ten minutes you will understand the two numbers that decide your ad income, and know where to find yours.
+
+## This is for you if
+
+- A video did well and the payout was a let-down.
+- You compare your earnings with other creators and it never adds up.
+- You have seen "CPM" and "RPM" and nodded along.
+
+**Skip this one if** you already check your RPM every month.
+
+## By the end you will have
+
+- A clear idea of **what CPM and RPM mean**.
+- The reason **yours looks different** from someone else's.
+- Your **own RPM**, written down.
+
+## Two numbers
+
+Two creators with the same views can earn very different amounts. It nearly always comes down to these two.
+
+### 1. CPM: what advertisers pay
+
+CPM stands for cost per mille. "Mille" means a thousand. It is the price an advertiser pays for a thousand ad views.
+
+### 2. RPM: what you receive
+
+RPM stands for revenue per mille. It is what you earn for every thousand views of your videos, after the platform takes its share.
+
+### 3. The gap between them
+
+RPM is usually lower than CPM. Not every view shows an advert, and the platform keeps part of the money.
+
+### 4. What moves them
+
+- **Where your viewers live.** Advertisers pay more to reach some countries than others.
+- **What your videos are about.** Money and business topics tend to attract higher rates than entertainment.
+- **The time of year.** Rates tend to rise before big shopping seasons.
+
+**Exercise (5 minutes):** open your analytics and find your RPM for the last three months. Write down all three.
+
+## Your numbers
+
+Copy this and fill it in:
+
+- My RPM, three months ago: [ ]
+- My RPM, two months ago: [ ]
+- My RPM, last month: [ ]
+- The countries most of my viewers are in: [ ]
+- My topic that earns most per thousand views: [ ]
+
+## Questions we get
+
+**Why does a creator abroad earn more for the same views?** Mostly because of where their viewers are. Advertisers pay different rates for different countries.
+
+**Should I change my topic to earn more?** Be careful. A topic you do not care about is hard to keep making. Better to add one higher-paying subject than to swap everything.
+
+**Is a low RPM my fault?** Usually not. It reflects your audience's location and your topic, not the quality of your work.
+
+## Our take
+
+We think far too many creators judge themselves on a number they do not understand. A low payout feels personal. It almost never is. Once you can read these two numbers, a bad month stops being a mystery, and you can start deciding what to do about it.`,
+    content_type: "industry_insight",
+    category: "monetisation",
+    geography: "global",
+    creator_type: "youtube",
+    why_it_matters:
+      "A channel watched mostly in Pakistan will usually earn less per view than one watched abroad. Your language and topic affect who watches.",
+    key_takeaways: [
+      "CPM is what advertisers pay. RPM is what you earn.",
+      "RPM is usually lower than CPM.",
+      "Viewer location, topic and season change both.",
+    ],
+    source_name: SOURCE,
+    published_at: d(20, 10),
+  },
+  {
+    slug: "demo-playbook-read-brand-contract-before-signing",
+    title: "How to read a brand contract before you sign it",
+    excerpt:
+      "You do not need to be a lawyer. You need to find six things. Leave with a checklist for every contract.",
+    content: `${NOTE}
+
+**The promise:** in fifteen minutes you will be able to read any brand contract and know what you are agreeing to.
+
+## This is for you if
+
+- You have signed a contract on your phone without reading to the end.
+- A brand paid you late and you had nothing to point to.
+- Legal language makes your eyes slide off the page.
+
+**Skip this one if** a lawyer already reads every contract for you.
+
+## By the end you will have
+
+- A **six-point check** you can run on any contract.
+- The **four words** that should make you slow down.
+- A habit: **nothing starts until both sides have signed**.
+
+## The six-point read
+
+A contract is just a written list of promises. Find these six, in this order.
+
+### 1. The work
+
+Exactly what are you making, and how many pieces?
+
+### 2. The money
+
+How much, and when? Before you post, or after? Look for a number of days, not the word "soon".
+
+### 3. The dates
+
+When is your draft due? When must it go live?
+
+### 4. The changes
+
+How many rounds of edits can the brand ask for?
+
+### 5. The reuse
+
+Can the brand use your content elsewhere, such as in adverts? For how long?
+
+### 6. The exit
+
+What happens if the brand cancels, or if you cannot deliver?
+
+**Exercise (10 minutes):** take the last contract you signed and find all six. Write "missing" next to any you cannot find.
+
+## Your contract check
+
+Copy this and fill it in:
+
+- The work: [ ]
+- The money, and the payment date in days: [ ]
+- The dates: [ ]
+- Rounds of changes: [ ]
+- Reuse, and for how long: [ ]
+- The exit: [ ]
+- Anything that limits me has an end date: [ ]
+- Both sides have signed: [ ]
+
+## Questions we get
+
+**Which words should worry me?** "Exclusivity", which means not working with competitors. "Perpetual", which means for ever. "Licence" and "paid media", which mean your content can be used as an advert.
+
+**What if there is no contract at all?** Write the six points in a message and ask the brand to reply "agreed". It is not perfect. It is far better than nothing.
+
+**When do I need a real lawyer?** For any large deal with terms you do not understand. Paying once to have it read costs far less than a bad contract.
+
+## Our take
+
+We think most creators lose money on contracts not because the terms are unfair, but because they never read them. Nearly every problem we hear about, late payment, endless edits, a video reused for a year, was sitting in the document all along. Six questions would have caught it.`,
+    content_type: "practical_guide",
+    category: "brand-partnerships",
+    geography: "pakistan",
+    creator_type: "brands_agencies",
+    why_it_matters:
+      "Late payment is one of the most common complaints among creators in Pakistan. A written payment date gives you something firm to point to.",
+    key_takeaways: [
+      "Find the work, money, dates, changes, reuse and exit.",
+      "Anything that limits you needs an end date.",
+      "Do not start until both sides have signed.",
+    ],
+    source_name: SOURCE,
+    published_at: d(18, 9),
+  },
+  {
+    slug: "demo-playbook-start-channel-with-a-phone",
+    title: "How to start a video channel with only a phone",
+    excerpt:
+      "You already own the camera. Leave with a topic, a posting schedule and your first five ideas.",
+    content: `${NOTE}
+
+**The promise:** in thirty minutes you will have everything you need to post your first video this week, without buying anything expensive.
+
+## This is for you if
+
+- You have been "about to start" for months.
+- You think you need a proper camera first.
+- You have ideas about ten different topics and cannot choose.
+
+**Skip this one if** you already post every week. You need a different guide.
+
+## By the end you will have
+
+- **One topic** you can talk about fifty times.
+- **Two posting days** you can actually keep.
+- **Five video ideas**, written down before you film the first.
+
+## Topic, sound, schedule
+
+Three rules. Get these right and the rest can wait.
+
+### 1. Topic: pick one
+
+Something you can talk about fifty times without getting bored. A channel about five things is a channel about nothing.
+
+**Exercise (10 minutes):** write twenty video titles on one topic. If you run out at eight, pick another topic.
+
+### 2. Sound: fix it first
+
+Record in a quiet room, close to the phone. Face a window, because daylight is better than most lamps. If you buy one thing, make it a cheap clip-on microphone.
+
+**Exercise (5 minutes):** record thirty seconds and listen back with headphones. Can you hear every word?
+
+### 3. Schedule: choose two days
+
+Two days a week that you can keep is better than every day for a fortnight. Keep the first videos short. Say one useful thing, then stop.
+
+**Exercise (2 minutes):** put both days in your calendar, for the next four weeks.
+
+## Your starter sheet
+
+Copy this and fill it in:
+
+- My one topic: [ ]
+- Where I will record: [ ]
+- My two posting days: [ ]
+- Video idea 1: [ ]
+- Video idea 2: [ ]
+- Video idea 3: [ ]
+- Video idea 4: [ ]
+- Video idea 5: [ ]
+
+## Questions we get
+
+**Do I really not need a camera?** Not yet. Viewers forgive a simple picture. They do not forgive bad sound.
+
+**My first videos are awkward. Should I delete them?** No. Everyone's are. They are how you get to the good ones.
+
+**How will I know what to make next?** Read every comment. Your next ten ideas are in there.
+
+## Our take
+
+We have never met a creator who was held back by their camera. We have met hundreds who were held back by waiting for one. The phone was never the problem. Picking a topic and showing up twice a week is the whole game at the start.`,
+    content_type: "practical_guide",
+    category: "growth-audience",
+    geography: "pakistan",
+    creator_type: "youtube",
+    why_it_matters:
+      "Most people in Pakistan come online through a phone, as both viewers and creators. Starting with what you have is normal here, not a weakness.",
+    key_takeaways: [
+      "A phone, a quiet room and a window are enough.",
+      "Good sound matters more than a good camera.",
+      "A posting routine you can keep beats a burst of effort.",
+    ],
+    source_name: SOURCE,
+    published_at: d(16, 9),
+  },
+  {
+    slug: "demo-playbook-plan-month-of-content-one-afternoon",
+    title: "How to plan a month of content in one afternoon",
+    excerpt:
+      "Three themes, four ideas each. Leave with twelve posts planned and one filming session booked.",
+    content: `${NOTE}
+
+**The promise:** in one afternoon you will have a full month of posts planned, and you will stop waking up wondering what to make.
+
+## This is for you if
+
+- You decide what to post on the day you post it.
+- You go quiet for a week whenever life gets busy.
+- You have ideas, but they live in six different places.
+
+**Skip this one if** you already work from a content calendar.
+
+## By the end you will have
+
+- **Three themes** that give your page a rhythm.
+- **Twelve ideas**, one line each.
+- **One filming session** in your calendar.
+
+## Three by four
+
+The hardest part of posting is deciding what to post. So do all the deciding in one sitting. Three themes, four ideas under each.
+
+### 1. Choose three themes
+
+For example: teach something, show your process, answer a question. Themes are the kinds of video you make, not the topics.
+
+**Exercise (10 minutes):** look at your best ten posts. Sort them into three piles. Name the piles.
+
+### 2. Give each theme a day
+
+Monday teaches. Wednesday shows. Friday answers. Followers start to know what to expect.
+
+**Exercise (2 minutes):** match each theme to a day.
+
+### 3. Write four ideas under each
+
+One line per idea. The main point only. Do not write scripts today, or you will run out of energy by idea five.
+
+**Exercise (30 minutes):** fill all twelve lines.
+
+### 4. Batch and leave gaps
+
+Mark the ideas you can film together: same place, same clothes, one session. Then leave two slots empty, for news or a trend worth joining.
+
+**Exercise (5 minutes):** circle your batch. Book the session.
+
+## Your month
+
+Copy this and fill it in:
+
+- Theme 1, and its day: [ ]
+- Theme 2, and its day: [ ]
+- Theme 3, and its day: [ ]
+- Four ideas for theme 1: [ ]
+- Four ideas for theme 2: [ ]
+- Four ideas for theme 3: [ ]
+- Two free slots, kept empty: [ ]
+- My filming session is on: [ ]
+
+## Questions we get
+
+**What if something big happens mid-month?** That is what the two empty slots are for. A plan with no room in it breaks on the first surprise.
+
+**What if I have a bad week and miss everything?** Pick the plan up where you left off. One bad week is not a reason to throw away three good ones.
+
+**Does planning make my content feel stiff?** The opposite. When the decision is already made, your energy goes into the video.
+
+## Our take
+
+We think creators mistake a planning problem for a motivation problem. You are not lazy. You are tired from deciding the same thing every morning. Take the decision away and most of the struggle goes with it.`,
+    content_type: "practical_guide",
+    category: "growth-audience",
+    geography: "global",
+    creator_type: "short_form",
+    why_it_matters:
+      "Most Pakistani creators fit content around studies or a job. One planning session a month makes it possible to stay consistent.",
+    key_takeaways: [
+      "Decide everything in one sitting, then just make it.",
+      "Three themes on fixed days give your page a rhythm.",
+      "Leave space for something unplanned.",
+    ],
+    source_name: SOURCE,
+    published_at: d(14, 9),
+  },
+  {
     slug: "demo-playbook-one-long-video-ten-short-clips",
     title: "How to turn one long video into ten short clips",
     excerpt:
-      "You already did the hard work in the long video. Here is how to get ten more posts out of it.",
+      "You already did the hard work. Leave with ten clips mapped out from a single recording.",
     content: `${NOTE}
 
-## The short version
+**The promise:** in one hour you will have ten short clips planned from a video you have already made.
 
-A long video or podcast is full of small moments that stand on their own. Find them, cut them and add a clear first line. One recording can feed your page for weeks.
+## This is for you if
 
-## Step by step
+- You make long videos or a podcast, and post each one once.
+- You know you should be making short clips and never get round to it.
+- Your clips get few views and you are not sure why.
 
-1. **Watch it once with a notepad.** Write the time of every moment that made you nod, laugh or learn something.
-2. **Pick moments that make sense alone.** If a clip needs the previous five minutes to be understood, skip it.
-3. **Start each clip on the strongest sentence.** Cut the warm-up.
-4. **Add captions.** Many people watch with the sound off.
-5. **Reframe for a tall screen.** Keep the speaker's face in the middle.
-6. **Point back to the full video.** A line at the end or in the caption.
+**Skip this one if** you only make short videos. You are already there.
 
-## Common mistakes
+## By the end you will have
 
-- Cutting clips that are too long. Shorter usually holds attention better.
-- Posting all ten in one day.
-- Forgetting to say where the full version is.
+- **Ten moments** marked with their times.
+- A **first line** for each one.
+- A **posting order**, spread over two or three weeks.
 
-## Quick checklist
+## Mark, cut, caption, point
 
-- Ten moments marked with times
-- Each one understandable on its own
-- Captions on every clip
-- Spread over two or three weeks`,
+A long video is full of small moments that stand on their own. Four steps turn them into posts.
+
+### 1. Mark
+
+Watch your video once with a notepad. Write down the time of every moment that made you nod, laugh or learn something.
+
+**Exercise (30 minutes):** find at least twelve. You will drop a couple.
+
+### 2. Cut
+
+Keep only moments that make sense alone. If a clip needs the five minutes before it, skip it. Then start each one on its strongest sentence, and cut the warm-up.
+
+**Exercise (10 minutes):** cross out any moment a stranger would not understand.
+
+### 3. Caption
+
+Add captions to every clip. A lot of people watch with the sound off. Reframe for a tall screen, with the speaker's face in the middle.
+
+**Exercise (5 minutes):** check the captions on one clip, word by word. Names go wrong most often.
+
+### 4. Point
+
+Tell people where the full version is, at the end of the clip or in the caption. A clip with no pointer is a dead end.
+
+**Exercise (2 minutes):** write that one line now, and reuse it.
+
+## Your clip map
+
+Copy this and fill it in:
+
+- The long video I am using: [ ]
+- Moment 1, with its time and first line: [ ]
+- Moment 2, with its time and first line: [ ]
+- Moment 3, with its time and first line: [ ]
+- Moments 4 to 10: [ ]
+- My line pointing to the full video: [ ]
+- Posting days, over the next weeks: [ ]
+
+## Questions we get
+
+**How long should a clip be?** Shorter than you think. Cut until nothing is left that could go.
+
+**Can I post all ten at once?** Please do not. Spread them out. Each one is a fresh reason for someone to find the full video.
+
+**Do I need special software?** No. Most phone editing apps can cut, caption and reframe.
+
+## Our take
+
+We think of long videos and short clips as one system, not two jobs. The long video is where trust is built. The clips are how strangers find it. Creators who only do one half are leaving the other half on the table.`,
     content_type: "practical_guide",
     category: "growth-audience",
     geography: "global",
@@ -478,34 +818,69 @@ A long video or podcast is full of small moments that stand on their own. Find t
     slug: "demo-explainer-what-an-email-list-is",
     title: "What an email list is, and why every creator should start one",
     excerpt:
-      "Followers live on someone else's app. An email list is the one audience that is truly yours.",
+      "Your followers live on someone else's app. Leave with your own list set up, and a reason for people to join it.",
     content: `${NOTE}
 
-## The short version
+**The promise:** in thirty minutes you will have an email list set up, a reason for people to join, and a day to send on.
 
-An email list is simply a list of people who have asked to hear from you by email. Apps can change their rules, or stop working in your country. Your list goes wherever you go.
+## This is for you if
 
-## Step by step
+- All your followers are on one or two apps.
+- You have ever worried about an app being blocked, or your account disappearing.
+- You think you are too small for a newsletter.
 
-1. **Pick a free email tool.** Several let you start at no cost. Choose one and move on.
-2. **Give people a reason to join.** A weekly tip, a free checklist, early news about your work.
-3. **Put the sign-up link everywhere.** Your bio, your video descriptions, the end of your posts.
-4. **Send something on a fixed day.** Short is fine. Regular is what matters.
-5. **Write like you talk.** One person reading, not a crowd.
-6. **Ask for a reply.** A question at the end turns readers into people you know.
+**Skip this one if** you already send a regular email to your audience.
 
-## Common mistakes
+## By the end you will have
 
-- Adding people who never asked to join. It is rude, and in many places it breaks the rules.
-- Only writing when you have something to sell.
-- Waiting until you are "big enough". A list of fifty real people is a real start.
+- A **free email tool**, chosen and set up.
+- **One clear reason** for someone to sign up.
+- A **sending day**.
 
-## Quick checklist
+## Reason, link, rhythm
 
-- A tool chosen
-- One clear reason to sign up
-- The link in your bio
-- A sending day picked`,
+An email list is simply a list of people who have asked to hear from you by email. Apps can change their rules. Your list goes wherever you go. Three steps to start.
+
+### 1. Reason
+
+Give people a reason to join. A weekly tip. A free checklist. Early news about your work. "Sign up for updates" is not a reason.
+
+**Exercise (5 minutes):** finish this line: "Join my list and every week you will get..."
+
+### 2. Link
+
+Pick a free email tool. Several let you start at no cost, so choose one and move on. Then put your sign-up link everywhere: your bio, your video descriptions, the end of your posts.
+
+**Exercise (15 minutes):** set up the tool and put the link in your bio.
+
+### 3. Rhythm
+
+Send on a fixed day. Short is fine. Regular is what matters. Write like you talk, to one person, and end with a question.
+
+**Exercise (2 minutes):** choose your day and put it in your calendar.
+
+## Your list plan
+
+Copy this and fill it in:
+
+- The tool I chose: [ ]
+- My reason to join: [ ]
+- Where my sign-up link lives: [ ]
+- My sending day: [ ]
+- The first fifty people I will invite: [ ]
+- The question I will end my first email with: [ ]
+
+## Questions we get
+
+**Am I too small to start?** No. Fifty real people who asked to hear from you is a real start.
+
+**Can I add people who did not sign up?** No. It is rude, and in many places it breaks the rules. Only people who asked.
+
+**What do I write when I have nothing to sell?** That is the best time to write. A list that only hears from you when you want money stops opening your emails.
+
+## Our take
+
+We think an email list is the least exciting and most important thing a creator can build. Nobody brags about it. But it is the only audience that is truly yours. Followers are borrowed from an app. Subscribers chose you directly, and no algorithm stands between you and them.`,
     content_type: "industry_insight",
     category: "growth-audience",
     geography: "global",

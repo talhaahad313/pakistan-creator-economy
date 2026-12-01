@@ -1,6 +1,10 @@
-import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
+import { NOTE, NUMBERS_NOTE, SOURCE, d, type DemoArticle } from "../shared";
 
-/** Ten sample news stories. Format: what happened, what changed, what it means for you, what to do now. */
+/**
+ * Ten sample news stories in the house style: a plain headline naming who did
+ * what, what happened, "By the numbers", "Our take", "Your move". The numbers
+ * blocks count things from the story itself; no figures are invented.
+ */
 export const NEWS: DemoArticle[] = [
   // HOUSE STYLE SAMPLE (news). The owner chose the Colin and Samir style on
   // 1 December 2026. Shape taken from their newsletter: a plain headline, what
@@ -60,28 +64,40 @@ We think this is good news for creators who make original videos, and bad news f
   },
   {
     slug: "demo-karachi-podcast-studios-first-time-hosts",
-    title: "Podcast studios in Karachi are filling up with first-time hosts",
+    title: "Karachi's podcast studios are filling up with first-time hosts",
     excerpt:
-      "You can now rent a studio by the hour instead of buying gear. Starting is easier. Staying consistent is still the hard part.",
+      "You can now rent a studio by the hour instead of buying the gear. Starting got easy. Lasting did not.",
     content: `${NOTE}
 
-A few years ago, starting a video podcast meant buying cameras, microphones and lights. Now a new host can walk into a rented studio, record for two hours and walk out with a finished episode.
+Walk into a rented podcast studio in Karachi on a weekend and you will see something new: people recording their very first episode.
 
-## What changed
+A few years ago, a video podcast meant buying cameras, microphones and lights before you had said a word. Now you book a studio by the hour. It comes with the gear and someone to run it. You talk for two hours and leave with a finished episode.
 
-Studios that rent by the hour have opened across the city. They come with cameras, sound and someone to run them. So the big upfront cost has turned into a small cost per episode.
+That changes who gets to start. It also changes what makes a show stand out.
 
-## What it means for you
+- **Looking good is now normal.** When everyone rents the same studio, picture and sound stop being special.
+- **The idea does the work.** Who you talk to, and what you ask, is the real difference.
+- **The hard part moved.** Episode one is easy. Episode ten is where most shows stop.
 
-- **Good picture and sound are no longer special.** When everyone can rent the same studio, quality alone will not make you stand out.
-- **Your idea matters more.** Who you talk to, and what you ask, is now the real difference.
-- **The hard part moved.** The first episode is easy. Episode ten, when the excitement fades, is where most shows stop.
+## By the numbers
 
-## What to do now
+- **1 →** booking that can cover two or three episodes
+- **2 →** hours in the studio for one finished episode
+- **10 →** the episode where the early excitement tends to run out
 
-1. Before booking a studio, write down your first eight guests or topics. If you cannot, you are not ready yet.
-2. Record two or three episodes in one booking. It saves money and builds a small backup.
-3. Plan how each episode will be cut into short clips. That is how new people will find you.`,
+${NUMBERS_NOTE}
+
+## Our take
+
+We love that the door is open. But cheap production does not create a show. It removes an excuse.
+
+The studios will be full of first episodes this year, and much emptier of fortieth ones. The hosts who last will be the ones who walked in with a plan, not just a booking.
+
+## Your move
+
+1. Before you book, write down your first eight guests or topics.
+2. Record two or three episodes in one booking.
+3. Plan your short clips before you record. That is how new people will find you.`,
     content_type: "news",
     category: "creator-businesses",
     geography: "pakistan",
@@ -98,28 +114,39 @@ Studios that rent by the hour have opened across the city. They come with camera
   },
   {
     slug: "demo-gulf-brands-year-long-creator-deals",
-    title: "Brands in the Gulf are swapping one-off posts for year-long creator deals",
+    title: "Gulf brands are swapping one-off posts for year-long creator deals",
     excerpt:
-      "More brands want one creator for a whole year instead of one post. That means steadier money, and some strings attached.",
+      "More brands want one creator for a whole year instead of a single post. Steadier money, with strings attached.",
     content: `${NOTE}
 
-Some brands in the Gulf are changing how they work with creators. Instead of paying for a single post, they sign one creator for six months or a full year.
+Some brands in the Gulf are changing how they hire creators. Instead of paying for one post, they are signing one creator for six months or a full year.
 
-## What changed
+Think about the difference. A one-off post is a quick job: you post, you get paid, it ends. A long deal is closer to a part-time job. The brand gets a familiar face. You get income you can plan around.
 
-A one-off post is a quick job: you post, you get paid, it ends. A long deal is more like a part-time job. The brand gets a familiar face. You get income you can count on.
+It sounds like pure good news. Two clauses decide whether it really is.
 
-## What it means for you
+- **Exclusivity.** You agree not to work with the brand's competitors. That can block other good offers for a year.
+- **Usage rights.** The brand's permission to reuse your video, for example as a paid ad. That is worth extra money, and it is often not priced.
 
-- **Steadier income.** You know what is coming each month, which makes it easier to plan.
-- **Exclusivity.** This means you agree not to work with the brand's competitors. It can block other good offers.
-- **Usage rights.** This is the brand's permission to reuse your video, for example as a paid ad. It is worth extra money.
+## By the numbers
 
-## What to do now
+- **1 →** creator, instead of a new face for every campaign
+- **12 →** months some of these deals run for
+- **2 →** clauses to read before anything else: exclusivity and usage
+
+${NUMBERS_NOTE}
+
+## Our take
+
+We think long deals are where this industry is heading, and that is mostly healthy. Brands get better work from someone who knows them. Creators get to stop chasing invoices.
+
+But a year is a long time to be locked in. The creators who do well here will be the ones who price what they are giving up, not just what they are being paid.
+
+## Your move
 
 1. Ask exactly which competitors you cannot work with, and for how long.
 2. Ask where your videos will be used, and whether they will run as ads.
-3. Work out what you might earn from other brands in that time. Your long deal should pay more than what you give up.`,
+3. Add up what you might earn from other brands in that time. The long deal should beat it.`,
     content_type: "news",
     category: "brand-partnerships",
     geography: "middle_east",
@@ -136,28 +163,40 @@ A one-off post is a quick job: you post, you get paid, it ends. A long deal is m
   },
   {
     slug: "demo-edtech-creator-free-channel-paid-cohort",
-    title: "An education creator turns a free channel into a paid cohort programme",
+    title: "An education creator turns a free channel into a paid class",
     excerpt:
-      "Free lessons bring people in. A small paid class with deadlines and feedback is where the real business is.",
+      "The lessons stay free. What students pay for is deadlines, classmates and someone checking their work.",
     content: `${NOTE}
 
-An education creator with a popular free channel has launched a paid programme. It is not a recorded course. It is a cohort: a small group that learns together, on a schedule, with a teacher checking their work.
+An education creator with a popular free channel has launched something paid. And it is not what you would expect.
 
-## What changed
+It is not a recorded course. It is a cohort, which simply means a small group that learns together on a schedule, with a teacher checking their work.
 
-The creator did not put the lessons behind a paywall. The free videos stay free. What people pay for is different: deadlines, classmates and feedback.
+Here is the clever part. Nothing went behind a paywall. Every free video is still free. The paid class sells something the videos cannot give: deadlines, classmates and feedback.
 
-## What it means for you
+- **Information is free now.** Anyone can find a tutorial.
+- **Finishing is hard.** People pay for the push, the answers and the check.
+- **Small works.** A class of twenty or thirty shows you what is confusing before hundreds join.
 
-- **Free lessons are everywhere.** People do not pay for information any more. They can find it.
-- **People pay for help finishing.** Someone to push them, answer questions and check their work.
-- **Small is fine.** A class of twenty or thirty lets you learn what works before you grow.
+## By the numbers
 
-## What to do now
+- **0 →** free videos removed to make room for the paid class
+- **3 →** things students are really buying: deadlines, classmates, feedback
+- **1 →** question that shapes the whole class: what are you stuck on?
 
-1. Ask your audience one question: what are you stuck on? The answer is your first paid class.
-2. Run a small first group, even if the price is low. Treat it as a test.
-3. Ask every student what they could do at the end that they could not do before. Use those answers to explain the next class.`,
+${NUMBERS_NOTE}
+
+## Our take
+
+We keep seeing creators try to sell more information to people who are already drowning in it. This is the smarter move. Sell the finish line, not the lessons.
+
+It also means your free channel is not competing with your paid product. It is the front door to it.
+
+## Your move
+
+1. Ask your audience one question: what are you stuck on?
+2. Run a small first group, even at a low price. Treat it as a test.
+3. Ask every student what they can do now that they could not do before. Use those answers to explain the next class.`,
     content_type: "news",
     category: "monetisation",
     geography: "south_asia",
@@ -174,28 +213,40 @@ The creator did not put the lessons behind a paywall. The free videos stay free.
   },
   {
     slug: "demo-live-commerce-sellers-becoming-creators",
-    title: "In Southeast Asia, live-commerce sellers are becoming full-time creators",
+    title: "In Southeast Asia, live sellers are turning into full-time creators",
     excerpt:
-      "Shop owners who started going live just to sell things are finding out the audience is worth more than the stock.",
+      "Shop owners who went live just to sell stock are finding out the audience is worth more than the stock.",
     content: `${NOTE}
 
-In parts of Southeast Asia, small shop owners began selling on live video. Live commerce simply means selling products during a live stream, while viewers ask questions and buy on the spot. Many of those sellers now look a lot like creators.
+Here is a path into the creator economy that nobody planned.
 
-## What changed
+In parts of Southeast Asia, small shop owners started selling on live video. It is called live commerce, which just means selling products during a live stream while viewers ask questions and buy on the spot.
 
-At first the live stream was just a way to move stock. Over time, viewers started coming back for the person, not only the product. That changes the business. A trusted host can sell almost anything.
+At first it was a way to move stock. Then something shifted. Viewers kept coming back, and not for the products. They came back for the person.
 
-## What it means for you
+- **Trust became the product.** People buy from someone they feel they know.
+- **The host can sell anything.** Once the audience is there, brands will pay you to sell for them.
+- **It is a grind.** Hours live, several days a week. That part is real.
 
-- **Trust is the real asset.** People buy from someone they feel they know.
-- **You can sell other people's products.** Once you have an audience, brands may pay you to host for them.
-- **It is hard work.** Going live for hours, several days a week, is tiring. Plan for that.
+## By the numbers
 
-## What to do now
+- **1 →** phone, which is all the equipment most sellers start with
+- **2 →** ways a trusted host earns: their own stock, and other brands' products
+- **0 →** followers you keep if the app changes its rules and you have no list of your own
 
-1. If you already sell online, try one short live session a week. Talk, answer questions, show the product in use.
-2. Keep a note of the questions people ask. They tell you what to make or stock next.
-3. Collect phone numbers or emails from buyers, with their permission. A platform can change its rules. Your list stays yours.`,
+${NUMBERS_NOTE}
+
+## Our take
+
+We think this is one of the most honest routes to an audience. Nobody set out to be an influencer. They set out to sell something, showed up every day, and the audience came.
+
+The lesson for everyone else: you do not need to pick between being a seller and being a creator. The line between them is getting thinner every year.
+
+## Your move
+
+1. If you already sell online, try one short live session a week.
+2. Write down the questions viewers ask. They tell you what to make or stock next.
+3. Collect phone numbers or emails from buyers, with their permission.`,
     content_type: "news",
     category: "monetisation",
     geography: "southeast_asia",
@@ -212,28 +263,40 @@ At first the live stream was just a way to move stock. Over time, viewers starte
   },
   {
     slug: "demo-newsletter-platform-sponsorship-marketplace",
-    title: "A newsletter platform adds a sponsorship marketplace for small writers",
+    title: "A newsletter platform adds a marketplace to match small writers with sponsors",
     excerpt:
-      "A tool that matches small newsletters with advertisers could save writers weeks of chasing sponsors. It also takes a cut.",
+      "Finding a sponsor used to mean weeks of emails. Now a tool does the matching, and takes a cut.",
     content: `${NOTE}
 
-A newsletter platform has added a marketplace for sponsors. A marketplace here is a place inside the tool where advertisers can find newsletters, book an ad and pay, without long email threads.
+If you write a small newsletter, you know the worst part is not the writing. It is finding a sponsor.
 
-## What changed
+A newsletter platform is trying to fix that. It has added a marketplace: a place inside the tool where advertisers can find newsletters, book an ad and pay, with no long email threads.
 
-Finding a sponsor used to mean writing to brands one by one. Small writers often gave up. Now the platform does the matching and handles the payment, and keeps a share of the fee.
+Before this, small writers wrote to brands one by one, and most gave up. Now the platform does the matching and handles the payment. In return, it keeps a share of the fee.
 
-## What it means for you
+- **Less chasing.** You can land a first sponsor without knowing anyone at a brand.
+- **Lower prices, at first.** When advertisers can compare many newsletters in one place, prices get pushed down.
+- **The relationship is still yours to build.** A sponsor who likes the result can book you directly next time.
 
-- **Less chasing.** You can get a first sponsor without knowing anyone at a brand.
-- **Lower prices at first.** Marketplaces tend to push prices down, because advertisers can compare many newsletters quickly.
-- **You still own the relationship if you build it.** A sponsor who likes the results may book you directly next time.
+## By the numbers
 
-## What to do now
+- **1 →** place where advertisers can compare many newsletters side by side
+- **2 →** numbers a sponsor will ask you for: how many people open, and who they are
+- **1 →** thank-you email that can turn a single ad into a regular one
 
-1. Know your numbers: how many people open your emails, and who they are.
+${NUMBERS_NOTE}
+
+## Our take
+
+We are of two minds on this. A marketplace is a brilliant first step, because the hardest sponsor to get is the first one.
+
+But a marketplace also turns you into a row in a list, compared on price. Use it to get in the door. Do not plan to live there.
+
+## Your move
+
+1. Know your two numbers: how many people open your emails, and who they are.
 2. Try one marketplace ad to learn what a sponsor expects.
-3. After it runs, send the sponsor a short thank-you with the results. That is how a one-time ad becomes a regular one.`,
+3. Afterwards, send the sponsor a short note with the results.`,
     content_type: "news",
     category: "tools-ai",
     geography: "global",
@@ -250,28 +313,38 @@ Finding a sponsor used to mean writing to brands one by one. Small writers often
   },
   {
     slug: "demo-survey-where-creator-income-comes-from",
-    title: "A new creator survey asks where the income really comes from",
+    title: "A new survey asks where creator income really comes from. Read this before you share it.",
     excerpt:
-      "Before you trust a survey about creator earnings, ask who answered it. Here is a simple way to read one.",
+      "Every few months a survey about creator earnings goes viral. Almost nobody asks the one question that matters: who answered it?",
     content: `${NOTE}
 
-Every few months a new survey claims to show how much creators earn. The numbers travel fast on social media. Most people share them without asking the one question that matters: who took the survey?
+You have seen this before. A new survey lands, claiming to show what creators earn. Within a day the numbers are all over your feed.
 
-## What changed
+Another one has just been released. Because this is a sample story, we are not showing its figures. What we want to talk about is how to read a report like this, because most people read them wrong.
 
-A new survey has been released on how creators make money. This is a sample write-up, so no real figures are shown here. What matters is how you read a report like this.
+- **Who answered?** A survey of full-time creators in the United States tells you very little about a part-time creator in Lahore.
+- **How many answered?** A few hundred replies can still be useful. Treat the result as a rough picture, not a fact.
+- **Is it an average?** A handful of very high earners can drag an average up. Look for the typical, middle figure instead.
 
-## What it means for you
+## By the numbers
 
-- **Check who answered.** A survey of full-time creators in the United States tells you little about a part-time creator in Lahore.
-- **Check how many.** A few hundred answers can still be useful, but treat the numbers as a rough picture.
-- **Averages can fool you.** A handful of very high earners can pull the average up. Look for the "typical" or middle figure instead.
+- **3 →** questions to ask before you trust any survey: who, how many, and average or typical
+- **1 →** page to find first: the one explaining how the survey was done
+- **0 →** how much another market's prices should decide your own
 
-## What to do now
+${NUMBERS_NOTE}
 
-1. Find the page in the report that explains how the survey was done. If there is none, be careful.
-2. Compare the mix of income, not the amounts. Is most of it from brands, ads or products?
-3. Use it to ask a question about your own work: which of these income types have you not tried?`,
+## Our take
+
+We read these reports for a living, and here is our honest view: the amounts are the least useful part. They describe someone else's market.
+
+The useful part is the mix. Is most of the income coming from brands, from ads or from products? That pattern travels across borders far better than any dollar figure.
+
+## Your move
+
+1. Find the page that explains how the survey was done. If there is none, be careful.
+2. Compare the mix of income, not the amounts.
+3. Ask yourself which of those income types you have not tried yet.`,
     content_type: "research_report",
     category: "policy-industry",
     geography: "global",
@@ -290,28 +363,38 @@ A new survey has been released on how creators make money. This is a sample writ
     slug: "demo-local-brands-usage-rights-contracts",
     title: "Local brands are starting to ask creators for usage rights",
     excerpt:
-      "One line in a contract can let a brand run your video as an advert for months. Many creators sign it without charging for it.",
+      "One line in a contract lets a brand run your video as an advert for months. Many creators sign it without charging for it.",
     content: `${NOTE}
 
-More brand contracts now include a line about usage rights. It is easy to miss. It can also be worth more than the post itself.
+There is a line showing up in more brand contracts. It is short, it is easy to miss, and it can be worth more than the post itself.
 
-## What changed
+It is about usage rights. That is the brand's permission to reuse your content. Without it, the video lives on your page. With it, the brand can put the same video on its own page, on a billboard or in paid ads.
 
-Usage rights are the brand's permission to reuse your content. Without it, the video lives on your page. With it, the brand can put the same video on its own page, on a billboard or in paid ads.
+Why now? Brands have noticed that creator videos often work better as adverts than expensive studio shoots. So they want the right to reuse them.
 
-Brands have learned that creator videos often work better as ads than studio shoots. So they ask for the right to reuse them.
+- **Your face can run as an ad for months,** long after the campaign you agreed to.
+- **It can block other deals.** A competitor will not hire you while your face is selling the first brand.
+- **It is a separate thing to sell.** Making the video is one job. Letting the brand advertise with it is another.
 
-## What it means for you
+## By the numbers
 
-- **Your face may run as an ad for months.** Long after the campaign you agreed to.
-- **It can block other deals.** A competitor may not hire you while your face is selling the first brand.
-- **It is a separate thing to charge for.** Making the video is one job. Letting the brand advertise with it is another.
+- **1 →** line in the contract that changes what the whole deal is worth
+- **4 →** words to search for: usage, licence, paid media, perpetual
+- **3 →** questions to ask: where, for how long, and will it be boosted?
 
-## What to do now
+${NUMBERS_NOTE}
 
-1. Search every contract for the words "usage", "licence", "paid media" and "perpetual". Perpetual means forever.
-2. Ask three questions: where will it be used, for how long, and will it be boosted as an ad?
-3. Give a price for the post, and a separate price for usage, with an end date.`,
+## Our take
+
+We think this is the single most underpriced thing in creator deals right now. Not because brands are being sneaky, but because most creators do not know it is a thing they can charge for.
+
+"Perpetual" means forever. Nobody should be giving a brand their face forever, for free, by accident.
+
+## Your move
+
+1. Search every contract for those four words.
+2. Ask the three questions before you agree a price.
+3. Quote one price for the post, and a separate one for usage, with an end date.`,
     content_type: "news",
     category: "brand-partnerships",
     geography: "pakistan",
@@ -328,28 +411,40 @@ Brands have learned that creator videos often work better as ads than studio sho
   },
   {
     slug: "demo-photo-app-longer-videos-main-feed",
-    title: "A photo-sharing app starts testing longer videos in the main feed",
+    title: "A photo-sharing app is testing longer videos in its main feed",
     excerpt:
-      "An app known for short clips is trying videos of several minutes. If it sticks, creators who can hold attention will benefit.",
+      "An app built on short clips is trying videos of several minutes. If it sticks, creators who can hold attention win.",
     content: `${NOTE}
 
-A popular photo and video app is testing longer videos in its main feed. Until now, the feed has mostly rewarded clips of under a minute.
+For years, one popular photo and video app has rewarded the same thing: clips under a minute. Now it is testing something different.
 
-## What changed
+Some creators can now post videos that run for several minutes and still appear in the main feed, where most people scroll.
 
-The test lets some creators post videos that run for several minutes and still appear in the main feed, where most people scroll. A test like this is not a promise. Apps try things and drop them all the time.
+Before anyone rebuilds their whole plan, one thing matters. This is a test. Apps try things and drop them all the time.
 
-## What it means for you
+- **Depth could finally pay.** If you teach, explain or tell stories, a longer video gives you room.
+- **The first seconds still decide everything.** A long video only gets watched if the opening earns it.
+- **Short clips are not going anywhere.** Think of long videos as an extra, not a replacement.
 
-- **Depth could be rewarded.** If you explain, teach or tell stories, longer videos give you room.
-- **The first seconds still decide everything.** A longer video is only watched if the opening earns it.
-- **Short clips are not going away.** Think of long videos as an extra, not a replacement.
+## By the numbers
 
-## What to do now
+- **1 →** test, running for some creators, not for everyone
+- **2 →** numbers to compare on your own page: how many start, and how long they stay
+- **1 →** longer video worth making now, on the topic your followers ask about most
 
-1. Do not rebuild your plan around a test. Wait to see if it reaches everyone.
-2. Pick one topic your followers keep asking about. Make one longer video on it and compare the results with your usual clips.
-3. Watch how long people stay, not just how many start. That number tells you if the format suits you.`,
+${NUMBERS_NOTE}
+
+## Our take
+
+We have watched this cycle a few times. An app gets big on short videos, then slowly makes room for longer ones, because longer viewing means more adverts.
+
+So our guess is that this sticks in some form. But a guess is not a plan. The creators who benefit will be the ones who ran a small experiment early, not the ones who bet everything on a rumour.
+
+## Your move
+
+1. Do not rebuild your plan around a test.
+2. Make one longer video on a topic your followers keep asking about.
+3. Watch how long people stay, not just how many start.`,
     content_type: "news",
     category: "platforms",
     geography: "global",
@@ -366,28 +461,40 @@ The test lets some creators post videos that run for several minutes and still a
   },
   {
     slug: "demo-payment-service-payouts-pakistan-creators",
-    title: "A payment service opens payouts to more creators in Pakistan",
+    title: "A payment service is opening payouts to more creators in Pakistan",
     excerpt:
-      "Getting paid from abroad may get easier for some creators. Fees and exchange rates still decide how much reaches your account.",
+      "Getting paid from abroad may get easier for some creators. The fee is only half the story.",
     content: `${NOTE}
 
-A payment service has said it will let more creators in Pakistan receive money from overseas clients and platforms. For anyone who has waited weeks for a payment, that is welcome news. It is still worth reading the terms before you switch.
+Ask any creator in Pakistan who earns from abroad what their biggest headache is. Many will not say the algorithm. They will say getting paid.
 
-## What changed
+A payment service now says it will let more creators here receive money from overseas clients and platforms. For anyone who has waited weeks for a transfer, that is welcome.
 
-Creators who earn from foreign brands or platforms need a way to bring that money home. More services are now competing to offer this. Each one works a little differently.
+It is still worth slowing down before you switch. More services are competing for this business, and each one works a little differently.
 
-## What it means for you
+- **The fee is only part of the cost.** The exchange rate a service uses can cost you more than its fee.
+- **Speed varies.** Some payments land in a day. Others take a week or more.
+- **There are limits.** Some services cap how much you can receive each month.
 
-- **The fee is only part of the cost.** The exchange rate the service uses can cost you more than the fee itself.
-- **Speed varies.** Some payments arrive in a day. Others take a week or more.
-- **Limits exist.** There may be a cap on how much you can receive each month.
+## By the numbers
 
-## What to do now
+- **2 →** costs on every transfer: the fee you see, and the exchange rate you do not
+- **1 →** number that matters: the rupees that actually land in your account
+- **3 →** things to check before you sign up: speed, limits and which platforms it works with
 
-1. Compare what actually lands in your account, in rupees, for the same payment through two services.
+${NUMBERS_NOTE}
+
+## Our take
+
+We think more competition here is plainly good. For years, creators in Pakistan have lost a slice of every payment just getting it home.
+
+But "lower fees" is a marketing line, not a result. The only fair test is to send the same payment through two services and count what arrives.
+
+## Your move
+
+1. Compare the rupees that reach your account for the same payment through two services.
 2. Check which platforms and clients the service works with before you sign up.
-3. Keep records of every payment. You will need them for taxes and if anything goes missing.`,
+3. Keep a record of every payment. You will need it for taxes, and if anything goes missing.`,
     content_type: "news",
     category: "policy-industry",
     geography: "pakistan",
