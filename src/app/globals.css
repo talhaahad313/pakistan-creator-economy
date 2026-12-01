@@ -219,15 +219,32 @@
   .prose-article li::marker {
     color: var(--color-stone);
   }
+  /* Used for the "Who is ..." card that introduces a person. */
   .prose-article blockquote {
     background: var(--color-lime);
     border-radius: 1.25rem;
-    padding: 1em 1.2em;
+    padding: 1.1em 1.3em;
+    font-size: 0.95em;
+    line-height: 1.6;
+  }
+  .prose-article blockquote > * + * {
+    margin-top: 0.6em;
+  }
+  .prose-article blockquote > p:first-child > strong:first-child {
+    display: block;
     font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 1.15em;
-    line-height: 1.4;
-    letter-spacing: -0.01em;
+    font-weight: 800;
+    font-size: 1.25em;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .prose-article blockquote a {
+    font-weight: 700;
+    text-decoration-color: var(--color-ink);
+  }
+  .prose-article blockquote a:hover {
+    color: var(--color-ink);
+    text-decoration-thickness: 2.5px;
   }
   .prose-article hr {
     border: 0;

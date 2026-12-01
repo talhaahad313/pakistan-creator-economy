@@ -75,23 +75,28 @@ export function ArticleView({ article }: { article: PublicArticle }) {
         </div>
       </header>
 
-      <div className="site-container mt-8">
-        <figure className="mx-auto max-w-[64rem]">
-          <ArticleCover
-            title={article.title}
-            slug={article.slug}
-            contentType={article.content_type}
-            image={article.featured_image}
-            alt={article.featured_image_alt}
-            aspect="aspect-[16/9]"
-            sizes="(min-width: 1100px) 1024px, 100vw"
-            priority
-          />
-          {article.featured_image && article.featured_image_credit && (
-            <figcaption className="mt-2 text-xs text-slate">Image: {article.featured_image_credit}</figcaption>
-          )}
-        </figure>
-      </div>
+      {/* A header picture appears only when the story has a real one. The
+          generated artwork is for cards; under a headline it reads as a
+          picture of the story, which it is not. */}
+      {article.featured_image && (
+        <div className="site-container mt-8">
+          <figure className="mx-auto max-w-[52rem]">
+            <ArticleCover
+              title={article.title}
+              slug={article.slug}
+              contentType={article.content_type}
+              image={article.featured_image}
+              alt={article.featured_image_alt}
+              aspect="aspect-[16/9]"
+              sizes="(min-width: 900px) 832px, 100vw"
+              priority
+            />
+            {article.featured_image_credit && (
+              <figcaption className="mt-2 text-xs text-slate">Image: {article.featured_image_credit}</figcaption>
+            )}
+          </figure>
+        </div>
+      )}
 
       <div className="site-container mt-10 pb-16 sm:mt-12">
         <div className="mx-auto max-w-[42.5rem]">

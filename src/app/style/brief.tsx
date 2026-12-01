@@ -53,7 +53,7 @@ export function BriefShell({ children }: { children: ReactNode }) {
   return (
     <div className="mock ax">
       {isDemoMode && (
-        <p className="ax-note">Preview mode. These stories are demonstration content, not real reporting.</p>
+        <p className="ax-note">Preview mode. Stories marked Demo are demonstration content, not real reporting.</p>
       )}
       <header className="ax-top">
         <div className="ax-bar">

@@ -6,7 +6,7 @@ export function DemoBanner() {
   return (
     <div className="bg-ink text-white">
       <p className="site-container py-2 text-center text-xs leading-relaxed">
-        <span className="font-semibold">Preview mode.</span> The stories shown here are demonstration
+        <span className="font-semibold">Preview mode.</span> Stories marked Demo are demonstration
         content, not real reporting. They disappear once the site is connected to its database.
       </p>
     </div>

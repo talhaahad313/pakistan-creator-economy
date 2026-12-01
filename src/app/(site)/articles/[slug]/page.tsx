@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/site/Misc";
 import { NewsletterBand } from "@/components/site/NewsletterBand";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { SITE_NAME, contentTypeLabel, getSection, sectionOf } from "@/lib/constants";
-import { getArticleBySlug, getRelatedArticles, listPublishedSlugs } from "@/lib/data/public";
+import { getArticleBySlug, getRelatedArticles, isDemoMode, listPublishedSlugs } from "@/lib/data/public";
 import { siteUrl } from "@/lib/env";
 
 type Props = PageProps<"/articles/[slug]">;
@@ -31,7 +31,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: article.excerpt ?? undefined,
     alternates: { canonical: url },
     // Demonstration pieces must never be indexed as if they were reporting.
-    robots: article.is_demo ? { index: false, follow: false } : undefined,
+    // Demonstration pieces are never indexed. Before launch (no database yet)
+    // nothing is, so real stories still under review stay out of search too.
+    robots: article.is_demo || isDemoMode ? { index: false, follow: false } : undefined,
     openGraph: {
       type: "article",
       url,

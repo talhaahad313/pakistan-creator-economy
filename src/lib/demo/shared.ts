@@ -51,7 +51,19 @@ export type DemoArticle = {
   key_takeaways: string[];
   source_name?: string;
   published_at: string;
+  // Used by real stories kept in files (src/lib/content/stories.ts):
+  /** Defaults to true. A real, sourced story sets this to false. */
+  is_demo?: boolean;
+  source_url?: string;
+  source_author?: string;
+  original_published_at?: string;
+  featured_image?: string;
+  featured_image_alt?: string;
+  featured_image_credit?: string;
 };
+
+/** The same shape, used for real stories kept in files until the database is connected. */
+export type FileArticle = DemoArticle;
 
 /** A date in November 2026, Pakistan time. */
 export const d = (day: number, hour = 9) =>

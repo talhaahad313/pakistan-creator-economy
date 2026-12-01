@@ -17,6 +17,7 @@ import {
   DEMO_UNLISTED,
   type DemoArticle,
 } from "../demo/content";
+import { REAL_ARTICLES } from "../content/stories";
 import { isSupabaseConfigured } from "../env";
 import { getPublicClient } from "../supabase/public";
 import type { Category, Edition, PublicArticle, SiteSettings, StaticPage } from "../types";
@@ -50,7 +51,10 @@ const DETAIL_FIELDS = `${CARD_FIELDS},content,tags:article_tags(tag:tags(name,sl
 
 // --- Demo adapters ---------------------------------------------------------
 
-function demoArticles(source: DemoArticle[] = DEMO_ARTICLES): PublicArticle[] {
+/** Everything shown in lists while there is no database: real stories kept in files, then the samples. */
+const FILE_ARTICLES: DemoArticle[] = [...REAL_ARTICLES, ...DEMO_ARTICLES];
+
+function demoArticles(source: DemoArticle[] = FILE_ARTICLES): PublicArticle[] {
   return source.map((a) => {
     const category = DEMO_CATEGORIES.find((c) => c.slug === a.category);
     return {
@@ -59,9 +63,9 @@ function demoArticles(source: DemoArticle[] = DEMO_ARTICLES): PublicArticle[] {
       slug: a.slug,
       excerpt: a.excerpt,
       content: a.content,
-      featured_image: null,
-      featured_image_alt: null,
-      featured_image_credit: null,
+      featured_image: a.featured_image ?? null,
+      featured_image_alt: a.featured_image_alt ?? null,
+      featured_image_credit: a.featured_image_credit ?? null,
       content_type: a.content_type,
       geography: a.geography,
       creator_type: a.creator_type,
@@ -69,12 +73,12 @@ function demoArticles(source: DemoArticle[] = DEMO_ARTICLES): PublicArticle[] {
       why_it_matters: a.why_it_matters,
       key_takeaways: a.key_takeaways,
       source_name: a.source_name ?? null,
-      source_url: null,
-      source_author: null,
-      original_published_at: null,
+      source_url: a.source_url ?? null,
+      source_author: a.source_author ?? null,
+      original_published_at: a.original_published_at ?? null,
       published_at: a.published_at,
       updated_at: a.published_at,
-      is_demo: true,
+      is_demo: a.is_demo ?? true,
       category: category ? { name: category.name, slug: category.slug } : null,
       tags: [],
     };
@@ -229,7 +233,7 @@ export async function listPublishedSlugs(
     return [...demoArticles(), ...demoArticles(DEMO_UNLISTED)].map((a) => ({
       slug: a.slug,
       updated_at: a.updated_at,
-      is_demo: true,
+      is_demo: a.is_demo,
     }));
   }
 

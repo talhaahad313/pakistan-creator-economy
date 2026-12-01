@@ -205,6 +205,30 @@ the two `/style` redirects in `next.config.ts`.
   so when scheduled publishing is built, decide with the owner how that
   approval is recorded. Skipping approval never relaxes the rules above: no
   invented facts, figures or quotations, and every source named and linked.
+- Real stories (first added 1 December 2026, about Raj Shamani and Colin and
+  Samir) live in `src/lib/content/stories.ts` until there is a database. How
+  they are made, and must keep being made:
+  - Research first: a fact sheet in which every fact carries the URL of a page
+    that was actually opened. Then a second, independent check of the claims
+    against those pages before publishing. That check caught real errors the
+    first time (who said what, "in the hole" versus "in debt"), so never skip
+    it.
+  - Say whose claim a figure is ("the show says", "by his account"), give the
+    date of every number, and say so when sources disagree.
+  - Paraphrase what people said. No quotation marks unless the words were
+    checked against the recording; transcripts found online contain errors.
+  - Each story opens with a "Who is ..." box (a Markdown blockquote: three
+    lines and links to the person's own channels), embeds the source video (a
+    YouTube link on its own line becomes a player) and ends with a linked
+    "Sources" list.
+  - Images: the source video's own preview image, credited to the channel.
+    No other photos of people without permission.
+  - The generated cover art appears on cards only. An article header shows a
+    picture only when the story has a real one.
+  - Interviews we did not conduct are written as breakdowns ("What he said"),
+    not as Q&As.
+  - Until launch every article is `noindex`, so stories still under review
+    stay out of search.
 
 ## Development conventions
 
