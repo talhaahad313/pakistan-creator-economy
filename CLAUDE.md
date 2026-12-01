@@ -70,6 +70,7 @@ src/lib/email/         render.ts (HTML + text email), send.ts (Resend)
 src/lib/carousel/export.ts   html-to-image + JSZip export with size verification
 content/carousels/     Carousels written as JSON, one file each (rendered by npm run carousels)
 src/lib/demo/content.ts      Demonstration content and default static-page copy
+src/lib/content/             Real, sourced pieces kept in files until there is a database: stories.ts (the list of everything, and the first stories), people/ (one file per person), news.ts, guides.ts, helpers.ts, redirects.json (old guide addresses)
 src/proxy.ts           Session refresh + early redirect for /admin (Next 16 name for middleware)
 supabase/migrations/   SQL migrations (source of truth for the schema)
 supabase/setup.sql     Generated bundle of all migrations (npm run db:bundle)
@@ -194,10 +195,11 @@ the two `/style` redirects in `next.config.ts`.
   cannot be read, the assistant says so and stops.
 - Demonstration content is labelled "Demo", is `noindex`, and is excluded from
   the sitemap. Remove it before launch (Settings → Demonstration content).
-  The current set is 40 sample pieces, ten per section
-  (`src/lib/demo/articles/`), written for the owner to judge voice and
-  format. Their news, interviews and case studies describe unnamed,
-  illustrative people and events; real ones need real sources.
+  Since 1 December 2026 the public lists show real pieces only. The 30
+  sample news, interviews and case studies (`src/lib/demo/articles/`) and
+  the voice trials still open by direct link, labelled "Demo", but appear in
+  no list. They describe unnamed, illustrative people and events and must
+  never be presented as real.
 - Owner's decision, 30 November 2026: for now, content is added without the
   owner approving each piece, and they will approve the style, design and
   formats as a whole before real publishing starts. Nothing has been built
@@ -206,7 +208,8 @@ the two `/style` redirects in `next.config.ts`.
   approval is recorded. Skipping approval never relaxes the rules above: no
   invented facts, figures or quotations, and every source named and linked.
 - Real stories (first added 1 December 2026, about Raj Shamani and Colin and
-  Samir) live in `src/lib/content/stories.ts` until there is a database. How
+  Samir; MrBeast, Johnny Harris, Ali Abdaal and ten news stories followed the
+  same day) live in `src/lib/content/` until there is a database. How
   they are made, and must keep being made:
   - Research first: a fact sheet in which every fact carries the URL of a page
     that was actually opened. Then a second, independent check of the claims
@@ -229,6 +232,19 @@ the two `/style` redirects in `next.config.ts`.
     not as Q&As.
   - Until launch every article is `noindex`, so stories still under review
     stay out of search.
+  - News follows the news format and ends with "Sources". A news story with
+    no source video has no header picture. Where the reader may not know the
+    organisation or the term, the same lime box explains it ("What is the
+    PTA?", "What is a Content ID claim?").
+  - The ten guides are real pieces too (`guides.ts`, promoted from samples on
+    1 December 2026). Every claim in them about a platform, a law or a market
+    was checked against a page that was opened, and each ends with "Sources
+    and further reading" and links to related stories. Anything that changes
+    often (programme thresholds, revenue shares, free-plan limits) carries
+    the date it was checked.
+  - "Why it matters for Pakistani creators" must not state an unsourced fact
+    about Pakistan ("most creators here...", "brands in Pakistan mostly...").
+    Speak to the reader ("If you...") or give the source.
 
 ## Development conventions
 
@@ -327,8 +343,8 @@ news, interviews and case studies are invented and must never be posted.
 ## Important limitations (current state)
 
 - **Production has no database yet.** No Supabase variables are set in Vercel,
-  so the live site shows demonstration content with a "Preview mode" banner
-  and `/admin` shows the "Connect the database" screen.
+  so the live site shows the real pieces kept in `src/lib/content/` with a
+  "Preview mode" banner, and `/admin` shows the "Connect the database" screen.
 - Verified locally against a stand-in for Supabase (real Postgres engine, real
   migrations and RLS, but a simplified API/auth layer). A first run against a
   real Supabase project is still required.

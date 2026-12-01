@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import movedArticles from "./src/lib/content/redirects.json";
 
 // Allow next/image to optimise images served from the project's Supabase
 // Storage bucket. The host is derived from the public Supabase URL so no
@@ -42,6 +43,12 @@ const nextConfig: NextConfig = {
     return [
       { source: "/latest", destination: "/news", permanent: true },
       { source: "/learn", destination: "/guides", permanent: true },
+      // Articles whose address changed (for example guides that began as samples).
+      ...Object.entries(movedArticles).map(([from, to]) => ({
+        source: `/articles/${from}`,
+        destination: `/articles/${to}`,
+        permanent: true,
+      })),
       // Style 6 is the real site (preview bar; remove with src/app/style).
       { source: "/style/6", destination: "/", permanent: false },
       { source: "/style", destination: "/", permanent: false },

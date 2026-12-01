@@ -232,7 +232,7 @@ export function FestivalShell({ v, children }: { v: FestivalStyle; children: Rea
     <div className={v === "7" ? "mock a7" : `mock fc fc-${v}`}>
       <Shapes v={v} />
       {isDemoMode && (
-        <p className={`fx-note ${lab}`}>Preview mode &bull; Stories marked Demo are demonstration content, not real reporting</p>
+        <p className={`fx-note ${lab}`}>Preview mode &bull; This site has not launched yet &bull; Stories are still being reviewed</p>
       )}
       {v === "7" && (
         <div className="a7-top a7-lab">

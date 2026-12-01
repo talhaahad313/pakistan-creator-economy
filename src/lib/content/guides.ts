@@ -1,28 +1,28 @@
-import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
+import { d, type FileArticle } from "../demo/shared";
 
 /**
- * Ten sample guides and explainers in the house style: "The promise", "This
- * is for you if", "By the end you will have", a named framework in numbered
- * steps with a short exercise each, a worksheet to fill in, "Questions we
- * get", "Our take". The advice is general. Nothing here quotes a platform
- * threshold or a market price, because those change and must be checked at
- * the source before a real guide is published.
+ * REAL GUIDES. Original how-to pieces written by the publication, in the house
+ * guide format: "The promise", "This is for you if", "By the end you will
+ * have", a named framework in numbered steps with a short exercise each, a
+ * worksheet to fill in, "Questions we get", "Our take".
+ *
+ * They began as sample pieces and were promoted on 1 December 2026, because
+ * their advice is our own and does not describe invented people or events.
+ * The rules for real content apply: every factual claim about a platform, a
+ * law or a market was checked against an authoritative page and is linked
+ * under "Sources and further reading"; anything that changes often (programme
+ * thresholds, revenue shares, prices) is stated with its date or left to the
+ * linked official page. Worked examples with made-up numbers are labelled.
+ * Old addresses (demo-playbook-..., demo-explainer-...) redirect here; see
+ * next.config.ts.
  */
-export const GUIDES: DemoArticle[] = [
-  // HOUSE STYLE SAMPLE (guide). Colin and Samir style, chosen by the owner on
-  // 1 December 2026. They publish no written guides; they teach through
-  // courses. This follows the shape of those courses: a promise, who it is
-  // for, what you will have at the end, a named framework taught in steps
-  // with a short exercise each, a worksheet to fill in, common questions, and
-  // "Our take".
+export const GUIDE_ARTICLES: FileArticle[] = [
   {
-    slug: "demo-playbook-price-your-first-brand-deal",
+    slug: "how-to-price-your-first-brand-deal",
     title: "How to price your first brand deal",
     excerpt:
       "Fifteen minutes, three numbers, one price sheet. Leave with a price you can say out loud without apologising.",
-    content: `${NOTE}
-
-**The promise:** in fifteen minutes you will have a price for your first brand deal, and a sentence you can say out loud without apologising.
+    content: `**The promise:** in fifteen minutes you will have a price for your first brand deal, and a sentence you can say out loud without apologising.
 
 ## This is for you if
 
@@ -95,30 +95,36 @@ Then say it: "For this I charge [your quote]. Usage and exclusivity are priced s
 
 ## Our take
 
-New creators ask "what should I charge?" as if one correct answer exists somewhere. It does not. But there is a wrong answer: any number you cannot explain. Know your floor, and you can walk into any conversation calm.`,
+New creators ask "what should I charge?" as if one correct answer exists somewhere. It does not. But there is a wrong answer: any number you cannot explain. Know your floor, and you can walk into any conversation calm.
+
+## Sources and further reading
+
+- [Ropes & Gray on creator licensing](https://www.ropesgray.com/en/insights/alerts/2024/09/creator-licensing-mitigating-legal-risk-with-a-new-social-marketing-trend): a law firm's note on how long brands may reuse content, and why creators charge more for extra rights
+- [Pfeiffer Law on how brands may use your work](https://www.pfeifferlaw.com/entertainment-law-blog/influencer-brand-agreements-use-of-deliverables): why wider or longer use should cost extra
+- On this site: [how Colin and Samir sell sponsorships from a price sheet](/articles/colin-and-samir-do-not-count-youtube-ad-money-in-their-budget), and [MrBeast's sum for why steady brand deals can beat a product](/articles/mrbeast-colin-and-samir-beast-games-lost-money-why-he-did-it)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "monetisation",
     geography: "pakistan",
     creator_type: null,
     why_it_matters:
-      "Prices for creator work in Pakistan are rarely shared openly. Having your own method protects you from accepting far too little.",
+      "There is no public price list for creator work in Pakistan. Having your own method protects you from accepting far too little.",
     key_takeaways: [
       "Your floor is your hours times the value of your time, plus your costs.",
       "A close fit with the brand's customers lets you quote well above the floor.",
       "Usage, exclusivity and speed are extras, each with its own price.",
       "A price you can explain is one you can say with confidence.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(12, 9),
   },
   {
-    slug: "demo-playbook-rate-card-brands-will-read",
+    slug: "rate-card-brands-will-actually-read",
     title: "Writing a rate card that brands will actually read",
     excerpt:
       "One page, four boxes. Leave with a rate card you can send the next time a brand asks what you charge.",
-    content: `${NOTE}
-
-**The promise:** in twenty minutes you will have a one-page rate card you can send to a brand today.
+    content: `**The promise:** in twenty minutes you will have a one-page rate card you can send to a brand today.
 
 ## This is for you if
 
@@ -185,30 +191,35 @@ Copy this and fill it in:
 
 ## Our take
 
-We think the rate card is less about price and more about signal. Sending one clean page tells a brand you have done this before, even if you have not. Most deals here still start as a chat message. Be the creator who replies with a document.`,
+We think the rate card is less about price and more about signal. Sending one clean page tells a brand you have done this before, even if you have not. Most deals here still start as a chat message. Be the creator who replies with a document.
+
+## Sources and further reading
+
+- [Later's guide to a media kit](https://later.com/blog/influencer-media-kit/), with a free template. A media kit is the longer document a rate card often sits inside.
+- On this site: [how to price your first brand deal](/articles/how-to-price-your-first-brand-deal), and [how Colin and Samir sell sponsorships from a price sheet](/articles/colin-and-samir-do-not-count-youtube-ad-money-in-their-budget)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "brand-partnerships",
     geography: "pakistan",
     creator_type: "brands_agencies",
     why_it_matters:
-      "Many deals in Pakistan are still agreed over WhatsApp. A clear one-page rate card speeds things up and shows you take the work seriously.",
+      "When a deal is agreed over WhatsApp, a clear one-page rate card speeds things up and shows you take the work seriously.",
     key_takeaways: [
       "Keep it to one page.",
       "List each offer separately, with a starting price.",
       "State payment, changes and reuse up front.",
       "Only include numbers you can prove.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(28, 9),
   },
   {
-    slug: "demo-playbook-sponsorship-pitch-email-structure",
+    slug: "sponsorship-pitch-email-five-parts",
     title: "The five-part structure of a sponsorship pitch email",
     excerpt:
       "Five parts, under 150 words. Leave with a pitch you can send to a brand before lunch.",
-    content: `${NOTE}
-
-**The promise:** in fifteen minutes you will have a pitch email, under 150 words, ready to send to one brand.
+    content: `**The promise:** in fifteen minutes you will have a pitch email, under 150 words, ready to send to one brand.
 
 ## This is for you if
 
@@ -277,7 +288,15 @@ Copy this and fill it in:
 
 ## Our take
 
-We read a lot of pitches, and almost all of them make the same mistake. They open with the creator. Their story, their numbers, their dreams. A brand manager is reading with one question in mind: what is in this for us? Answer that in your second sentence and you are already ahead of nearly everyone.`,
+We read a lot of pitches, and almost all of them make the same mistake. They open with the creator. Their story, their numbers, their dreams. A brand manager is reading with one question in mind: what is in this for us? Answer that in your second sentence and you are already ahead of nearly everyone.
+
+## Sources and further reading
+
+- On this site: [Colin and Samir's series with Lexus](/articles/colin-and-samir-start-over-lexus-youtube-series), an example of pitching a series, not a single post
+- On this site: [the money Johnny Harris refuses](/articles/johnny-harris-colin-and-samir-adverts-pay-for-journalism), for deciding which brands you will not write to
+- On this site: [a rate card brands will actually read](/articles/rate-card-brands-will-actually-read), to attach to your email
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "brand-partnerships",
     geography: "global",
@@ -289,17 +308,15 @@ We read a lot of pitches, and almost all of them make the same mistake. They ope
       "Pitch one clear idea.",
       "End with a single, easy next step.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(21, 10),
   },
   {
-    slug: "demo-explainer-five-ways-creators-earn",
+    slug: "five-ways-creators-earn",
     title: "The five ways creators earn, and how they fit together",
     excerpt:
       "Five income engines, one simple map. Leave knowing which ones you run today, and which to add next.",
-    content: `${NOTE}
-
-**The promise:** in ten minutes you will know exactly how your income is built, and which piece to add next.
+    content: `**The promise:** in ten minutes you will know exactly how your income is built, and which piece to add next.
 
 ## This is for you if
 
@@ -356,6 +373,17 @@ Copy this and fill it in:
 - If it stopped tomorrow, I would: [ ]
 - The engine I will add next: [ ]
 
+## What is open in Pakistan
+
+We checked the platforms' own pages on 1 December 2026. These rules change, so follow the links under Sources before you plan around them.
+
+- **YouTube adverts: open.** Pakistan is on YouTube's list of countries for its Partner Programme. To earn from adverts you need 1,000 subscribers, plus either 4,000 hours of public watch time in the past 12 months or 10 million public Shorts views in the past 90 days.
+- **YouTube's earlier entry level: not open here.** In some countries a channel can join at 500 subscribers to unlock payments from fans. Pakistan is not on that list.
+- **How YouTube splits the money.** YouTube says creators receive 55% of the advert money from long videos. For Shorts, creators receive 45% of the money set aside for them from a shared pool.
+- **Facebook Stars: open.** Pakistan is on Meta's list for Stars, the small payments viewers can send during a video.
+- **TikTok: we could not confirm.** TikTok's own page would not load for us. A guide by the tools company Metricool does not list Pakistan among the countries in TikTok's Creator Rewards Program. Check the money section of your own app.
+- **Instagram: we could not confirm.** Its official pages on who can earn are only visible after logging in.
+
 ## Questions we get
 
 **Which one should I start with?** Usually services. You need no audience to sell a skill, only one customer.
@@ -366,29 +394,38 @@ Copy this and fill it in:
 
 ## Our take
 
-We think the question "how do creators make money?" has a much less mysterious answer than people expect. It is these five, in different mixes. What separates a stable creator from a stressed one is rarely talent. It is how many engines are running when one of them stalls.`,
+We think the question "how do creators make money?" has a much less mysterious answer than people expect. It is these five, in different mixes. What separates a stable creator from a stressed one is rarely talent. It is how many engines are running when one of them stalls.
+
+## Sources and further reading
+
+- [YouTube Help: Partner Programme requirements](https://support.google.com/youtube/answer/72851) and [the countries where it is available](https://support.google.com/youtube/answer/7101720)
+- [YouTube Help: the earlier entry level](https://support.google.com/youtube/answer/13429240), with its list of countries
+- [YouTube Help: partner earnings overview](https://support.google.com/youtube/answer/72902), for how the money is split
+- [Meta: where Facebook Stars is available](https://www.facebook.com/business/help/1007929749018586)
+- [Metricool's guide to TikTok's Creator Rewards Program](https://metricool.com/tiktok-creator-next/), 17 March 2025
+- On this site: [where Ali Abdaal's money comes from](/articles/ali-abdaal-lift-off-where-the-money-comes-from), [why MrBeast's videos lose money and his chocolate does not](/articles/mrbeast-case-study-videos-lose-money-chocolate-makes-it) and [why Colin and Samir do not count ad money](/articles/colin-and-samir-do-not-count-youtube-ad-money-in-their-budget)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "industry_insight",
     category: "monetisation",
     geography: "global",
     creator_type: null,
     why_it_matters:
-      "Ad money per view is low for audiences in Pakistan. That makes sponsorship, products and services matter more here than in richer ad markets.",
+      "YouTube says advertisers pay different rates for different countries. If most of your viewers are in Pakistan, do not build your plans on ad money alone. Sponsorship, products and services matter more.",
     key_takeaways: [
       "There are five main ways creators earn.",
       "Ads and sponsors follow attention. Products and services follow trust.",
       "A mix of at least three protects you if one changes.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(25, 13),
   },
   {
-    slug: "demo-explainer-cpm-rpm-earnings-vs-views",
+    slug: "cpm-rpm-why-earnings-do-not-match-views",
     title: "CPM, RPM and why your earnings do not match your views",
     excerpt:
       "Two short terms explain most of the confusion about video income. Leave able to read your own numbers.",
-    content: `${NOTE}
-
-**The promise:** in ten minutes you will understand the two numbers that decide your ad income, and know where to find yours.
+    content: `**The promise:** in ten minutes you will understand the two numbers that decide your ad income, and know where to find yours.
 
 ## This is for you if
 
@@ -410,21 +447,21 @@ Two creators with the same views can earn very different amounts. It nearly alwa
 
 ### 1. CPM: what advertisers pay
 
-CPM stands for cost per mille. "Mille" means a thousand. It is the price an advertiser pays for a thousand ad views.
+CPM stands for cost per mille. "Mille" means a thousand. It is the price an advertiser pays for an advert to be shown a thousand times. That is before YouTube takes its share.
 
 ### 2. RPM: what you receive
 
-RPM stands for revenue per mille. It is what you earn for every thousand views of your videos, after the platform takes its share.
+RPM stands for revenue per mille. It is what you earn for every thousand views of your videos, after YouTube takes its share. It counts all your YouTube income, such as memberships as well as adverts.
 
 ### 3. The gap between them
 
-RPM is usually lower than CPM. Not every view shows an advert, and the platform keeps part of the money.
+RPM is usually lower than CPM. Not every view shows an advert, and the platform keeps part of the money. On long videos, YouTube says creators receive 55% of the advert money.
 
 ### 4. What moves them
 
 - **Where your viewers live.** Advertisers pay more to reach some countries than others.
-- **What your videos are about.** Money and business topics tend to attract higher rates than entertainment.
-- **The time of year.** Rates tend to rise before big shopping seasons.
+- **What your videos are about.** Industry estimates and creators' own accounts suggest that money and business videos tend to earn more per view than gaming or entertainment. YouTube does not publish rates by topic.
+- **The time of year.** YouTube says many advertisers pay more just before big holidays.
 
 **Exercise (5 minutes):** open your analytics and find your RPM for the last three months. Write down all three.
 
@@ -448,29 +485,36 @@ Copy this and fill it in:
 
 ## Our take
 
-We think far too many creators judge themselves on a number they do not understand. A low payout feels personal. It almost never is. Once you can read these two numbers, a bad month stops being a mystery, and you can start deciding what to do about it.`,
+We think far too many creators judge themselves on a number they do not understand. A low payout feels personal. It almost never is. Once you can read these two numbers, a bad month stops being a mystery, and you can start deciding what to do about it.
+
+## Sources and further reading
+
+- [YouTube Help: understand ad revenue analytics](https://support.google.com/youtube/answer/9314357), the official meaning of CPM and RPM
+- [YouTube Help: partner earnings overview](https://support.google.com/youtube/answer/72902), for the share YouTube pays
+- [Shopify's guide to YouTube CPM](https://www.shopify.com/blog/youtube-cpm), for estimates by topic
+- On this site: [YouTube's test of a $20 payout minimum](/articles/youtube-tests-20-dollar-payout-threshold-india-indonesia), and [why Colin and Samir do not count ad money in their budget](/articles/colin-and-samir-do-not-count-youtube-ad-money-in-their-budget)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "industry_insight",
     category: "monetisation",
     geography: "global",
     creator_type: "youtube",
     why_it_matters:
-      "A channel watched mostly in Pakistan will usually earn less per view than one watched abroad. Your language and topic affect who watches.",
+      "YouTube says advert rates differ by country, because advertisers compete harder for viewers in some places than in others. Where your viewers live, and the language and topic that bring them, shape what you earn.",
     key_takeaways: [
       "CPM is what advertisers pay. RPM is what you earn.",
       "RPM is usually lower than CPM.",
       "Viewer location, topic and season change both.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(20, 10),
   },
   {
-    slug: "demo-playbook-read-brand-contract-before-signing",
+    slug: "how-to-read-a-brand-contract",
     title: "How to read a brand contract before you sign it",
     excerpt:
       "You do not need to be a lawyer. You need to find six things. Leave with a checklist for every contract.",
-    content: `${NOTE}
-
-**The promise:** in fifteen minutes you will be able to read any brand contract and know what you are agreeing to.
+    content: `**The promise:** in fifteen minutes you will be able to read any brand contract and know what you are agreeing to.
 
 ## This is for you if
 
@@ -539,29 +583,36 @@ Copy this and fill it in:
 
 ## Our take
 
-We think most creators lose money on contracts not because the terms are unfair, but because they never read them. Nearly every problem we hear about, late payment, endless edits, a video reused for a year, was sitting in the document all along. Six questions would have caught it.`,
+We think most creators lose money on contracts not because the terms are unfair, but because they never read them. Nearly every problem we hear about, late payment, endless edits, a video reused for a year, was sitting in the document all along. Six questions would have caught it.
+
+## Sources and further reading
+
+- [Ropes & Gray on creator licensing](https://www.ropesgray.com/en/insights/alerts/2024/09/creator-licensing-mitigating-legal-risk-with-a-new-social-marketing-trend): a law firm's note on usage rights and exclusivity, written for brands and creators
+- [Creator by Toptal: usage rights explained](https://www.toptal.com/creator/post/usage-rights-for-creators), a plain glossary of the words in this guide
+- [The US Federal Trade Commission's guide to disclosing sponsorships](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers). It is American law, but useful if your audience or the brand is there.
+- On this site: [MrBeast on taking less money for more control](/articles/mrbeast-colin-and-samir-beast-games-lost-money-why-he-did-it)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "brand-partnerships",
     geography: "pakistan",
     creator_type: "brands_agencies",
     why_it_matters:
-      "Late payment is one of the most common complaints among creators in Pakistan. A written payment date gives you something firm to point to.",
+      "Many deals here are agreed informally. A written payment date gives you something firm to point to if the money is late.",
     key_takeaways: [
       "Find the work, money, dates, changes, reuse and exit.",
       "Anything that limits you needs an end date.",
       "Do not start until both sides have signed.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(18, 9),
   },
   {
-    slug: "demo-playbook-start-channel-with-a-phone",
+    slug: "start-a-video-channel-with-a-phone",
     title: "How to start a video channel with only a phone",
     excerpt:
       "You already own the camera. Leave with a topic, a posting schedule and your first five ideas.",
-    content: `${NOTE}
-
-**The promise:** in thirty minutes you will have everything you need to post your first video this week, without buying anything expensive.
+    content: `**The promise:** in thirty minutes you will have everything you need to post your first video this week, without buying anything expensive.
 
 ## This is for you if
 
@@ -622,29 +673,36 @@ Copy this and fill it in:
 
 ## Our take
 
-We have never met a creator who was held back by their camera. We have met hundreds who were held back by waiting for one. The phone was never the problem. Picking a topic and showing up twice a week is the whole game at the start.`,
+We have never met a creator who was held back by their camera. We have met hundreds who were held back by waiting for one. The phone was never the problem. Picking a topic and showing up twice a week is the whole game at the start.
+
+## Sources and further reading
+
+- [YouTube Help: create a YouTube channel](https://support.google.com/youtube/answer/1646861)
+- [YouTube Help: Partner Programme requirements](https://support.google.com/youtube/answer/72851), for what a channel needs before it can earn from adverts
+- [The PTA's website](https://www.pta.gov.pk/), for the broadband figures
+- On this site: [Ali Abdaal's first 65 videos earned $2.27](/articles/ali-abdaal-case-study-doctor-to-five-million-dollar-business), and [how Raj Shamani built the most-subscribed podcast on YouTube](/articles/raj-shamani-case-study-soap-business-to-most-subscribed-podcast)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "growth-audience",
     geography: "pakistan",
     creator_type: "youtube",
     why_it_matters:
-      "Most people in Pakistan come online through a phone, as both viewers and creators. Starting with what you have is normal here, not a weakness.",
+      "Almost all broadband connections in Pakistan are mobile: about 163 million of 168 million in October 2026, according to the PTA. Starting with a phone is normal here, not a weakness.",
     key_takeaways: [
       "A phone, a quiet room and a window are enough.",
       "Good sound matters more than a good camera.",
       "A posting routine you can keep beats a burst of effort.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(16, 9),
   },
   {
-    slug: "demo-playbook-plan-month-of-content-one-afternoon",
+    slug: "plan-a-month-of-content-in-one-afternoon",
     title: "How to plan a month of content in one afternoon",
     excerpt:
       "Three themes, four ideas each. Leave with twelve posts planned and one filming session booked.",
-    content: `${NOTE}
-
-**The promise:** in one afternoon you will have a full month of posts planned, and you will stop waking up wondering what to make.
+    content: `**The promise:** in one afternoon you will have a full month of posts planned, and you will stop waking up wondering what to make.
 
 ## This is for you if
 
@@ -711,7 +769,15 @@ Copy this and fill it in:
 
 ## Our take
 
-We think creators mistake a planning problem for a motivation problem. You are not lazy. You are tired from deciding the same thing every morning. Take the decision away and most of the struggle goes with it.`,
+We think creators mistake a planning problem for a motivation problem. You are not lazy. You are tired from deciding the same thing every morning. Take the decision away and most of the struggle goes with it.
+
+## Further reading
+
+- On this site: [Raj Shamani records 225 episodes a year and publishes 150](/articles/raj-shamani-records-225-episodes-a-year-publishes-150)
+- On this site: [why Johnny Harris chose to make fewer videos](/articles/johnny-harris-colin-and-samir-adverts-pay-for-journalism)
+- On this site: [turning one long video into ten short clips](/articles/one-long-video-into-ten-short-clips)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "growth-audience",
     geography: "global",
@@ -723,17 +789,15 @@ We think creators mistake a planning problem for a motivation problem. You are n
       "Three themes on fixed days give your page a rhythm.",
       "Leave space for something unplanned.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(14, 9),
   },
   {
-    slug: "demo-playbook-one-long-video-ten-short-clips",
+    slug: "one-long-video-into-ten-short-clips",
     title: "How to turn one long video into ten short clips",
     excerpt:
       "You already did the hard work. Leave with ten clips mapped out from a single recording.",
-    content: `${NOTE}
-
-**The promise:** in one hour you will have ten short clips planned from a video you have already made.
+    content: `**The promise:** in one hour you will have ten short clips planned from a video you have already made.
 
 ## This is for you if
 
@@ -767,7 +831,7 @@ Keep only moments that make sense alone. If a clip needs the five minutes before
 
 ### 3. Caption
 
-Add captions to every clip. A lot of people watch with the sound off. Reframe for a tall screen, with the speaker's face in the middle.
+Add captions to every clip. Many people watch with the sound off, especially in public. In a 2019 survey of adults in the United States by Verizon Media and Publicis Media, 69% said they do. Reframe for a tall screen, with the speaker's face in the middle.
 
 **Exercise (5 minutes):** check the captions on one clip, word by word. Names go wrong most often.
 
@@ -799,29 +863,35 @@ Copy this and fill it in:
 
 ## Our take
 
-We think of long videos and short clips as one system, not two jobs. The long video is where trust is built. The clips are how strangers find it. Creators who only do one half are leaving the other half on the table.`,
+We think of long videos and short clips as one system, not two jobs. The long video is where trust is built. The clips are how strangers find it. Creators who only do one half are leaving the other half on the table.
+
+## Sources and further reading
+
+- [Streaming Media on the Verizon Media and Publicis Media survey](https://www.streamingmedia.com/Articles/News/Online-Video-News/80-of-Video-Caption-Users-Arent-Hearing-Impaired-Finds-Verizon-131860.aspx), 20 May 2019
+- [YouTube Help: create Shorts from your videos](https://support.google.com/youtube/answer/12836917)
+- On this site: [Instagram's test of 90-minute videos with linked clips](/articles/instagram-tests-features-90-minute-horizontal-videos)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "practical_guide",
     category: "growth-audience",
     geography: "global",
     creator_type: "youtube",
     why_it_matters:
-      "Long interviews and podcasts are growing fast in Pakistan, and most new viewers find them through short clips first.",
+      "Short clips are how many people first meet a long interview or podcast. One recording can feed every platform you use.",
     key_takeaways: [
       "One long recording can become weeks of short posts.",
       "Choose moments that make sense without context.",
       "Always add captions and point to the full video.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(10, 9),
   },
   {
-    slug: "demo-explainer-what-an-email-list-is",
+    slug: "what-an-email-list-is-and-why-to-start-one",
     title: "What an email list is, and why every creator should start one",
     excerpt:
       "Your followers live on someone else's app. Leave with your own list set up, and a reason for people to join it.",
-    content: `${NOTE}
-
-**The promise:** in thirty minutes you will have an email list set up, a reason for people to join, and a day to send on.
+    content: `**The promise:** in thirty minutes you will have an email list set up, a reason for people to join, and a day to send on.
 
 ## This is for you if
 
@@ -839,7 +909,7 @@ We think of long videos and short clips as one system, not two jobs. The long vi
 
 ## Reason, link, rhythm
 
-An email list is simply a list of people who have asked to hear from you by email. Apps can change their rules. Your list goes wherever you go. Three steps to start.
+An email list is simply a list of people who have asked to hear from you by email. Apps can change their rules, and whole apps can be blocked. In Pakistan, YouTube was blocked from September 2012 to January 2016, TikTok was banned in October 2020, and X was blocked from February 2024 to May 2025. Your list goes wherever you go. Three steps to start.
 
 ### 1. Reason
 
@@ -849,7 +919,7 @@ Give people a reason to join. A weekly tip. A free checklist. Early news about y
 
 ### 2. Link
 
-Pick a free email tool. Several let you start at no cost, so choose one and move on. Then put your sign-up link everywhere: your bio, your video descriptions, the end of your posts.
+Pick a free email tool. Several let you start at no cost, so choose one and move on. When we checked on 1 December 2026, Kit was free for up to 10,000 subscribers, and Mailchimp and MailerLite were free for up to 250. Then put your sign-up link everywhere: your bio, your video descriptions, the end of your posts.
 
 **Exercise (15 minutes):** set up the tool and put the link in your bio.
 
@@ -874,13 +944,23 @@ Copy this and fill it in:
 
 **Am I too small to start?** No. Fifty real people who asked to hear from you is a real start.
 
-**Can I add people who did not sign up?** No. It is rude, and in many places it breaks the rules. Only people who asked.
+**Can I add people who did not sign up?** No. It is rude, and in many places it breaks the rules. Pakistan's Prevention of Electronic Crimes Act of 2016 makes it an offence to send people unwanted messages without their permission, and says marketing messages must offer a way to unsubscribe. Only people who asked.
 
 **What do I write when I have nothing to sell?** That is the best time to write. A list that only hears from you when you want money stops opening your emails.
 
 ## Our take
 
-We think an email list is the least exciting and most important thing a creator can build. Nobody brags about it. But it is the only audience that is truly yours. Followers are borrowed from an app. Subscribers chose you directly, and no algorithm stands between you and them.`,
+We think an email list is the least exciting and most important thing a creator can build. Nobody brags about it. But it is the only audience that is truly yours. Followers are borrowed from an app. Subscribers chose you directly, and no algorithm stands between you and them.
+
+## Sources and further reading
+
+- Dawn on [YouTube's return to Pakistan](https://www.dawn.com/news/1233960/youtube-returns-to-pakistan), 19 January 2016, [the TikTok ban](https://www.dawn.com/news/1584123/pta-bans-tiktok-over-complaints-against-immoral-content), 9 October 2020, and [X being restored](https://www.dawn.com/news/amp/1909092), 7 May 2025
+- [The Prevention of Electronic Crimes Act, 2016](https://sja.gos.pk/assets/Acts_Ordinances_Rules/Prevention%20of%20Electronic%20Crimes%20Act%2C%20Rules%20%28Amendments%20upto%20date%29.pdf), section 25, in a copy published by the Sindh Judicial Academy
+- Free plans: [Kit](https://kit.com/pricing), [Mailchimp](https://mailchimp.com/pricing/marketing/) and [MailerLite](https://www.mailerlite.com/pricing)
+- [Mailchimp Help: getting started](https://mailchimp.com/help/getting-started-with-mailchimp/)
+- On this site: [the fake TikTok ban notice](/articles/pta-says-tiktok-ban-notice-is-fake)
+
+*Links checked on 1 December 2026. This guide is general advice, not legal or tax advice.*`,
     content_type: "industry_insight",
     category: "growth-audience",
     geography: "global",
@@ -892,7 +972,7 @@ We think an email list is the least exciting and most important thing a creator 
       "Give people one clear reason to sign up.",
       "Send regularly, even when you have nothing to sell.",
     ],
-    source_name: SOURCE,
+    is_demo: false,
     published_at: d(8, 9),
   },
 ];

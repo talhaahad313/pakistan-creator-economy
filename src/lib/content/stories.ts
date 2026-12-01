@@ -1,4 +1,9 @@
 import type { FileArticle } from "../demo/shared";
+import { GUIDE_ARTICLES } from "./guides";
+import { NEWS_ARTICLES } from "./news";
+import { ALI_ABDAAL } from "./people/ali-abdaal";
+import { JOHNNY_HARRIS } from "./people/johnny-harris";
+import { MRBEAST } from "./people/mrbeast";
 
 /**
  * REAL STORIES, kept in a file until the site has a database.
@@ -79,7 +84,7 @@ const SRC = {
   csCourses: "https://colinandsamir.com/creator-startup",
 };
 
-export const REAL_ARTICLES: FileArticle[] = [
+const PEOPLE_STORIES: FileArticle[] = [
   // ------------------------------------------------------------------ Raj Shamani
   {
     slug: "raj-shamani-colin-and-samir-how-he-built-youtubes-biggest-podcast",
@@ -662,4 +667,18 @@ ${yt("w9UnL0FjT8U")}
     featured_image_credit: "preview of the video, Colin and Samir on YouTube",
     published_at: at(6),
   },
+];
+
+/**
+ * Every real piece on the site while there is no database. The first stories
+ * (Raj Shamani, Colin and Samir) are above; later ones live in ./people (one
+ * file per person), ./news and ./guides.
+ */
+export const REAL_ARTICLES: FileArticle[] = [
+  ...PEOPLE_STORIES,
+  ...MRBEAST,
+  ...JOHNNY_HARRIS,
+  ...ALI_ABDAAL,
+  ...NEWS_ARTICLES,
+  ...GUIDE_ARTICLES,
 ];

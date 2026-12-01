@@ -52,7 +52,18 @@ const DETAIL_FIELDS = `${CARD_FIELDS},content,tags:article_tags(tag:tags(name,sl
 // --- Demo adapters ---------------------------------------------------------
 
 /** Everything shown in lists while there is no database: real stories kept in files, then the samples. */
-const FILE_ARTICLES: DemoArticle[] = [...REAL_ARTICLES, ...DEMO_ARTICLES];
+// Since 1 December 2026 the lists show real, sourced pieces only. The sample
+// pieces are kept so old links still open, but they appear in no list.
+const FILE_ARTICLES: DemoArticle[] = REAL_ARTICLES;
+const FILE_UNLISTED: DemoArticle[] = [...DEMO_ARTICLES, ...DEMO_UNLISTED];
+
+/** The real news stories shown in the sample newsletter edition, in order. */
+const EDITION_STORIES = [
+  "pta-says-tiktok-ban-notice-is-fake",
+  "youtube-ai-music-replace-song-copyright-claims-more-countries",
+  "instagram-tests-features-90-minute-horizontal-videos",
+  "youtube-tests-20-dollar-payout-threshold-india-indonesia",
+];
 
 function demoArticles(source: DemoArticle[] = FILE_ARTICLES): PublicArticle[] {
   return source.map((a) => {
@@ -86,9 +97,28 @@ function demoArticles(source: DemoArticle[] = FILE_ARTICLES): PublicArticle[] {
 }
 
 function demoEdition(): Edition {
+  const articles = demoArticles();
+  const stories = EDITION_STORIES.map((slug) => articles.find((a) => a.slug === slug)).filter(
+    (a): a is PublicArticle => Boolean(a),
+  );
   return {
     id: "demo-edition",
     ...DEMO_EDITION,
+    preview_text: "A sample of the weekday briefing, made from real stories on the site.",
+    introduction:
+      "This is a sample edition. It shows the format of The Creator Brief: a handful of developments, each with a short explanation and why it matters for creators in Pakistan. The stories in it are real and link to the full pieces.",
+    content: stories.map((a) => ({
+      id: `sample-${a.slug}`,
+      kind: "story" as const,
+      label: "",
+      article_id: null,
+      headline: a.title,
+      summary: a.excerpt ?? "",
+      why_it_matters: a.why_it_matters ?? "",
+      link_url: `/articles/${a.slug}`,
+      source_name: a.source_name ?? "",
+      source_url: a.source_url ?? "",
+    })),
     status: "sent",
     scheduled_at: null,
     approved_by: null,
@@ -202,7 +232,7 @@ export async function getArticleBySlug(slug: string): Promise<PublicArticle | nu
   const supabase = getPublicClient();
   if (!supabase) {
     // Unlisted samples (voice trials) open by link but never appear in lists.
-    return [...demoArticles(), ...demoArticles(DEMO_UNLISTED)].find((a) => a.slug === slug) ?? null;
+    return [...demoArticles(), ...demoArticles(FILE_UNLISTED)].find((a) => a.slug === slug) ?? null;
   }
 
   const { data, error } = await supabase
@@ -230,7 +260,7 @@ export async function listPublishedSlugs(
 
   const supabase = getPublicClient();
   if (!supabase) {
-    return [...demoArticles(), ...demoArticles(DEMO_UNLISTED)].map((a) => ({
+    return [...demoArticles(), ...demoArticles(FILE_UNLISTED)].map((a) => ({
       slug: a.slug,
       updated_at: a.updated_at,
       is_demo: a.is_demo,
