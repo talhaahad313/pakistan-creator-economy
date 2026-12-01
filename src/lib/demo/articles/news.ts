@@ -2,32 +2,47 @@ import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
 
 /** Ten sample news stories. Format: what happened, what changed, what it means for you, what to do now. */
 export const NEWS: DemoArticle[] = [
+  // HOUSE STYLE SAMPLE (news). The owner chose the Colin and Samir style on
+  // 1 December 2026. Shape taken from their newsletter: a plain headline, what
+  // happened, "By the numbers", "Our take". "Your move" is our own addition.
   {
     slug: "demo-short-video-revenue-share-rules",
-    title: "A major video platform rewrites its revenue-share rules for short videos",
+    title: "A major video platform is changing how short videos get paid",
     excerpt:
-      "The way short videos get paid is changing. If you post every day, the small print matters more than the big headline.",
+      "The shared pot is going. Payouts will follow the adverts around your own video. Three quiet rules decide how much of that reaches you.",
     content: `${NOTE}
 
-A big video platform has said it will change how it pays creators for short videos. That sounds exciting. But the headline number is not what decides your payout. The details do.
+A major video platform says it is changing the way it pays creators for short videos. The old system is on its way out. A new one, tied to adverts, is coming in.
 
-## What changed
+Here is what is actually changing.
 
-Until now, the money from ads went into one big pot. The platform then split that pot between creators, based on how many views each one got.
+Until now, ad money went into one big pot. The platform split that pot between creators, based on each one's share of all the views. Under the new plan, your payout follows the adverts shown around **your** video. Less shared tip jar, more your own till.
 
-The new plan is different. Your payout is tied more closely to the ads shown around **your** video. Think of it as moving from a shared tip jar to your own till.
+That sounds simple. It is not, because three things quietly decide how much reaches you:
 
-## What it means for you
+- **Where your viewers are.** Advertisers pay more to reach some countries than others.
+- **What music you use.** A track from the platform's own library can take a share of that video's money.
+- **Whether the video is yours.** Reposted or lightly edited clips are usually left out completely.
 
-- **Not every view counts.** Views from some countries, or from very short watches, may earn little or nothing.
-- **Music can cost you.** If you use a song from the platform's library, part of that video's money may go to the music owner.
-- **Reposts usually do not qualify.** Clips copied from elsewhere, even with small edits, are often left out.
+## By the numbers
 
-## What to do now
+- **1 →** shared pot, replaced by a payout per video
+- **3 →** things that can shrink that payout: location, music and reposts
+- **0 →** what creators earn in countries the programme has not reached yet
 
-1. Check if creators in Pakistan can join the paid programme yet. The rules often differ by country.
-2. Look at your last ten videos. How many used library music? How many were original?
-3. Do not change your whole plan because of one announcement. Wait for the first real payout, then decide.`,
+*In a real story, the platform's own figures go here, each one linked to its source.*
+
+## Our take
+
+Every platform announces a pay change with one big, exciting number. That number is never the story. The story is in the rules about who qualifies, and those are written country by country.
+
+We think this is good news for creators who make original videos, and bad news for accounts built on reposts. That is probably the point.
+
+## Your move
+
+1. Check whether creators in Pakistan can join the paid programme yet.
+2. Look at your last ten videos. How many used library music? How many were fully your own?
+3. Wait for one real payout before you change your plan.`,
     content_type: "news",
     category: "platforms",
     geography: "global",
@@ -36,9 +51,9 @@ The new plan is different. Your payout is tied more closely to the ads shown aro
     why_it_matters:
       "Payout rules are set country by country. Before you plan around a new payout, check whether creators in Pakistan are even eligible.",
     key_takeaways: [
-      "The headline number rarely tells you what you will actually earn.",
-      "Library music and reposted clips can shrink or remove your payout.",
-      "Check the rules for your own country before changing your plan.",
+      "Payouts move from a shared pot to the adverts around your own video.",
+      "Viewer location, library music and reposts can all shrink what you get.",
+      "The rules on who qualifies matter more than the headline number.",
     ],
     source_name: SOURCE,
     published_at: d(30, 9),

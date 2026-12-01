@@ -6,28 +6,56 @@ import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
  * the guest, links the interview and never invents a quotation.
  */
 export const INTERVIEWS: DemoArticle[] = [
+  // HOUSE STYLE SAMPLE (interview). Colin and Samir style, chosen by the owner
+  // on 1 December 2026. Shape taken from their newsletter's Q&A: a short
+  // introduction, bold questions, answers in the guest's own voice, then "Our
+  // take". "Steal this" is our own addition. The answers in this sample are
+  // written to show the format and say so on the page; a real Q&A uses only
+  // the guest's actual words.
   {
     slug: "demo-interview-breakdown-solo-podcaster-planning",
-    title: "How a solo podcaster plans a year of episodes",
+    title: "Q&A: A solo podcaster on planning a year of episodes",
     excerpt:
-      "One person, one job, one weekly show. Here is how they stay on schedule without burning out.",
+      "Most podcasts do not end with a decision. They just stop. We asked someone who runs a weekly show alone how they keep going.",
     content: `${NOTE}
 
-## Who is talking
+Most podcasts do not end with a big decision. They just stop. One busy week turns into three, and the show quietly disappears.
 
-A podcaster who runs a weekly show alone, alongside a full-time job. No team, no editor. The lessons below are paraphrased from a long conversation about how they keep going.
+So we wanted to talk to someone who has kept going. This podcaster runs a weekly show alone, around a full-time job. No team. No editor. We asked how.
 
-## The five lessons
+*This is a sample. The answers below are written to show the format. They are not a real person's words. A real Q&A names the guest, links the full interview and is edited only for length and clarity.*
 
-1. **Record in batches.** They record four episodes in one weekend, then spend the rest of the month on other things. One good weekend covers a whole month.
-2. **Keep a guest list three months ahead.** When a guest cancels, there is always another name ready. No scrambling.
-3. **Decide in advance when you may skip.** Their rule: one planned break every ten episodes. A planned break feels fine. An unplanned one feels like failing.
-4. **Make the edit boring.** Same intro, same structure, same length. Fewer decisions means faster editing.
-5. **Protect one night a week.** That night is for the show and nothing else. Friends and family know not to book it.
+**You have a full-time job. When do you actually make the show?**
 
-## Try this week
+One weekend a month. I record four episodes back to back, then I do not touch a microphone for three weeks. If I tried to record every week, I would have quit in the second month.
 
-Open your calendar and block one recording weekend for next month. Then write the names of four guests or topics next to it.`,
+**What happens when a guest cancels?**
+
+Nothing, and that is the whole idea. I keep a list of guests three months ahead. When someone drops out, I move the next name up. I never have to scramble.
+
+**Do you ever skip a week?**
+
+Yes, on purpose. I take one planned break every ten episodes, and I tell my listeners in advance. A planned break feels fine. An unplanned one feels like failing, and that feeling is what ends shows.
+
+**How do you edit without it taking over your life?**
+
+I made it boring. Same intro, same structure, same length every time. Fewer decisions means a faster edit.
+
+**What is the one rule you never break?**
+
+One night a week belongs to the show. My friends and family know not to book it. Everything else can move. That night cannot.
+
+## Our take
+
+We hear a lot of creators talk about motivation. This is a better answer: remove the need for it. Every reply here is about taking a decision out of the week, so that making the show needs less willpower.
+
+It also explains why so many shows stop around episode ten. That is usually when the early excitement runs out, and there is no system to take its place.
+
+## Steal this
+
+1. Block **one recording weekend** next month.
+2. Write the names of **four guests or topics** next to it.
+3. Decide now which week will be your **first planned break**.`,
     content_type: "interview_breakdown",
     category: "growth-audience",
     geography: "global",

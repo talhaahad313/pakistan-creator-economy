@@ -169,12 +169,26 @@ the two `/style` redirects in `next.config.ts`.
 - Voice (asked for by the owner, 30 November 2026): very human and easy to
   understand. Talk to the reader as "you". Short sentences, everyday words,
   jargon explained the first time it appears. Readers are 16 to 30.
-- One format per section, so readers learn where to look (documented in
-  `src/lib/demo/shared.ts`): News is what happened / What changed / What it
-  means for you / What to do now. Interviews are Who is talking / The five
-  lessons / Try this week. Case studies are The starting point / What they
-  did / What worked / What did not / What you can copy. Guides are The short
-  version / Step by step / Common mistakes / Quick checklist.
+- House voice: the Colin and Samir style, chosen by the owner on 1 December
+  2026 after comparing three versions of one article. "We" for the
+  publication, "you" for the reader; conversational and curious; every piece
+  carries a clear opinion under "Our take". Write in that style, in our own
+  words: never copy their text, and never attribute anything to them.
+- House formats, one per section, modelled on how their newsletter (The
+  Publish Press) and their courses are built. Full notes are in
+  `src/lib/demo/shared.ts`; one finished sample of each is marked HOUSE STYLE
+  SAMPLE in `src/lib/demo/articles/`. The other sample pieces still use the
+  earlier formats until the owner approves these four.
+  - News: plain headline naming who did what / what happened / By the
+    numbers / Our take / Your move.
+  - Interview: "Q&A: ..." headline / short introduction / bold questions with
+    the guest's own answers / Our take / Steal this. Real Q&As use only the
+    guest's actual words.
+  - Case study: hook question / The move / The part nobody tells you / The
+    scoreboard / The business model / Our take / Run the play.
+  - Guide: The promise / This is for you if / By the end you will have / a
+    named framework in numbered steps with a short exercise each / a
+    worksheet to fill in / Questions we get / Our take.
 - AI assists; people publish. AI output is only ever a suggestion inside a
   draft. It works only from source material the editor supplies; if a source
   cannot be read, the assistant says so and stops.

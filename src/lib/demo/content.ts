@@ -11,8 +11,10 @@
  * Forty sample pieces, ten per section, written so the owner can judge the
  * voice and the format of each section (see ./shared.ts for both). Every piece
  * is illustrative. News items describe generic, unnamed actors and are not
- * reports of real events. No statistics, earnings or quotations are invented.
- * Each body opens with a visible demonstration notice.
+ * reports of real events. No statistics or earnings are invented, and nothing
+ * is attributed to a real person. The one Q&A sample contains answers written
+ * to show the format, and says so on the page. Each body opens with a visible
+ * demonstration notice.
  */
 
 import type { EditionBlock } from "../types";

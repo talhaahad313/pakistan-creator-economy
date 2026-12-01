@@ -4,15 +4,31 @@ import type { ContentType, CreatorType, Geography } from "../constants";
  * Shared pieces of the demonstration content: the note that opens every
  * sample story, the sample topics and the shape of a sample article.
  *
- * VOICE (asked for by the owner, 30 November 2026): very human and easy to
- * understand. Talk to the reader as "you". Short sentences, everyday words,
- * jargon explained the first time it appears. Readers are 16 to 30.
+ * VOICE. Very human and easy to understand (asked for by the owner on
+ * 30 November 2026): short sentences, everyday words, jargon explained the
+ * first time it appears. Readers are 16 to 30. On 1 December 2026 the owner
+ * chose the Colin and Samir style as the house voice: "we" for the
+ * publication, "you" for the reader, conversational, curious, with a clear
+ * opinion in every piece.
  *
- * FORMATS (one per section, so readers learn where to look):
+ * HOUSE FORMATS, modelled on how Colin and Samir's newsletter and courses are
+ * built. One finished sample of each exists (marked HOUSE STYLE SAMPLE in
+ * ./articles); the other pieces still use the earlier formats until the
+ * owner approves these.
+ *  - News: plain headline naming who did what; what happened; "By the
+ *    numbers"; "Our take"; "Your move".
+ *  - Interview: "Q&A: ..." headline; a short introduction; bold questions
+ *    with the guest's own answers; "Our take"; "Steal this".
+ *  - Case study: a hook question; "The move"; "The part nobody tells you";
+ *    "The scoreboard"; "The business model"; "Our take"; "Run the play".
+ *  - Guide: "The promise"; "This is for you if"; "By the end you will have";
+ *    a named framework in numbered steps, each with a short exercise; a
+ *    worksheet to fill in; "Questions we get"; "Our take".
+ *
+ * EARLIER FORMATS (the pieces not yet rewritten):
  *  - News: what happened, "What changed", "What it means for you",
  *    "What to do now".
  *  - Interview: "Who is talking", "The five lessons", "Try this week".
- *    Lessons are paraphrased; no quotations are invented.
  *  - Case study: "The starting point", "What they did", "What worked",
  *    "What did not", "What you can copy".
  *  - Guide: "The short version", "Step by step", "Common mistakes",

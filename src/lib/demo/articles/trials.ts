@@ -1,17 +1,18 @@
 import { NOTE, SOURCE, d, type DemoArticle } from "../shared";
 
 /**
- * VOICE TRIALS (30 November 2026). The owner asked to see the same case study
+ * VOICE TRIALS. On 30 November 2026 the owner asked to see one case study
  * written three ways before choosing a house voice:
- *   1. a blend of an Axios-style editor and a Colin and Samir-style writer
- *      (the listed article, in case-studies.ts)
+ *   1. in the style of Colin and Samir. CHOSEN on 1 December 2026; it is now
+ *      the listed article in case-studies.ts.
  *   2. in the style of Ali Abdaal (below)
- *   3. in the style of Colin and Samir (below)
+ *   3. a blend of an Axios-style editor and a Colin and Samir-style writer
+ *      (below)
  * Versions 2 and 3 are reachable by link only: they are kept out of the
  * homepage, section pages and "more" lists so each section still shows ten
  * pieces. The facts are the same in all three. Nothing is attributed to the
- * people whose style is being borrowed. Delete this file once a voice is
- * chosen.
+ * people whose style is being borrowed. Delete this file when the owner no
+ * longer needs the comparison.
  */
 
 const V1 = "/articles/demo-case-study-coding-teacher-two-languages";
@@ -20,7 +21,7 @@ const V3 = "/articles/demo-case-study-coding-teacher-two-languages-v3";
 
 /** The line at the top of each version that links to the other two. */
 export const versionLinks = (current: 1 | 2 | 3) => {
-  const names = ["Axios and Colin and Samir blend", "Ali Abdaal style", "Colin and Samir style"];
+  const names = ["Colin and Samir style (chosen)", "Ali Abdaal style", "Axios and Colin and Samir blend"];
   const links = [V1, V2, V3]
     .map((href, i) => (i + 1 === current ? `**Version ${i + 1}: ${names[i]}**` : `[Version ${i + 1}: ${names[i]}](${href})`))
     .join(" · ");
@@ -121,91 +122,78 @@ What is the "record it again" in your own work?`,
   {
     ...shared,
     slug: "demo-case-study-coding-teacher-two-languages-v3",
-    title: "This coding teacher built two channels from one course. Here is the playbook.",
+    title: "One course, two languages: what a coding teacher learned by teaching it twice",
     excerpt:
-      "The channel was working, just not for the students it was made for. The fix became a second business. We break down how.",
+      "Recording a whole course again in a second language sounds like double the work. For one teacher it built a second audience, and a second business.",
     content: `${NOTE}
 
 ${versionLinks(3)}
 
-Here is a question we keep coming back to: what do you do when your channel is working, but not for the people you built it for?
+A coding teacher had a channel that was growing nicely in English. Then the same message kept arriving from students at home. They could follow the code. They could not follow the explanation.
 
-That is where one coding teacher found themselves. The English channel was growing. The numbers looked great. And yet students back home kept sending the same note. They could follow the code. They could not follow the teacher.
+So the teacher did something most creators avoid. They taught the whole course again, in the local language.
 
-Most creators would add subtitles and call it a day. This teacher recorded the whole course again in the local language. And, almost by accident, built a second business.
+**The big picture:** Most advice says pick one language and stick to it. This teacher treated language as a second product instead. Same lessons, same code, two audiences that want different things.
 
-Let's break it down.
+## Three ways to do it, and why they picked the hardest
 
-## The move
+There are three ways to reach people in a second language. They are not equal.
 
-Think of it as one format, two markets.
+- **Subtitles.** The cheapest option. They help people who read quickly. But a beginner struggles to read subtitles and type code at the same time.
+- **Dubbing.** A new voice over the old video, recorded by a person or made by AI. It is fast. It often sounds stiff, because a spoken explanation does not translate word for word.
+- **Recording again.** Teaching the lesson from scratch. The most work, and the only one that sounds like a real teacher in the room.
 
-The teacher had three options on the table:
+They chose to record again, with three rules:
 
-- **Subtitles.** Cheapest, but beginners cannot read and type code at once.
-- **Dubbing.** Fastest, but it sounds flat.
-- **Recording again.** The most expensive in time. Also the only one that feels like a real class.
+1. **Same code, same order.** A student can move between the two versions without getting lost.
+2. **Technical words stay in English.** Variable, function, loop. Job adverts, error messages and help pages are all in English, so students need those words. Each one gets a plain explanation the first time it appears.
+3. **A separate channel.** One language per channel. Titles, thumbnails and comments all match, and the app learns exactly who each channel is for.
 
-They went all in on option three. Then they turned it into a system:
+## The trade-off
 
-1. **Same code, same order** in both versions. One course, two voices.
-2. **Technical words stay in English.** That is the language of the job market. Explain each term once, in plain words.
-3. **Two channels, not one.** Each channel speaks to one audience, with its own titles, thumbnails and comments.
+**Yes, but:** it is close to double the recording, plus two comment sections to answer.
 
-## The part nobody tells you
+- The first attempt was a word-for-word translation of the English script. It sounded like reading, not teaching. They threw it away.
+- What worked was explaining each idea fresh, the way you would to a student sitting next to you, with examples from daily life at home.
 
-The first version failed before it even launched.
+## What to measure
 
-The teacher translated the English script line by line. It sounded like a reading, not a lesson. So they scrapped it and taught every idea again from zero, with examples from daily life at home.
+**Views will fool you here.** The local-language channel grew more slowly, and for months it looked like the weaker one. Three other signs told the real story:
 
-This is the insight we think matters most. **An audience can tell the difference between content made for them and content adapted for them.** Every time.
+- **Do people finish?** Look at how much of each lesson gets watched, lesson by lesson.
+- **What do the comments ask?** "What is this?" means people are confused. "How do I do the next thing?" means they are learning.
+- **Do they come back** for lesson two, three and four?
 
-## The scoreboard
+On the first two, the local-language version was clearly ahead.
 
-Here is where it gets interesting for anyone who lives in their analytics.
+## The money
 
-By views, the new channel was losing. It grew more slowly for months.
+**Follow the audience, not the views.** The two channels earn in different ways.
 
-But views were the wrong scoreboard. The teacher tracked three other things:
+- **English** reaches viewers in many countries. Advertisers usually pay more to reach those viewers.
+- **The local language** reaches students at home. The ad income per view is lower. But these are the viewers most likely to pay for a course priced for them, in their own currency.
 
-- **Finishing.** Are people watching lessons to the end?
-- **Questions.** Are the comments confused, or curious?
-- **Return visits.** Do viewers come back for the next lesson?
-
-On finishing and questions, the local-language channel won clearly. Fewer people, far more involved.
-
-## The business model
-
-This is the bit we love. One library of lessons now feeds two different ways of earning.
-
-- **The English channel is an ad business.** It reaches viewers around the world, and advertisers usually pay more for that reach.
-- **The local-language channel is a product business.** Lower ad income per view. But this is the audience most likely to buy a course priced for them, in their own currency.
-
-Different audience. Different way to earn. Same lessons underneath.
+One set of lessons. Two different businesses.
 
 ## Our take
 
-We talk a lot about owning a niche, which just means being known for one specific thing. This is a reminder that language is a niche too, and often an empty one. While everyone fights for attention in English, this teacher found a room where almost nobody else was teaching well.
+The lazy version of this story is "translate your content". The real lesson is harder. A second language only works if you are willing to teach again, not just talk again. That effort is exactly why so few people do it, and why the ones who do have so little competition.
 
-The cost is real. Double the recording, two communities to look after. But that effort is also the protection. Most people will not do it, which is exactly why it is worth doing.
+## Steal this
 
-## Run the play
+1. Pick your **five best lessons**. Not the whole course.
+2. Record them again in the second language. Explain the idea fresh. Do not translate the script.
+3. Run them for a month. Compare finishing, questions and returning viewers with the originals.
+4. Only then decide whether to do the rest.
 
-1. Pick your **five strongest videos**.
-2. Remake them for the audience you are missing. A new explanation, not a translation.
-3. Give it **thirty days**.
-4. Judge it on finishing, questions and returning viewers.
-
-Then decide if you build the rest.
-
-Is there an audience your content should reach, but your format is keeping out? That might be your next channel.`,
+**The bottom line:** Test with five lessons before you bet a year on fifty.`,
     why_it_matters:
-      "While most creators compete in English, good teaching in Urdu and regional languages is still rare. For a Pakistani educator that is open ground, and a ready market for a course priced in rupees.",
+      "Good skills teaching in Urdu and regional languages is far rarer than in English. For a Pakistani educator, the second language is where the open space is, and where a course priced in rupees can find its buyers.",
     key_takeaways: [
-      "One set of lessons can serve two markets if you teach it again, not translate it.",
-      "Views are the wrong scoreboard. Watch finishing, questions and return visits.",
-      "English earns through ads. The local language earns through paid products.",
-      "Test with five videos for thirty days before building the rest.",
+      "Subtitles and dubbing are cheaper, but only recording again sounds like teaching.",
+      "Keep technical words in English and explain each one once, simply.",
+      "Judge the second language by finishing and questions, not by views.",
+      "The two audiences earn differently: one through ads, one through paid courses.",
     ],
   },
 ];

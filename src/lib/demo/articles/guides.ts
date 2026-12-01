@@ -326,38 +326,93 @@ The hardest part of posting is deciding what to post. Do all of that deciding in
     source_name: SOURCE,
     published_at: d(14, 9),
   },
+  // HOUSE STYLE SAMPLE (guide). Colin and Samir style, chosen by the owner on
+  // 1 December 2026. They publish no written guides; they teach through
+  // courses. This follows the shape of those courses: a promise, who it is
+  // for, what you will have at the end, a named framework taught in steps
+  // with a short exercise each, a worksheet to fill in, common questions, and
+  // "Our take".
   {
     slug: "demo-playbook-price-your-first-brand-deal",
     title: "How to price your first brand deal",
     excerpt:
-      "There is no magic number. There is a simple way to reach a fair one, and to say it with confidence.",
+      "Fifteen minutes, three numbers, one price sheet. Leave with a price you can say out loud without apologising.",
     content: `${NOTE}
 
-## The short version
+**The promise:** in fifteen minutes you will have a price for your first brand deal, and a sentence you can say out loud without apologising.
 
-Your price should cover your time, your costs and the value of your audience. Work those out first, so the number is not a guess.
+## This is for you if
 
-## Step by step
+- A brand has asked "what are your rates?" and you froze.
+- You have been paid in free products and want to be paid in money.
+- You have picked a number before, with no idea if it was fair.
 
-1. **Count your time.** Planning, filming, editing, changes and messages. Add it all up in hours.
-2. **Add your costs.** Travel, props, a helper, music or a location.
-3. **Think about your audience.** Is it exactly the people this brand wants? A close match is worth more.
-4. **Add for extras.** Reusing your video as an ad, or asking you not to work with competitors, both cost more.
-5. **Say the number, then stop talking.** Do not apologise or explain. Wait for the answer.
-6. **Know your lowest price before the call.** If the offer is below it, say no kindly.
+**Skip this one if** you already have a manager who handles your pricing.
 
-## Common mistakes
+## By the end you will have
 
-- Asking "what is your budget?" and accepting whatever they say.
-- Working for free products when the brand has a marketing budget.
-- Copying another creator's price without knowing their audience.
+- Your **floor**: the lowest price you will accept.
+- Your **quote**: the price you actually say.
+- A **price sheet**, with the extras listed separately.
 
-## Quick checklist
+## The three numbers
 
-- Hours and costs written down
-- A price for the content, and a separate one for extras
-- Your lowest acceptable price decided
-- Payment date agreed in writing`,
+We call it **Floor, Fit, Extras**. Three numbers, in that order.
+
+### 1. The floor
+
+This is what the job costs you. Go below it and you are paying to work.
+
+Add up your hours: planning, filming, editing, changes and messages. Multiply by what an hour of your time is worth. Then add your costs, such as travel, props or a helper.
+
+**Exercise (5 minutes):** write down the real hours for your last video. Most creators find it took far longer than they thought.
+
+### 2. The fit
+
+Now look at the brand. Are your followers exactly the people they want to reach?
+
+- **A close fit** means you are hard to replace. Quote well above your floor.
+- **A loose fit** means the brand has other choices. Stay closer to it.
+
+**Exercise (3 minutes):** in one sentence, write who follows you and why this brand would want them. If you cannot, the fit is loose.
+
+### 3. The extras
+
+Making the video is one job. These are separate jobs, with separate prices:
+
+- **Usage.** The brand reuses your video, for example as a paid ad.
+- **Exclusivity.** You agree not to work with their competitors.
+- **Speed.** They need it in three days, not three weeks.
+
+**Exercise (2 minutes):** tick which extras this brand is asking for. Each tick is its own line on your price sheet.
+
+## Your price sheet
+
+Copy this and fill it in:
+
+- Hours on the job: [ ]
+- Value of one hour of my time: [ ]
+- My costs: [ ]
+- **My floor** (hours × value, plus costs): [ ]
+- **My quote** (the floor, raised for fit): [ ]
+- Usage, and for how many months: [ ]
+- Exclusivity, and for how many months: [ ]
+
+*An example with made-up numbers, only to show the sums: 10 hours at Rs 2,000 an hour, plus Rs 5,000 in costs, gives a floor of Rs 25,000.*
+
+Then say it: "For this I charge [your quote]. Usage and exclusivity are priced separately." Then stop talking, and wait.
+
+## Questions we get
+
+**What if they say it is too expensive?** Ask what their budget is, then offer less work for less money. Never the same work for less.
+
+**Should I ever work for free products?** If the brand truly has no budget and you want the product, that is your call. If the brand has a marketing budget, ask for money.
+
+**How do I know what other creators charge?** Mostly you cannot, and their audience is not yours anyway. That is why you start from your own floor.
+
+## Our take
+
+New creators ask "what should I charge?" as if one correct answer exists somewhere. It does not. But there is a wrong answer: any number you cannot explain. Know your floor, and you can walk into any conversation calm.`,
     content_type: "practical_guide",
     category: "monetisation",
     geography: "pakistan",
@@ -365,9 +420,10 @@ Your price should cover your time, your costs and the value of your audience. Wo
     why_it_matters:
       "Prices for creator work in Pakistan are rarely shared openly. Having your own method protects you from accepting far too little.",
     key_takeaways: [
-      "Price from your time, costs and the fit of your audience.",
-      "Charge separately for reuse and exclusivity.",
-      "Decide your lowest price before the conversation starts.",
+      "Your floor is your hours times the value of your time, plus your costs.",
+      "A close fit with the brand's customers lets you quote well above the floor.",
+      "Usage, exclusivity and speed are extras, each with its own price.",
+      "A price you can explain is one you can say with confidence.",
     ],
     source_name: SOURCE,
     published_at: d(12, 9),
