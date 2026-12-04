@@ -71,6 +71,7 @@ src/lib/carousel/export.ts   html-to-image + JSZip export with size verification
 content/carousels/     Carousels written as JSON, one file each (rendered by npm run carousels)
 src/lib/demo/content.ts      Demonstration content and default static-page copy
 src/lib/content/             Real, sourced pieces kept in files until there is a database: stories.ts (the list of everything, and the first stories), people/ (one file per person), news.ts, guides.ts, helpers.ts, redirects.json (old guide addresses)
+research/dossiers/     One fact sheet per person or company, written before the story (every fact with the URL of a page that was opened)
 src/proxy.ts           Session refresh + early redirect for /admin (Next 16 name for middleware)
 supabase/migrations/   SQL migrations (source of truth for the schema)
 supabase/setup.sql     Generated bundle of all migrations (npm run db:bundle)
@@ -245,6 +246,20 @@ the two `/style` redirects in `next.config.ts`.
   - "Why it matters for Pakistani creators" must not state an unsourced fact
     about Pakistan ("most creators here...", "brands in Pakistan mostly...").
     Speak to the reader ("If you...") or give the source.
+  - Depth (asked for by the owner on 2 December 2026, when approving nine
+    Pakistani and regional creators): go through, in detail, everything
+    published about the person or company (articles, profiles, and the
+    podcasts and interviews they have given) so nothing useful is missed. A
+    story rests on wide research, not on one source video, and the piece is
+    long: the money in date order, what was said grouped under plain
+    headings, the mistakes, the numbers. The fact sheet is saved in
+    `research/dossiers/<slug>.md` and kept.
+  - Figures that automatic captions garble are left out, and the file's
+    header comment says which and where to find them. The second check reads
+    "Our take" too: it may hold opinions, not new facts.
+  - Run at most three researchers at a time. Nine at once used up the usage
+    limit before any finished. Research files go in the project, never in a
+    temporary folder (one was cleared overnight).
 
 ## Development conventions
 
