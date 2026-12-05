@@ -7,6 +7,7 @@ import { JUNAID_AKRAM } from "./people/junaid-akram";
 import { IRFAN_JUNEJO } from "./people/irfan-junejo";
 import { FOOD_FUSION } from "./people/food-fusion";
 import { ANKUR_WARIKOO } from "./people/ankur-warikoo";
+import { SHEHZAD_GHIAS } from "./people/shehzad-ghias";
 import { MRBEAST } from "./people/mrbeast";
 
 /**
@@ -687,6 +688,7 @@ export const REAL_ARTICLES: FileArticle[] = [
   ...IRFAN_JUNEJO,
   ...FOOD_FUSION,
   ...ANKUR_WARIKOO,
+  ...SHEHZAD_GHIAS,
   ...NEWS_ARTICLES,
   ...GUIDE_ARTICLES,
 ];
